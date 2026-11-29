@@ -4,7 +4,7 @@ import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
-import {alignWords, parseReference, verseReferences, schedule, mergeDecks, searchToc, normalizeWithSpans, featureTags, todayQueue, studyLimits, dayEnd, dayStart, STUDY_LIMIT_DEFAULTS} from '../src/core.js';
+import {alignWords, parseReference, verseReferences, schedule, mergeDecks, mergeStudies, searchToc, normalizeWithSpans, featureTags, todayQueue, studyLimits, dayEnd, dayStart, STUDY_LIMIT_DEFAULTS} from '../src/core.js';
 import {syncData} from '../scripts/sync-data.mjs';
 
 test('meaning references recognize verses and ranges while rejecting invalid Ayahs', () => {
@@ -95,6 +95,27 @@ test('today queue caps due reviews and new cards by the daily limits', () => {
   assert.deepEqual(todayQueue(open, study.cards, now), ['a1','a2','a3','a5','a6','a7']);
   // Zero limits leave nothing to study today.
   assert.deepEqual(todayQueue({...study, settings:{maxNew:0, maxReview:0}}, study.cards, now), []);
+});
+test('mergeStudies keeps grades made on different devices instead of dropping one side', () => {
+  const now = Date.now(), day = 86400000;
+  const base = {name:'23', cards:['a','b'], progress:{}, updatedAt:100};
+  // Device A grades card a; device B grades card b; both started from base.
+  const deviceA = {...base, progress:{a:{due:now + day, interval:1, ease:2.5, reviews:1, updatedAt:200}}, updatedAt:200};
+  const deviceB = {...base, progress:{b:{due:now + 2*day, interval:2, ease:2.5, reviews:1, updatedAt:300}}, updatedAt:300};
+  const merged = mergeStudies(deviceA, deviceB);
+  assert.equal(merged.updatedAt, 300);
+  assert.ok(merged.progress.a && merged.progress.b); // both grades survive
+  assert.deepEqual(merged.cards, deviceB.cards); // study-level fields follow the newer document
+  // A fresher grade on the older document wins for its card.
+  const fresher = {...deviceA, progress:{...deviceA.progress, a:{...deviceA.progress.a, due:now, updatedAt:400}}, updatedAt:350};
+  assert.equal(mergeStudies(deviceB, fresher).progress.a.due, now);
+  // A newer document carrying a stale grade for a card never downgrades the
+  // fresher grade the other document already has for that card.
+  const staleTop = {...deviceB, progress:{...deviceB.progress, a:{...deviceA.progress.a, due:now + 5*day, updatedAt:150}}, updatedAt:400};
+  assert.equal(mergeStudies(staleTop, deviceA).progress.a.updatedAt, 200);
+  // A device without its own copy keeps the remote study as-is.
+  assert.deepEqual(mergeStudies(null, deviceB), deviceB);
+  assert.deepEqual(mergeStudies(deviceA, null), deviceA);
 });
 test('studying a new card frees no slot for the next one until tomorrow', () => {
   const now = Date.UTC(2026, 0, 15, 12), day = 86400000, start = dayStart(now);

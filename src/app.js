@@ -526,6 +526,9 @@ function route({skipVerseLoad = false} = {}) {
       if (selected) {const cards=(selected.cards || []).filter(id=>entries.has(id)); studyCardId = todayQueue(selected, cards)[0] || null; revealed = false; browseMode=false;}
     } else {studyId=null; studyCardId=null; browseMode=false;}
     renderAuth();
+    // Pull other devices' progress before the due count is read, so opening
+    // the Study page always shows the same state as the device used last.
+    refreshFromCloud();
   }
 }
 

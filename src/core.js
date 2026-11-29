@@ -195,6 +195,25 @@ export function mergeDecks(...decks) {
   return result;
 }
 
+// Merge two versions of the same study document. Grades live in `progress`
+// with each grade's own `updatedAt`, so they merge per card: devices that grade
+// different cards while both are online keep every grade instead of the whole
+// document being overwritten by whichever device saved last. Study-level
+// fields (cards list, range, settings, deleted flag) come from the document
+// with the newer `updatedAt`.
+export function mergeStudies(a, b) {
+  if (!a || typeof a !== 'object') return b ? {...b} : null;
+  if (!b || typeof b !== 'object') return {...a};
+  const newer = (a.updatedAt || 0) >= (b.updatedAt || 0) ? a : b;
+  const study = {...newer, progress:{...(newer === a ? b : a).progress}};
+  for (const [id, card] of Object.entries(newer.progress || {})) {
+    const other = study.progress[id];
+    if (!other || (Number.isFinite(card.updatedAt) && card.updatedAt > (other.updatedAt || 0))) study.progress[id] = card;
+  }
+  study.updatedAt = Math.max(a.updatedAt || 0, b.updatedAt || 0);
+  return study;
+}
+
 // Merge cards/studies saved anonymously in this browser into a signed-in
 // account so the first sync uploads them instead of the local work being lost.
 export function adoptSeed(deck, studies, seed) {

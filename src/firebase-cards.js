@@ -1,7 +1,7 @@
 import {initializeApp} from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js';
 import {getAuth, GoogleAuthProvider, onAuthStateChanged, signInWithPopup, signInWithRedirect, signOut as firebaseSignOut} from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js';
 import {getFirestore, collection, doc, getDocs, setDoc} from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js';
-import {mergeDecks, adoptSeed} from './core.js';
+import {mergeDecks, mergeStudies, adoptSeed} from './core.js';
 
 const ALLOWED_EMAIL = 'farazshuja@gmail.com';
 
@@ -98,12 +98,25 @@ export class FirebaseCards {
       const remoteDeck = {}, remoteStudies = {};
       cardsSnapshot.forEach(snapshot => {remoteDeck[snapshot.id] = snapshot.data();});
       studiesSnapshot.forEach(snapshot => {remoteStudies[snapshot.id] = snapshot.data();});
-      const localDeck = this.deck, localStudies = this.studies;
+      const localDeck = this.deck, localStudies = {...this.studies};
       this.deck = mergeDecks(this.deck, remoteDeck);
-      for (const [id, study] of Object.entries(remoteStudies)) if (!this.studies[id] || (study.updatedAt || 0) > (this.studies[id].updatedAt || 0)) this.studies[id] = study;
       const pending = [];
       for (const [id, card] of Object.entries(localDeck)) if (!remoteDeck[id] || (card.updatedAt || 0) > (remoteDeck[id].updatedAt || 0)) pending.push(setDoc(doc(this.db, 'users', this.user.sub, 'cards', id), card));
-      for (const [id, study] of Object.entries(localStudies)) if (!remoteStudies[id] || (study.updatedAt || 0) > (remoteStudies[id].updatedAt || 0)) pending.push(setDoc(doc(this.db, 'users', this.user.sub, 'studies', id), study));
+      // Studies merge per card grade, so grades made on another device while
+      // this one was open are never dropped by a newer whole-document write.
+      for (const id of new Set([...Object.keys(this.studies), ...Object.keys(remoteStudies)])) {
+        const local = localStudies[id], remote = remoteStudies[id];
+        const merged = mergeStudies(local, remote);
+        if (merged) this.studies[id] = merged;
+        // Upload when this device contributed a newer document, a grade the
+        // cloud copy lacks, or a fresher grade for a card the cloud already has.
+        const localNewerGrade = local && Object.entries(local.progress || {}).some(([cardId, card]) => {
+          const remoteCard = remote?.progress?.[cardId];
+          return !remoteCard || (Number.isFinite(card.updatedAt) && card.updatedAt > (remoteCard.updatedAt || 0));
+        });
+        if (local && (!remote || (local.updatedAt || 0) > (remote.updatedAt || 0) || localNewerGrade))
+          pending.push(setDoc(doc(this.db, 'users', this.user.sub, 'studies', id), merged));
+      }
       const metadata = await getDocs(collection(this.db, 'users', this.user.sub, 'metadata'));
       metadata.forEach(item => {const data = item.data(); if (item.id === 'reading' && data.lastVerse) {this.lastVerse = data.lastVerse; this.lastVerseUpdatedAt = data.updatedAt || 0;}});
       if (this.lastVerse) pending.push(setDoc(doc(this.db, 'users', this.user.sub, 'metadata', 'reading'), {lastVerse:this.lastVerse, updatedAt:this.lastVerseUpdatedAt}));
