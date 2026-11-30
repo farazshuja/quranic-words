@@ -171,7 +171,7 @@ test('standalone build preserves public inputs and publishes only explained entr
   assert.deepEqual(masters.map(hash),before);
   const entries = JSON.parse(readFileSync(new URL('../dist/data/entries.json',import.meta.url)));
   const original = JSON.parse(readFileSync(masters[0]));
-  const allowed = ['id','word','markdown_ur','nouns','verbs','root','features'];
+  const allowed = ['id','word','markdown_ur','markdown_ur_cl','nouns','verbs','root','features'];
   for (const entry of original) assert.ok(Object.keys(entry).every(key=>allowed.includes(key)));
   const explained = original.filter(e=>typeof e.markdown_ur==='string' && e.markdown_ur.trim());
   assert.equal(entries.length,explained.length);
@@ -182,6 +182,7 @@ test('standalone build preserves public inputs and publishes only explained entr
     assert.ok(!('markdown' in e)); assert.ok(!('usage' in e));
     if (e.rootId) assert.ok(map.has(e.rootId));
     assert.equal(e.markdown_ur,explained[index].markdown_ur ?? '');
+    assert.equal(e.markdown_ur_cl ?? '',explained[index].markdown_ur_cl ?? '');
   }
   const toc = JSON.parse(readFileSync(new URL('../dist/data/toc.json',import.meta.url)));
   const ids = Object.values(toc).flatMap(group => group.flatMap(n=>[...(map.has(n.id)?[n.id]:[]),...(n.children||[]).map(c=>c.id)]));
