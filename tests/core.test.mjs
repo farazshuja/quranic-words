@@ -4,7 +4,7 @@ import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
-import {alignWords, parseReference, verseReferences, schedule, mergeDecks, mergeStudies, searchToc, normalizeWithSpans, featureTags, todayQueue, studyLimits, dayEnd, dayStart, STUDY_LIMIT_DEFAULTS} from '../src/core.js';
+import {alignWords, parseReference, verseReferences, schedule, mergeDecks, mergeStudies, searchToc, normalizeWithSpans, featureTags, todayQueue, todayQueueBreakdown, studyLimits, dayEnd, dayStart, STUDY_LIMIT_DEFAULTS} from '../src/core.js';
 import {syncData} from '../scripts/sync-data.mjs';
 
 test('meaning references recognize verses and ranges while rejecting invalid Ayahs', () => {
@@ -160,6 +160,33 @@ test('the daily new-card allowance resets the next day', () => {
   // Tomorrow the two remaining new cards fill the allowance again; n1/n2 are
   // due on later days and stay out.
   assert.deepEqual(todayQueue(study, cards, now + day), ['n3','n4']);
+});
+test('studying a review card shrinks today review count immediately even with overdue backlog', () => {
+  const now = new Date(2026, 0, 15, 12).getTime(), day = 86400000;
+  const cards = ['r1','r2','r3','r4','n1','n2','n3'];
+  const progress = {
+    r1:{due:now - 4*day, interval:2, ease:2.5, reviews:2, introduced:now - 10*day, updatedAt:now - 6*day},
+    r2:{due:now - 3*day, interval:2, ease:2.5, reviews:2, introduced:now - 10*day, updatedAt:now - 5*day},
+    r3:{due:now - 2*day, interval:2, ease:2.5, reviews:2, introduced:now - 10*day, updatedAt:now - 4*day},
+    r4:{due:now - 1*day, interval:2, ease:2.5, reviews:2, introduced:now - 10*day, updatedAt:now - 3*day},
+    n1:{due:now - day, interval:0, ease:2.5, reviews:0},
+    n2:{due:now - day, interval:0, ease:2.5, reviews:0},
+    n3:{due:now - day, interval:0, ease:2.5, reviews:0}
+  };
+  const study = {cards, progress, settings:{maxNew:2, maxReview:2}};
+  assert.deepEqual(todayQueueBreakdown(study, cards, now), {reviews:['r1','r2'], fresh:['n1','n2'], queue:['r1','r2','n1','n2']});
+  // Grading r1 as Easy consumes one review slot immediately instead of pulling r3 in.
+  progress.r1 = schedule(progress.r1, 'easy', now);
+  assert.deepEqual(todayQueueBreakdown(study, cards, now), {reviews:['r2'], fresh:['n1','n2'], queue:['r2','n1','n2']});
+  // Grading r2 as Medium exhausts today's review allowance; only new cards remain.
+  progress.r2 = schedule(progress.r2, 'medium', now);
+  assert.deepEqual(todayQueueBreakdown(study, cards, now), {reviews:[], fresh:['n1','n2'], queue:['n1','n2']});
+  // Grading a new card Again still brings it back for recheck even with 0 review slots left.
+  progress.n1 = schedule(progress.n1, 'failed', now);
+  assert.deepEqual(todayQueueBreakdown(study, cards, now), {reviews:['n1'], fresh:['n2'], queue:['n1','n2']});
+  // Tomorrow the review allowance resets and r3, r4 appear.
+  const tomorrow = todayQueueBreakdown(study, cards, now + day);
+  assert.deepEqual(tomorrow.reviews, ['r3','r4']);
 });
 test('standalone build preserves public inputs and publishes only explained entries with valid TOC roots', async () => {
   await syncData({optional: true});

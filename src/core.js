@@ -160,28 +160,42 @@ export function studyLimits(study) {
 export function dayEnd(now = Date.now()) { const end = new Date(now); end.setHours(23,59,59,999); return end.getTime(); }
 export function dayStart(now = Date.now()) { const start = new Date(now); start.setHours(0,0,0,0); return start.getTime(); }
 // Today's queue: review cards due by the end of today (oldest due first, up to
-// Max Today Review) followed by brand-new cards (up to Max Today New). New
-// cards already introduced today count against the limit, so the queue shrinks
-// as cards are studied instead of topping up with fresh ones until the whole
-// study is exhausted. Progress saved before the `introduced` stamp falls back
-// to "one review and last updated today". Cards beyond the limits stay
-// available on later days instead of appearing at once.
+// Max Today Review) followed by brand-new cards (up to Max Today New). Both
+// limits count cards already completed today (reviews completed today against
+// Max Today Review, and cards introduced today against Max Today New), so the
+// queue shrinks immediately as cards are studied instead of topping up until
+// the whole study is exhausted. Progress saved before the `introduced` stamp
+// falls back to "one review and last updated today". Cards beyond the limits
+// stay available on later days instead of appearing at once.
 // `cards` receives the study's cards already filtered to existing entries.
-export function todayQueue(study, cards = study.cards || [], now = Date.now()) {
+export function todayQueueBreakdown(study, cards = study.cards || [], now = Date.now()) {
   const progress = study.progress || {}, limits = studyLimits(study), end = dayEnd(now), start = dayStart(now);
-  const reviews = cards.filter(id => (progress[id]?.reviews || 0) > 0 && (progress[id].due || 0) <= end)
-    .sort((a, b) => (progress[a]?.due || 0) - (progress[b]?.due || 0)).slice(0, limits.maxReview);
-  const introducedToday = cards.filter(id => {
-    const card = progress[id];
+  const isIntroducedToday = card => {
     if (!card || !(card.reviews > 0)) return false;
     if (Number.isFinite(card.introduced)) return card.introduced >= start;
     // Legacy progress has no introduction stamp; a single review updated today
     // is the first-ever grade, so that card was introduced today.
     return card.reviews === 1 && (card.updatedAt || 0) >= start;
+  };
+  const introducedToday = cards.filter(id => isIntroducedToday(progress[id])).length;
+  const reviewedToday = cards.filter(id => {
+    const card = progress[id];
+    if (!card || !(card.reviews > 0) || isIntroducedToday(card)) return false;
+    return (card.updatedAt || 0) >= start && (card.due || 0) > end;
   }).length;
+  const dueReviewSet = new Set(cards.filter(id => {
+    const card = progress[id];
+    return (card?.reviews || 0) > 0 && !isIntroducedToday(card) && (card.due || 0) <= end;
+  }).sort((a, b) => (progress[a]?.due || 0) - (progress[b]?.due || 0))
+    .slice(0, Math.max(0, limits.maxReview - reviewedToday)));
+  const reviews = cards.filter(id => dueReviewSet.has(id) || (isIntroducedToday(progress[id]) && (progress[id].due || 0) <= end))
+    .sort((a, b) => (progress[a]?.due || 0) - (progress[b]?.due || 0));
   const fresh = cards.filter(id => (progress[id]?.reviews || 0) === 0)
     .slice(0, Math.max(0, limits.maxNew - introducedToday));
-  return [...reviews, ...fresh];
+  return {reviews, fresh, queue: [...reviews, ...fresh]};
+}
+export function todayQueue(study, cards = study.cards || [], now = Date.now()) {
+  return todayQueueBreakdown(study, cards, now).queue;
 }
 
 export function mergeDecks(...decks) {
