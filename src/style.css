@@ -44,13 +44,6 @@ body:has(dialog[open]){overflow:hidden}dialog::backdrop{background:#172d4e80;bac
 .study-item .study-open{min-width:0}.study-item .study-open strong{display:block}
 /* Per-study daily limits: gear button, settings dialog and completed view. */
 .study-item .icon-button{flex:0 0 36px}
-/* Out-of-sync dot: an orange badge on the sync button of a study whose changes
-   have not reached the cloud, or when live sync is off on this device. */
-.study-item .sync-flag,.study-modal-tools .sync-flag{position:relative;color:#c2410c;border-color:#f5c6a2;background:#fff8f2}
-.study-item .sync-flag:hover,.study-modal-tools .sync-flag:hover{color:#9a3412;background:#ffedd5}
-.sync-flag::after{content:'';position:absolute;top:-4px;right:-4px;width:10px;height:10px;border-radius:50%;background:#ea580c;border:2px solid #fff;z-index:1}
-.sync-note{margin:0 0 14px;font-size:13px}
-.study-modal-tools{display:flex;align-items:center;gap:8px}
 .study-item .icon-button svg{width:17px;height:17px;display:block}
 .study-settings-dialog{width:min(430px,92vw);padding:24px;background:#fff}
 .study-settings-dialog header{display:flex;align-items:center;justify-content:space-between;gap:12px}

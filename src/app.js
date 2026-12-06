@@ -35,8 +35,7 @@ function svgIcon(name, filled = false) {
     prev: '<line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/>',
     next: '<line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>',
     copy: '<rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>',
-    settings: '<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>',
-    refresh: '<polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/>'
+    settings: '<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>'
   };
   return `<svg viewBox="0 0 24 24" fill="${filled ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="${filled ? 1 : 2}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${paths[name]}</svg>`;
 }
@@ -315,16 +314,6 @@ function ensureGeneralStudy() {
 function duration(card, grade) {
   const next = schedule(card, grade); return next.interval < 1 ? '10 minutes' : `${Math.round(next.interval)} ${Math.round(next.interval) === 1 ? 'day' : 'days'}`;
 }
-// Out-of-sync indicator: a dot with a sync button on the study entry when this
-// device cannot stream live changes (offline or disconnected) or the entry
-// carries writes that never reached the cloud (for example grades made while
-// offline). Tapping it runs a full pull-and-push sync with Firebase.
-function syncFlag(id, name) {
-  if (!cloud || cloud.mode !== 'firebase') return '';
-  const info = cloud.syncState();
-  if (!(info.disconnected || info.pendingStudies.includes(id))) return '';
-  return `<button class="icon-button sync-flag" data-sync-study="${esc(id)}" aria-label="${esc(name || id)} is out of sync — sync with the latest" title="Out of sync with your other devices — tap to sync">${svgIcon('refresh')}</button>`;
-}
 function timeAgo(timestamp) {
   const days = Math.max(0, Math.floor((Date.now() - timestamp) / 86400000));
   if (days === 0) return 'Asked today';
@@ -430,12 +419,9 @@ function renderStudy() {
   const studies = Object.entries(cloud.studies || {}).filter(([, study]) => !study.deleted).sort((a,b) => a[0] === 'General' ? -1 : b[0] === 'General' ? 1 : a[0].localeCompare(b[0]));
   const active = studyId ? studies.find(([id]) => id === studyId || id === (studies.find(([,item]) => item.name === studyId)?.[0])) : null;
   if (!active) {
-    // Real-time sync state: entries with unsaved/failed writes, or a device
-    // that cannot stream changes, show an out-of-sync dot with a sync button.
-    const banner = cloud.mode === 'firebase' && !cloud.listening ? `<p class="muted sync-note">Live sync is off on this device — studies may not match your other devices. Tap ⟳ on an entry to sync.</p>` : '';
-    const list = studies.length ? `<div class="study-list">${studies.map(([id, study]) => {const stats=studyStats(study);return `<article class="study-item"><button class="study-open" data-study="${esc(id)}"><strong>${esc(study.name)}</strong><small>${stats.studiedCount} / ${stats.cards.length} studied · ${stats.newCount} - ${stats.reviewCount} due</small></button>${syncFlag(id, study.name)}<button class="icon-button book-icon" data-browse-study="${esc(id)}" aria-label="Browse ${esc(study.name)} cards" title="Browse cards">▤</button><button class="icon-button" data-study-settings="${esc(id)}" aria-label="Settings for ${esc(study.name)}" title="Study settings">${svgIcon('settings')}</button>${id !== 'General' ? `<button class="icon-button" data-delete-study="${esc(id)}" aria-label="Delete ${esc(study.name)}" title="Delete study">×</button>` : ''}</article>`;}).join('')}</div>` : '';
+    const list = studies.length ? `<div class="study-list">${studies.map(([id, study]) => {const stats=studyStats(study);return `<article class="study-item"><button class="study-open" data-study="${esc(id)}"><strong>${esc(study.name)}</strong><small>${stats.studiedCount} / ${stats.cards.length} studied · ${stats.newCount} - ${stats.reviewCount} due</small></button><button class="icon-button book-icon" data-browse-study="${esc(id)}" aria-label="Browse ${esc(study.name)} cards" title="Browse cards">▤</button><button class="icon-button" data-study-settings="${esc(id)}" aria-label="Settings for ${esc(study.name)}" title="Study settings">${svgIcon('settings')}</button>${id !== 'General' ? `<button class="icon-button" data-delete-study="${esc(id)}" aria-label="Delete ${esc(study.name)}" title="Delete study">×</button>` : ''}</article>`;}).join('')}</div>` : '';
     const localNote = cloud.mode === 'local' ? `<p class="local-note">Cards and studies are saved on this device only. <button type="button" class="text-button" data-signin>Sign in to sync</button></p>` : '';
-    $('#study-area').innerHTML = `${localNote}<form id="create-study" class="study-create"><label for="study-range">Create a study</label><div><input id="study-range" placeholder="1:1-3:73, 23 or 23-25" required autocomplete="off"><button class="button" type="submit">Create study</button></div><label class="study-checkbox"><input id="only-new-words" type="checkbox"> Only new words</label><p class="muted">Use a verse range such as 1:1-3:73, a Surah number such as 23 for the whole Surah, or a Surah range such as 23-25.</p></form>${banner}${list}`;
+    $('#study-area').innerHTML = `${localNote}<form id="create-study" class="study-create"><label for="study-range">Create a study</label><div><input id="study-range" placeholder="1:1-3:73, 23 or 23-25" required autocomplete="off"><button class="button" type="submit">Create study</button></div><label class="study-checkbox"><input id="only-new-words" type="checkbox"> Only new words</label><p class="muted">Use a verse range such as 1:1-3:73, a Surah number such as 23 for the whole Surah, or a Surah range such as 23-25.</p></form>${list}`;
     return;
   }
   const [id, selected] = active;
@@ -445,7 +431,7 @@ function renderStudy() {
     if (cards.length) {
       // Everything the daily limits allow has been asked: show the completed
       // view inside the study dialog and point at the study settings.
-      $('#study-dialog-content').innerHTML = `<div class="study-modal-top"><span>${esc(selected.name)} · ${stats.studiedCount} / ${cards.length} studied</span><span class="study-modal-tools">${syncFlag(id, selected.name)}<button class="icon-button" data-studies aria-label="Close study" title="Close">×</button></span></div><div class="study-complete"><span class="empty-symbol">✓</span><h2>All cards completed</h2><p>Nothing more is due today. You can configure more study cards by raising Max Today New and Max Today Review in this study's settings.</p><div class="study-complete-actions"><button class="button secondary" data-study-settings="${esc(id)}">Open settings</button><button class="button secondary" data-studies>← All studies</button></div></div>`;
+      $('#study-dialog-content').innerHTML = `<div class="study-modal-top"><span>${esc(selected.name)} · ${stats.studiedCount} / ${cards.length} studied</span><button class="icon-button" data-studies aria-label="Close study" title="Close">×</button></div><div class="study-complete"><span class="empty-symbol">✓</span><h2>All cards completed</h2><p>Nothing more is due today. You can configure more study cards by raising Max Today New and Max Today Review in this study's settings.</p><div class="study-complete-actions"><button class="button secondary" data-study-settings="${esc(id)}">Open settings</button><button class="button secondary" data-studies>← All studies</button></div></div>`;
       if (!$('#study-dialog').open) $('#study-dialog').showModal();
       return;
     }
@@ -458,7 +444,7 @@ function renderStudy() {
   const askedAgo = progress.reviews > 0 && progress.updatedAt ? ` · ${esc(timeAgo(progress.updatedAt))}` : '';
   const actions = browseMode ? '' : revealed ? `<div class="ratings">${[['failed','Again'],['difficult','Hard'],['medium','Medium'],['easy','Easy']].map(([grade,label]) => `<button class="rating ${grade}" data-study-grade="${grade}">${grade === 'failed' ? 'Again' : label}<small>${grade === 'failed' ? 'in 10m' : duration(progress, grade)}</small></button>`).join('')}</div>` : '';
   const revealAttrs = !browseMode && !revealed ? 'class="study-modal-card study-click-to-reveal" role="button" tabindex="0" aria-label="Reveal meaning"' : 'class="study-modal-card"';
-  $('#study-dialog-content').innerHTML = `<div class="study-modal-top"><span>${esc(selected.name)} · ${stats.studiedCount} / ${cards.length} studied · ${stats.newCount} - ${stats.reviewCount} due${askedAgo}</span><span class="study-modal-tools">${syncFlag(id, selected.name)}<button class="icon-button" data-studies aria-label="Close study" title="Close">×</button></span></div><div ${revealAttrs}>${revealed ? entryCard(studyCardId) : `<div class="study-front"><div class="study-word" dir="rtl" lang="ar">${esc(entry.word)}</div></div>`}</div>${actions ? `<div class="study-modal-actions">${actions}</div>` : ''}`;
+  $('#study-dialog-content').innerHTML = `<div class="study-modal-top"><span>${esc(selected.name)} · ${stats.studiedCount} / ${cards.length} studied · ${stats.newCount} - ${stats.reviewCount} due${askedAgo}</span><button class="icon-button" data-studies aria-label="Close study" title="Close">×</button></div><div ${revealAttrs}>${revealed ? entryCard(studyCardId) : `<div class="study-front"><div class="study-word" dir="rtl" lang="ar">${esc(entry.word)}</div></div>`}</div>${actions ? `<div class="study-modal-actions">${actions}</div>` : ''}`;
   if (!$('#study-dialog').open) $('#study-dialog').showModal();
 }
 function openStudySettings(id) {
@@ -642,14 +628,6 @@ document.addEventListener('click', async event => {
       writeLocation(`/study/${encodeURIComponent(studyId)}`); renderStudy();
     }
     else if (button.dataset.studySettings) openStudySettings(button.dataset.studySettings);
-    else if (button.dataset.syncStudy) {
-      const id = button.dataset.syncStudy;
-      if (!cloud || cloud.mode !== 'firebase') {notice('Sign in to sync with your other devices.'); return;}
-      notice('Syncing with your other devices…');
-      try { await cloud.sync(); notice(cloud.status === 'Up to date.' ? 'Synced with your other devices.' : cloud.status); }
-      catch { notice(cloud.status || 'Sync failed. Check your connection and try again.'); }
-      renderStudy();
-    }
     else if (button.dataset.openStudyCard) {studyCardId = button.dataset.openStudyCard; revealed = true; browseMode = true; renderStudy();}
     else if (button.dataset.deleteStudy) {
       const id = button.dataset.deleteStudy, old = cloud.studies[id];
