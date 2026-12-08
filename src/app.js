@@ -414,7 +414,7 @@ function renderStudy() {
     $('#study-area').innerHTML = `<div class="empty" role="status"><span class="empty-symbol">◌</span><h2>${firebase.busy ? 'Signing in…' : 'Connecting…'}</h2><div class="study-loading" aria-hidden="true"><span class="study-loading-bar"></span><span class="study-loading-bar"></span><span class="study-loading-bar"></span><span class="study-loading-bar"></span></div></div>`;
     return;
   }
-  if (!cloud.authorized) {$('#study-area').innerHTML = ''; return;}
+  if (!cloud.authorized) {$('#study-area').replaceChildren(); return;}
   ensureGeneralStudy();
   const studies = Object.entries(cloud.studies || {}).filter(([, study]) => !study.deleted).sort((a,b) => a[0] === 'General' ? -1 : b[0] === 'General' ? 1 : a[0].localeCompare(b[0]));
   const active = studyId ? studies.find(([id]) => id === studyId || id === (studies.find(([,item]) => item.name === studyId)?.[0])) : null;
@@ -716,22 +716,30 @@ $('#verse-form').addEventListener('submit', event => {event.preventDefault(); if
 $('#toc-search').addEventListener('input', event => {tocQuery = event.target.value; tocMatchIndex = 0; renderToc();});
 $('#toc-search').addEventListener('keydown', handleTocKeyDown);
 $('#toc-search').addEventListener('beforeinput', handleTocBeforeInput);
-$('#detail-dialog').addEventListener('click', event => {if (event.target === $('#detail-dialog')) {const r = event.target.getBoundingClientRect(); if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) closeEntryDialog();}});
 $('#detail-dialog').addEventListener('close', () => {
   const state = readLocation();
   if (state.page === 'dictionary' && state.params.has('card')) writeDictionaryLocation({letter:alphabet.find(([id]) => id === selectedLetter)?.[1] || ''});
   dialogId = null;
 });
 $('#study-dialog').addEventListener('click', event => {
-  if (event.target.closest('.study-click-to-reveal') && !revealed && !browseMode) {revealed=true; renderStudy(); return;}
-  if (event.target === $('#study-dialog')) $('#study-dialog').close();
+  if (event.target.closest('.study-click-to-reveal') && !revealed && !browseMode) {revealed=true; renderStudy();}
 });
 $('#study-dialog').addEventListener('keydown', event => {
   if ((event.key === 'Enter' || event.key === ' ') && event.target.matches('.study-click-to-reveal') && !revealed && !browseMode) {event.preventDefault(); revealed=true; renderStudy();}
 });
 $('#study-dialog').addEventListener('close', () => {studyCardId = null; revealed = false; browseMode=false; renderStudy();});
-$('#keyboard-layout-dialog').addEventListener('click', event => {if (event.target === $('#keyboard-layout-dialog')) {$('#keyboard-layout-dialog').close(); $('#toc-info').setAttribute('aria-expanded', 'false');}});
 $('#keyboard-layout-dialog').addEventListener('close', () => $('#toc-info').setAttribute('aria-expanded', 'false'));
+if (!('closedBy' in HTMLDialogElement.prototype)) {
+  const outside = (e, dialog) => {
+    const r = dialog.getBoundingClientRect();
+    return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+  };
+  for (const dialog of document.querySelectorAll('dialog[closedby="any"]')) {
+    let pressedOutside = false;
+    dialog.addEventListener('pointerdown', (e) => { pressedOutside = outside(e, dialog); });
+    dialog.addEventListener('pointerup', (e) => { if (pressedOutside && outside(e, dialog)) dialog.close(); });
+  }
+}
 window.addEventListener('popstate', () => {if (manifest) route();});
 window.addEventListener('online', () => {if (cloud?.authorized) void cloud.sync();});
 // Signed-in devices pull the latest remote cards and studies whenever the app

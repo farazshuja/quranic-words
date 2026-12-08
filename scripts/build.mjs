@@ -92,7 +92,7 @@ await writeFile(path.join(out, 'sw.js'), sw);
 const config = JSON.parse(await readFile(path.join(app, 'config.json'), 'utf8'));
 await writeFile(path.join(out, 'config.json'), JSON.stringify({...config, version: appVersion}));
 await writeFile(path.join(out, '.nojekyll'), '');
-await writeFile(path.join(out, 'data/entries.json'), JSON.stringify(publicEntries));
+await writeFile(path.join(out, 'data/entries.json'), `${JSON.stringify(publicEntries, null, 2)}\n`);
 await writeFile(path.join(out, 'data/toc.json'), JSON.stringify(toc));
 await writeFile(path.join(out, 'data/manifest.json'), JSON.stringify({entryCount: publicEntries.length,
   surahs: Object.fromEntries(qwords.map(s => [s.surah_no, Math.max(...s.ayahs.map(a => a.no))]))}));

@@ -77,3 +77,11 @@ body:has(dialog[open]){overflow:hidden}dialog::backdrop{background:#172d4e80;bac
 @keyframes study-loading-sweep{to{transform:translateX(100%)}}
 @media(max-width:600px){.study-dialog{position:fixed;inset:0;width:100%;max-width:none;height:100dvh;max-height:100dvh;margin:0;border-radius:0}.study-modal-actions{flex-wrap:wrap;padding-inline:12px}.study-modal-actions .ratings{min-width:100%;order:1}.study-front{padding:40px 16px}.study-word{font-size:58px}}
 
+
+dialog:modal {
+  overscroll-behavior: contain;
+}
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+}

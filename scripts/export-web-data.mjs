@@ -20,6 +20,6 @@ const publicEntries = entries.map(({id,word,markdown_ur='',markdown_ur_cl='',nou
   ({id,word,markdown_ur,...(markdown_ur_cl ? {markdown_ur_cl} : {}),nouns,verbs,root,...(Array.isArray(features) && features.length ? {features} : {})}));
 const publicWords = qwords.map(({surah_no,ayahs}) => ({surah_no,ayahs:ayahs.map(({no,words}) =>
   ({no,words:words.map(({key,arabic,entryId}) => ({key,arabic,...(entryId ? {entryId} : {})}))}))}));
-await writeFile(path.join(target,'entries.json'), JSON.stringify(publicEntries));
+await writeFile(path.join(target,'entries.json'), `${JSON.stringify(publicEntries, null, 2)}\n`);
 await writeFile(path.join(target,'qwords.json'), JSON.stringify(publicWords));
 console.log(`Exported ${publicEntries.length} Urdu entries (with classical-Urdu variants where present) and ${publicWords.length} Surahs to ${target}. English markdown and usage fields were excluded; features were included where present; master files were only read, including markdown_ur_cl where present.`);
