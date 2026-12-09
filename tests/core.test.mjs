@@ -88,11 +88,12 @@ test('today queue caps due reviews and new cards by the daily limits', () => {
       a7:{due:now - day, reviews:0}                               // never studied: new card
     }
   };
-  // Review cap 2 keeps only the two oldest due reviews; new cap 2 keeps two new cards.
-  assert.deepEqual(todayQueue(study, study.cards, now), ['a1','a2','a6','a7']);
+  // Review cap 2 keeps only the two oldest due reviews; new cap 2 keeps two new
+  // cards; the two pools interleave one-for-one starting with a review.
+  assert.deepEqual(todayQueue(study, study.cards, now), ['a1','a6','a2','a7']);
   // With the default 50/50 limits nothing is held back and tomorrow's reviews stay out.
   const open = {...study, settings:{}};
-  assert.deepEqual(todayQueue(open, study.cards, now), ['a1','a2','a3','a5','a6','a7']);
+  assert.deepEqual(todayQueue(open, study.cards, now), ['a1','a6','a2','a7','a3','a5']);
   // Zero limits leave nothing to study today.
   assert.deepEqual(todayQueue({...study, settings:{maxNew:0, maxReview:0}}, study.cards, now), []);
 });
@@ -137,13 +138,13 @@ test('studying a new card frees no slot for the next one until tomorrow', () => 
   assert.deepEqual(todayQueue({...study, progress}, cards, now), ['n2']);
   // Legacy progress without the introduced stamp falls back to updated-today:
   // l1 (graded today) uses the allowance, l2 (graded earlier) does not, so only
-  // one fresh card remains. Overdue reviews l1/l2 are asked before it.
+  // one fresh card remains. Overdue reviews l1/l2 interleave with it, review first.
   const legacy = {cards:['l1','l2','l3'], progress:{
     l1:{due:now - day, reviews:1, updatedAt:now}, // graded earlier today
     l2:{due:now - day, reviews:1, updatedAt:now - day}, // graded on an earlier day
     l3:{due:now - day, reviews:0}
   }, settings:{maxNew:2, maxReview:5}};
-  assert.deepEqual(todayQueue(legacy, legacy.cards, now), ['l1','l2','l3']);
+  assert.deepEqual(todayQueue(legacy, legacy.cards, now), ['l1','l3','l2']);
 });
 test('the daily new-card allowance resets the next day', () => {
   // Local times keep the day boundaries deterministic in every timezone.
@@ -174,8 +175,10 @@ test('studying a review card shrinks today review count immediately even with ov
     n3:{due:now - day, interval:0, ease:2.5, reviews:0}
   };
   const study = {cards, progress, settings:{maxNew:2, maxReview:2}};
-  assert.deepEqual(todayQueueBreakdown(study, cards, now), {reviews:['r1','r2'], fresh:['n1','n2'], queue:['r1','r2','n1','n2']});
+  assert.deepEqual(todayQueueBreakdown(study, cards, now), {reviews:['r1','r2'], fresh:['n1','n2'], queue:['r1','n1','r2','n2']});
   // Grading r1 as Easy consumes one review slot immediately instead of pulling r3 in.
+  // Reviews lead the interleaved queue; grading r1 pulls no new order change but
+  // consumes a review slot immediately instead of pulling r3 in.
   progress.r1 = schedule(progress.r1, 'easy', now);
   assert.deepEqual(todayQueueBreakdown(study, cards, now), {reviews:['r2'], fresh:['n1','n2'], queue:['r2','n1','n2']});
   // Grading r2 as Medium exhausts today's review allowance; only new cards remain.

@@ -160,7 +160,9 @@ export function studyLimits(study) {
 export function dayEnd(now = Date.now()) { const end = new Date(now); end.setHours(23,59,59,999); return end.getTime(); }
 export function dayStart(now = Date.now()) { const start = new Date(now); start.setHours(0,0,0,0); return start.getTime(); }
 // Today's queue: review cards due by the end of today (oldest due first, up to
-// Max Today Review) followed by brand-new cards (up to Max Today New). Both
+// Max Today Review) interleaved with brand-new cards (up to Max Today New), so
+// studying alternates one review, one new, one review, and so on; reviews keep
+// the lead when the two pools are uneven. Both
 // limits count cards already completed today (reviews completed today against
 // Max Today Review, and cards introduced today against Max Today New), so the
 // queue shrinks immediately as cards are studied instead of topping up until
@@ -192,7 +194,13 @@ export function todayQueueBreakdown(study, cards = study.cards || [], now = Date
     .sort((a, b) => (progress[a]?.due || 0) - (progress[b]?.due || 0));
   const fresh = cards.filter(id => (progress[id]?.reviews || 0) === 0)
     .slice(0, Math.max(0, limits.maxNew - introducedToday));
-  return {reviews, fresh, queue: [...reviews, ...fresh]};
+  // Interleave: one review, one new, one review, ... starting with a review.
+  const queue = [];
+  for (let i = 0; i < Math.max(reviews.length, fresh.length); i++) {
+    if (i < reviews.length) queue.push(reviews[i]);
+    if (i < fresh.length) queue.push(fresh[i]);
+  }
+  return {reviews, fresh, queue};
 }
 export function todayQueue(study, cards = study.cards || [], now = Date.now()) {
   return todayQueueBreakdown(study, cards, now).queue;
