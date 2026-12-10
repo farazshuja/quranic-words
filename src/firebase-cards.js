@@ -112,7 +112,7 @@ export class FirebaseCards {
           if (change.type === 'removed' && this.studies[change.doc.id]) {delete this.studies[change.doc.id]; changed = true;}
         }
         for (const snapshotDoc of snapshot.docs) {
-          if (snapshotDoc.metadata.hasPendingWrites()) continue; // our own write echoing back
+          if (snapshotDoc.metadata.hasPendingWrites) continue; // our own write echoing back
           const id = snapshotDoc.id, remote = snapshotDoc.data();
           const local = this.studies[id];
           const merged = mergeStudies(local, remote);
@@ -136,7 +136,7 @@ export class FirebaseCards {
       onSnapshot(collection(this.db, 'users', uid, 'cards'), snapshot => {
         let changed = false;
         for (const snapshotDoc of snapshot.docs) {
-          if (snapshotDoc.metadata.hasPendingWrites()) continue;
+          if (snapshotDoc.metadata.hasPendingWrites) continue;
           const card = snapshotDoc.data(), local = this.deck[snapshotDoc.id];
           if (!local || (card.updatedAt || 0) > (local.updatedAt || 0)) {this.deck[snapshotDoc.id] = {...card}; changed = true;}
         }
@@ -144,7 +144,7 @@ export class FirebaseCards {
         if (changed) {this.backup(); this.emit();}
       }, failed('cards')),
       onSnapshot(doc(this.db, 'users', uid, 'metadata', 'reading'), snapshotDoc => {
-        if (snapshotDoc.metadata.hasPendingWrites()) return;
+        if (snapshotDoc.metadata.hasPendingWrites) return;
         const data = snapshotDoc.data();
         if (data?.lastVerse && (data.updatedAt || 0) > (this.lastVerseUpdatedAt || 0)) {
           this.lastVerse = data.lastVerse; this.lastVerseUpdatedAt = data.updatedAt || 0; this.emit();
