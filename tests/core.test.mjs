@@ -187,9 +187,23 @@ test('studying a review card shrinks today review count immediately even with ov
   // Grading a new card Again still brings it back for recheck even with 0 review slots left.
   progress.n1 = schedule(progress.n1, 'failed', now);
   assert.deepEqual(todayQueueBreakdown(study, cards, now), {reviews:['n1'], fresh:['n2'], queue:['n1','n2']});
-  // Tomorrow the review allowance resets and r3, r4 appear.
+  // Tomorrow the review allowance resets and n1 (10min) + r3 (2d) appear.
   const tomorrow = todayQueueBreakdown(study, cards, now + day);
-  assert.deepEqual(tomorrow.reviews, ['r3','r4']);
+  assert.deepEqual(tomorrow.reviews, ['n1','r3']);
+});
+test('review cards are ordered by shortest interval first (< 10min before 1 day before 2 days)', () => {
+  const now = new Date(2026, 0, 15, 12).getTime(), day = 86400000;
+  const cards = ['d2', 'd1', 'd0'];
+  const progress = {
+    d2: {due: now - 2*day, interval: 2, ease: 2.5, reviews: 3, introduced: now - 10*day, updatedAt: now - 4*day},
+    d1: {due: now - day, interval: 1, ease: 2.5, reviews: 2, introduced: now - 10*day, updatedAt: now - 2*day},
+    d0: {due: now - day, interval: 1, ease: 2.5, reviews: 2, introduced: now - 10*day, updatedAt: now - 2*day}
+  };
+  const study = {cards, progress, settings: {maxNew: 0, maxReview: 50}};
+  assert.deepEqual(todayQueue(study, cards, now), ['d1', 'd0', 'd2']);
+  // Grading d0 as Again (< 10min) puts it ahead of both 1-day and 2-day cards.
+  progress.d0 = schedule(progress.d0, 'failed', now);
+  assert.deepEqual(todayQueue(study, cards, now), ['d0', 'd1', 'd2']);
 });
 test('standalone build preserves public inputs and publishes only explained entries with valid TOC roots', async () => {
   await syncData({optional: true});

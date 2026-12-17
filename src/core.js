@@ -185,13 +185,16 @@ export function todayQueueBreakdown(study, cards = study.cards || [], now = Date
     if (!card || !(card.reviews > 0) || isIntroducedToday(card)) return false;
     return (card.updatedAt || 0) >= start && (card.due || 0) > end;
   }).length;
+  const compareReview = (a, b) =>
+    (progress[a]?.interval || 0) - (progress[b]?.interval || 0) ||
+    (progress[a]?.due || 0) - (progress[b]?.due || 0);
   const dueReviewSet = new Set(cards.filter(id => {
     const card = progress[id];
     return (card?.reviews || 0) > 0 && !isIntroducedToday(card) && (card.due || 0) <= end;
-  }).sort((a, b) => (progress[a]?.due || 0) - (progress[b]?.due || 0))
+  }).sort(compareReview)
     .slice(0, Math.max(0, limits.maxReview - reviewedToday)));
   const reviews = cards.filter(id => dueReviewSet.has(id) || (isIntroducedToday(progress[id]) && (progress[id].due || 0) <= end))
-    .sort((a, b) => (progress[a]?.due || 0) - (progress[b]?.due || 0));
+    .sort(compareReview);
   const fresh = cards.filter(id => (progress[id]?.reviews || 0) === 0)
     .slice(0, Math.max(0, limits.maxNew - introducedToday));
   // Interleave: one review, one new, one review, ... starting with a review.
