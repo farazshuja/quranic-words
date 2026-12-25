@@ -14,7 +14,7 @@ const server = http.createServer(async (req, res) => {
     let isAppRoute = false;
     try {content = await readFile(file);}
     catch {
-      if (!/^\/(?:q\/\d+\/\d+|dictionary|study(?:\/[^/]+)?|privacy)\/?$/.test(requested)) throw new Error('Not found');
+      if (!/^\/(?:q\/\d+\/\d+|dictionary|study(?:\/[^/]+)?|themes(?:\/\d+)?|privacy)\/?$/.test(requested)) throw new Error('Not found');
       content = await readFile(path.join(root, 'index.html')); isAppRoute = true;
     }
     res.writeHead(200, {'Content-Type':isAppRoute ? types['.html'] : types[path.extname(file)] || 'application/octet-stream', 'Cache-Control':'no-cache'});

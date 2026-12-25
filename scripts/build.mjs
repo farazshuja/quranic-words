@@ -74,6 +74,7 @@ for (const entry of entries) {
 }
 for (const section of Object.keys(toc)) toc[section] = toc[section].filter(node => explainedIds.has(node.id) || node.children?.length);
 await mkdir(path.join(out, 'data/verses'), {recursive: true});
+await cp(path.join(master, 'themes'), path.join(out, 'data/themes'), {recursive: true});
 await mkdir(path.join(out, 'vendor'), {recursive: true});
 await cp(path.join(app, 'src'), path.join(out, 'src'), {recursive: true});
 await cp(path.join(app, 'src/sw.js'), path.join(out, 'sw.js'));

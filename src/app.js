@@ -47,6 +47,7 @@ function readLocation() {
   if (parts[0] === 'q' && parts.length >= 3) return {page:'read', reference:`${parts[1]}:${parts[2]}`, params, bare:null};
   if (parts[0] === 'dictionary') return {page:'dictionary', params, bare:null};
   if (parts[0] === 'study') return {page:'study', study:parts[1] || null, params, bare:null};
+  if (parts[0] === 'themes') return {page:'themes', surah:parts[1] ? parseInt(parts[1], 10) : null, params, bare:null};
   if (parts[0] === 'privacy') return {page:'privacy', params, bare:null};
   return {page:'read', reference:null, params, bare:null};
 }
@@ -482,7 +483,7 @@ async function beginSignIn() {
 function route({skipVerseLoad = false} = {}) {
   const state = readLocation();
   const page = state.page;
-  const valid = ['read','dictionary','study','privacy'].includes(page) ? page : 'read';
+  const valid = ['read','dictionary','study','themes','privacy'].includes(page) ? page : 'read';
   for (const section of document.querySelectorAll('.page')) section.hidden = section.id !== valid;
   for (const link of document.querySelectorAll('nav a')) {
     link.classList.toggle('active', link.dataset.page === valid);
@@ -518,6 +519,9 @@ function route({skipVerseLoad = false} = {}) {
       const cardId = findEntryReference(cardRef);
       if (cardId) {entryContext={type:'read',ids:currentWords.map(word=>word.entryId).filter(id=>entries.has(id)),reference:currentRef}; dialogId=cardId; $('#dialog-card').innerHTML=entryCard(cardId,true); if(!$('#detail-dialog').open) $('#detail-dialog').showModal();}
     }
+  }
+  if (valid === 'themes') {
+    void renderThemes(state.surah);
   }
   if (valid === 'study') {
     if (state.study) {
@@ -575,7 +579,7 @@ document.addEventListener('click', async event => {
   const routeLink = event.target.closest('a[data-page], a.brand, footer a[href="privacy"]');
   if (routeLink) {
     event.preventDefault();
-    const target = routeLink.dataset.page === 'dictionary' ? '/dictionary' : routeLink.dataset.page === 'study' ? '/study' : routeLink.dataset.page === 'read' || routeLink.classList.contains('brand') ? `/q/${currentRef.replace(':','/')}` : '/privacy';
+    const target = routeLink.dataset.page === 'dictionary' ? '/dictionary' : routeLink.dataset.page === 'study' ? '/study' : routeLink.dataset.page === 'themes' ? '/themes' : routeLink.dataset.page === 'read' || routeLink.classList.contains('brand') ? `/q/${currentRef.replace(':','/')}` : '/privacy';
     writeLocation(target); route(); return;
   }
   const button = event.target.closest('button');
@@ -740,6 +744,199 @@ if (!('closedBy' in HTMLDialogElement.prototype)) {
     dialog.addEventListener('pointerup', (e) => { if (pressedOutside && outside(e, dialog)) dialog.close(); });
   }
 }
+let themesSurahs = null;
+const themesCache = new Map();
+let themesLang = readLocal('qw.themesLang', 'ur');
+let themesExpandedId = 1;
+
+async function renderThemes(surahNum = null) {
+  const area = $('#themes-area');
+  if (!area) return;
+  if (!themesSurahs) {
+    area.innerHTML = '<div class="empty">Loading Surahs…</div>';
+    try {
+      const res = await fetch('data/themes/surahs.json');
+      if (!res.ok) throw new Error('Failed to load Surah list.');
+      themesSurahs = await res.json();
+    } catch (error) {
+      area.innerHTML = `<div class="empty">${esc(error.message)}</div>`;
+      return;
+    }
+  }
+  const isUr = themesLang === 'ur';
+  const dir = isUr ? 'rtl' : 'ltr';
+  const langToggleBtn = `<button type="button" id="themes-lang-toggle" class="button secondary themes-lang-btn">${isUr ? 'English' : 'اردو'}</button>`;
+
+  if (!surahNum) {
+    area.innerHTML = `
+      <div class="themes-header" dir="${dir}">
+        <div>
+          <h1>${isUr ? 'موضوعاتی قرآن' : 'Thematic Quran'}</h1>
+          <p class="muted">${isUr ? 'سورتوں کا منظم و مربوط موضوعاتی خاکہ' : 'Interactive thematic overview of the Surahs'}</p>
+        </div>
+        ${langToggleBtn}
+      </div>
+      <div class="themes-grid" dir="${dir}">
+        ${themesSurahs.map(s => {
+          const name = isUr ? `سورۃ ${s.ur}` : s.en;
+          const type = isUr ? s.typeUr : s.typeEn;
+          const verses = isUr ? `${s.v} آیات` : `${s.v} verses`;
+          const badge = s.ready
+            ? `<span class="themes-badge ready">${isUr ? 'مکمل' : 'Available'}</span>`
+            : `<span class="themes-badge">${isUr ? 'جلد' : 'Soon'}</span>`;
+          return `<a href="themes/${s.n}" class="themes-surah-card${s.ready ? ' is-ready' : ''}" data-surah="${s.n}">
+            <span class="themes-surah-num">${s.n}</span>
+            <span class="themes-surah-info">
+              <strong class="themes-surah-name">${esc(name)}</strong>
+              <span class="themes-surah-meta">${esc(type)} • ${esc(verses)}</span>
+            </span>
+            ${badge}
+          </a>`;
+        }).join('')}
+      </div>`;
+    $('#themes-lang-toggle')?.addEventListener('click', () => {
+      themesLang = isUr ? 'en' : 'ur';
+      storeLocal('qw.themesLang', themesLang);
+      void renderThemes(null);
+    });
+    for (const card of area.querySelectorAll('.themes-surah-card')) {
+      card.addEventListener('click', event => {
+        event.preventDefault();
+        themesExpandedId = 1;
+        writeLocation(`/themes/${card.dataset.surah}`);
+        route();
+      });
+    }
+    return;
+  }
+
+  const meta = themesSurahs.find(s => s.n === surahNum);
+  if (!meta) {
+    writeLocation('/themes', {}, true);
+    void renderThemes(null);
+    return;
+  }
+  const backBtn = `<button type="button" id="themes-back" class="button secondary">${isUr ? '← فہرست' : '← All Surahs'}</button>`;
+  if (!meta.ready) {
+    const title = isUr ? `سورۃ ${meta.ur}` : `Surah ${meta.en}`;
+    const info = isUr ? `سورت #${meta.n} • ${meta.typeUr} • ${meta.v} آیات` : `Surah #${meta.n} • ${meta.typeEn} • ${meta.v} verses`;
+    const msg = isUr ? 'اس سورت کا موضوعاتی خاکہ جلد شامل کیا جائے گا۔' : 'The interactive thematic overview for this Surah will be added soon.';
+    area.innerHTML = `
+      <div class="themes-header" dir="${dir}">
+        <div class="themes-actions">${backBtn}${langToggleBtn}</div>
+      </div>
+      <div class="themes-placeholder" dir="${dir}">
+        <h2>${esc(title)}</h2>
+        <p class="muted">${esc(info)}</p>
+        <p>${esc(msg)}</p>
+      </div>`;
+    $('#themes-back')?.addEventListener('click', () => { writeLocation('/themes'); route(); });
+    $('#themes-lang-toggle')?.addEventListener('click', () => {
+      themesLang = isUr ? 'en' : 'ur';
+      storeLocal('qw.themesLang', themesLang);
+      void renderThemes(surahNum);
+    });
+    return;
+  }
+
+  let data = themesCache.get(surahNum);
+  if (!data) {
+    area.innerHTML = '<div class="empty">Loading thematic overview…</div>';
+    try {
+      const res = await fetch(`data/themes/${surahNum}.json`);
+      if (!res.ok) throw new Error('Failed to load Surah thematic data.');
+      data = await res.json();
+      themesCache.set(surahNum, data);
+    } catch (error) {
+      area.innerHTML = `<div class="empty">${esc(error.message)}</div>`;
+      return;
+    }
+  }
+
+  const t = data.ui[themesLang];
+  const linkLabel = t.linkLabel || (isUr ? 'ربطِ مضمون:' : 'Connection:');
+  area.innerHTML = `
+    <div class="themes-overview" dir="${dir}" lang="${themesLang}">
+      <div class="themes-header">
+        <div class="themes-actions">${backBtn}${langToggleBtn}</div>
+      </div>
+      <div class="themes-title-block">
+        <h1>${esc(t.pageTitle)}</h1>
+        <div class="themes-legend">
+          <span class="muted">${esc(t.metaLine)}</span>
+          <span class="themes-legend-item"><i class="themes-dot law"></i>${esc(t.legendLaw)}</span>
+          <span class="themes-legend-item"><i class="themes-dot belief"></i>${esc(t.legendBelief)}</span>
+        </div>
+        <div id="themes-bar" class="themes-bar" role="group" aria-label="Proportional verse distribution">
+          ${data.sections.map(sec => {
+            const pct = (sec.count / data.totalVerses) * 100;
+            const range = isUr ? sec.rangeUr : sec.rangeEn;
+            return `<button type="button" class="themes-bar-seg ${sec.category === 'law' ? 'law' : 'belief'}${themesExpandedId === sec.id ? ' active' : ''}" style="width:${pct}%" data-sec="${sec.id}" title="${esc(`${range} (${sec.count})`)}"></button>`;
+          }).join('')}
+        </div>
+      </div>
+      <div id="themes-sections" class="themes-sections">
+        ${data.sections.map((sec, idx) => {
+          const isOpen = themesExpandedId === sec.id;
+          const secData = sec[themesLang];
+          const range = isUr ? sec.rangeUr : sec.rangeEn;
+          const versesLabel = isUr ? 'آیات' : 'verses';
+          const nums = (sec.rangeEn || '').match(/\d+/g) || [];
+          const quranRange = nums.length >= 2 ? `${nums[0]}-${nums[1]}` : (nums[0] || '');
+          const quranUrl = quranRange ? `https://quran.com/${surahNum}/${quranRange}` : `https://quran.com/${surahNum}`;
+          return `<article id="themes-card-${sec.id}" class="themes-sec-card ${sec.category === 'law' ? 'law' : 'belief'}${isOpen ? ' open' : ''}">
+            <div class="themes-sec-header">
+              <div>
+                <a class="themes-sec-range" href="${quranUrl}" target="_blank" rel="noopener">${esc(range)} • ${sec.count} ${versesLabel} ↗</a>
+                <h2>${esc(secData.heading)}</h2>
+              </div>
+              <button type="button" class="themes-sec-toggle themes-chevron" data-sec="${sec.id}" aria-expanded="${isOpen ? 'true' : 'false'}" aria-label="${isUr ? 'تفصیل دیکھیں یا چھپائیں' : 'Toggle section'}">▾</button>
+            </div>
+            <div class="themes-sec-body"${isOpen ? '' : ' hidden'}>
+              <p>${esc(secData.topics)}</p>
+              ${secData.linkToNext ? `<div class="themes-sec-link"><strong>${esc(linkLabel)}</strong> <span>${esc(secData.linkToNext)}</span></div>` : ''}
+            </div>
+          </article>${idx < data.sections.length - 1 ? '<div class="themes-connector" aria-hidden="true">↓</div>' : ''}`;
+        }).join('')}
+      </div>
+      <div class="themes-closing">
+        <div class="themes-closing-card">
+          <h3>${esc(t.closingThemeTitle)}</h3>
+          <p class="muted">${esc(t.closingThemeText)}</p>
+          <hr>
+          <h4>${esc(t.closingConnTitle)}</h4>
+          <p class="muted">${esc(t.closingConnText)}</p>
+        </div>
+        <div class="themes-closing-card">
+          <h4>${esc(t.closingNoteTitle)}</h4>
+          <p class="muted">${esc(t.closingNoteText)}</p>
+        </div>
+      </div>
+    </div>`;
+
+  $('#themes-back')?.addEventListener('click', () => { writeLocation('/themes'); route(); });
+  $('#themes-lang-toggle')?.addEventListener('click', () => {
+    themesLang = isUr ? 'en' : 'ur';
+    storeLocal('qw.themesLang', themesLang);
+    void renderThemes(surahNum);
+  });
+  for (const seg of area.querySelectorAll('.themes-bar-seg')) {
+    seg.addEventListener('click', () => {
+      themesExpandedId = parseInt(seg.dataset.sec, 10);
+      void renderThemes(surahNum).then(() => {
+        document.getElementById(`themes-card-${themesExpandedId}`)?.scrollIntoView({behavior:'smooth', block:'center'});
+      });
+    });
+  }
+  for (const btn of area.querySelectorAll('.themes-sec-toggle')) {
+    btn.addEventListener('click', () => {
+      const id = parseInt(btn.dataset.sec, 10);
+      themesExpandedId = themesExpandedId === id ? null : id;
+      void renderThemes(surahNum);
+    });
+  }
+}
+
 window.addEventListener('popstate', () => {if (manifest) route();});
 window.addEventListener('online', () => {if (cloud?.authorized) void cloud.sync();});
 // Signed-in devices pull the latest remote cards and studies whenever the app

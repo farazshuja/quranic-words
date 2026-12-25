@@ -1,0 +1,916 @@
+[
+  {
+    "n": 1,
+    "ur": "الفاتحہ",
+    "en": "Al-Fatihah",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 7
+  },
+  {
+    "n": 2,
+    "ur": "البقرہ",
+    "en": "Al-Baqarah",
+    "typeUr": "مدنی",
+    "typeEn": "Madani",
+    "v": 286
+  },
+  {
+    "n": 3,
+    "ur": "آل عمران",
+    "en": "Ali 'Imran",
+    "typeUr": "مدنی",
+    "typeEn": "Madani",
+    "v": 200
+  },
+  {
+    "n": 4,
+    "ur": "النساء",
+    "en": "An-Nisa",
+    "typeUr": "مدنی",
+    "typeEn": "Madani",
+    "v": 176
+  },
+  {
+    "n": 5,
+    "ur": "المائدہ",
+    "en": "Al-Ma'idah",
+    "typeUr": "مدنی",
+    "typeEn": "Madani",
+    "v": 120,
+    "ready": true
+  },
+  {
+    "n": 6,
+    "ur": "الانعام",
+    "en": "Al-An'am",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 165,
+    "ready": true
+  },
+  {
+    "n": 7,
+    "ur": "الاعراف",
+    "en": "Al-A'raf",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 206
+  },
+  {
+    "n": 8,
+    "ur": "الانفال",
+    "en": "Al-Anfal",
+    "typeUr": "مدنی",
+    "typeEn": "Madani",
+    "v": 75
+  },
+  {
+    "n": 9,
+    "ur": "التوبہ",
+    "en": "At-Tawbah",
+    "typeUr": "مدنی",
+    "typeEn": "Madani",
+    "v": 129
+  },
+  {
+    "n": 10,
+    "ur": "یونس",
+    "en": "Yunus",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 109
+  },
+  {
+    "n": 11,
+    "ur": "ہود",
+    "en": "Hud",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 123
+  },
+  {
+    "n": 12,
+    "ur": "یوسف",
+    "en": "Yusuf",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 111
+  },
+  {
+    "n": 13,
+    "ur": "الرعد",
+    "en": "Ar-Ra'd",
+    "typeUr": "مدنی",
+    "typeEn": "Madani",
+    "v": 43
+  },
+  {
+    "n": 14,
+    "ur": "ابراہیم",
+    "en": "Ibrahim",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 52
+  },
+  {
+    "n": 15,
+    "ur": "الحجر",
+    "en": "Al-Hijr",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 99
+  },
+  {
+    "n": 16,
+    "ur": "النحل",
+    "en": "An-Nahl",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 128
+  },
+  {
+    "n": 17,
+    "ur": "الاسراء",
+    "en": "Al-Isra",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 111
+  },
+  {
+    "n": 18,
+    "ur": "الکہف",
+    "en": "Al-Kahf",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 110
+  },
+  {
+    "n": 19,
+    "ur": "مریم",
+    "en": "Maryam",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 98
+  },
+  {
+    "n": 20,
+    "ur": "طٰہٰ",
+    "en": "Taha",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 135
+  },
+  {
+    "n": 21,
+    "ur": "الانبیاء",
+    "en": "Al-Anbiya",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 112
+  },
+  {
+    "n": 22,
+    "ur": "الحج",
+    "en": "Al-Hajj",
+    "typeUr": "مدنی",
+    "typeEn": "Madani",
+    "v": 78
+  },
+  {
+    "n": 23,
+    "ur": "المؤمنون",
+    "en": "Al-Mu'minun",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 118
+  },
+  {
+    "n": 24,
+    "ur": "النور",
+    "en": "An-Nur",
+    "typeUr": "مدنی",
+    "typeEn": "Madani",
+    "v": 64
+  },
+  {
+    "n": 25,
+    "ur": "الفرقان",
+    "en": "Al-Furqan",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 77
+  },
+  {
+    "n": 26,
+    "ur": "الشعراء",
+    "en": "Ash-Shu'ara",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 227
+  },
+  {
+    "n": 27,
+    "ur": "النمل",
+    "en": "An-Naml",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 93
+  },
+  {
+    "n": 28,
+    "ur": "القصص",
+    "en": "Al-Qasas",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 88
+  },
+  {
+    "n": 29,
+    "ur": "العنکبوت",
+    "en": "Al-'Ankabut",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 69
+  },
+  {
+    "n": 30,
+    "ur": "الروم",
+    "en": "Ar-Rum",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 60
+  },
+  {
+    "n": 31,
+    "ur": "لقمان",
+    "en": "Luqman",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 34
+  },
+  {
+    "n": 32,
+    "ur": "السجدہ",
+    "en": "As-Sajdah",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 30
+  },
+  {
+    "n": 33,
+    "ur": "الاحزاب",
+    "en": "Al-Ahzab",
+    "typeUr": "مدنی",
+    "typeEn": "Madani",
+    "v": 73
+  },
+  {
+    "n": 34,
+    "ur": "سبا",
+    "en": "Saba",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 54
+  },
+  {
+    "n": 35,
+    "ur": "فاطر",
+    "en": "Fatir",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 45
+  },
+  {
+    "n": 36,
+    "ur": "یٰسٓ",
+    "en": "Ya-Sin",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 83
+  },
+  {
+    "n": 37,
+    "ur": "الصافات",
+    "en": "As-Saffat",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 182
+  },
+  {
+    "n": 38,
+    "ur": "صٓ",
+    "en": "Sad",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 88
+  },
+  {
+    "n": 39,
+    "ur": "الزمر",
+    "en": "Az-Zumar",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 75
+  },
+  {
+    "n": 40,
+    "ur": "غافر",
+    "en": "Ghafir",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 85
+  },
+  {
+    "n": 41,
+    "ur": "فصلت",
+    "en": "Fussilat",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 54
+  },
+  {
+    "n": 42,
+    "ur": "الشوریٰ",
+    "en": "Ash-Shuraa",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 53
+  },
+  {
+    "n": 43,
+    "ur": "الزخرف",
+    "en": "Az-Zukhruf",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 89
+  },
+  {
+    "n": 44,
+    "ur": "الدخان",
+    "en": "Ad-Dukhan",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 59
+  },
+  {
+    "n": 45,
+    "ur": "الجاثیہ",
+    "en": "Al-Jathiyah",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 37
+  },
+  {
+    "n": 46,
+    "ur": "الاحقاف",
+    "en": "Al-Ahqaf",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 35
+  },
+  {
+    "n": 47,
+    "ur": "محمد",
+    "en": "Muhammad",
+    "typeUr": "مدنی",
+    "typeEn": "Madani",
+    "v": 38
+  },
+  {
+    "n": 48,
+    "ur": "الفتح",
+    "en": "Al-Fath",
+    "typeUr": "مدنی",
+    "typeEn": "Madani",
+    "v": 29
+  },
+  {
+    "n": 49,
+    "ur": "الحجرات",
+    "en": "Al-Hujurat",
+    "typeUr": "مدنی",
+    "typeEn": "Madani",
+    "v": 18
+  },
+  {
+    "n": 50,
+    "ur": "قٓ",
+    "en": "Qaf",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 45
+  },
+  {
+    "n": 51,
+    "ur": "الذاریات",
+    "en": "Adh-Dhariyat",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 60
+  },
+  {
+    "n": 52,
+    "ur": "الطور",
+    "en": "At-Tur",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 49
+  },
+  {
+    "n": 53,
+    "ur": "النجم",
+    "en": "An-Najm",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 62
+  },
+  {
+    "n": 54,
+    "ur": "القمر",
+    "en": "Al-Qamar",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 55
+  },
+  {
+    "n": 55,
+    "ur": "الرحمٰن",
+    "en": "Ar-Rahman",
+    "typeUr": "مدنی",
+    "typeEn": "Madani",
+    "v": 78
+  },
+  {
+    "n": 56,
+    "ur": "الواقعہ",
+    "en": "Al-Waqi'ah",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 96
+  },
+  {
+    "n": 57,
+    "ur": "الحدید",
+    "en": "Al-Hadid",
+    "typeUr": "مدنی",
+    "typeEn": "Madani",
+    "v": 29
+  },
+  {
+    "n": 58,
+    "ur": "المجادلہ",
+    "en": "Al-Mujadila",
+    "typeUr": "مدنی",
+    "typeEn": "Madani",
+    "v": 22
+  },
+  {
+    "n": 59,
+    "ur": "الحشر",
+    "en": "Al-Hashr",
+    "typeUr": "مدنی",
+    "typeEn": "Madani",
+    "v": 24
+  },
+  {
+    "n": 60,
+    "ur": "الممتحنہ",
+    "en": "Al-Mumtahanah",
+    "typeUr": "مدنی",
+    "typeEn": "Madani",
+    "v": 13
+  },
+  {
+    "n": 61,
+    "ur": "الصف",
+    "en": "As-Saf",
+    "typeUr": "مدنی",
+    "typeEn": "Madani",
+    "v": 14
+  },
+  {
+    "n": 62,
+    "ur": "الجمعہ",
+    "en": "Al-Jumu'ah",
+    "typeUr": "مدنی",
+    "typeEn": "Madani",
+    "v": 11
+  },
+  {
+    "n": 63,
+    "ur": "المنافقون",
+    "en": "Al-Munafiqun",
+    "typeUr": "مدنی",
+    "typeEn": "Madani",
+    "v": 11
+  },
+  {
+    "n": 64,
+    "ur": "التغابن",
+    "en": "At-Taghabun",
+    "typeUr": "مدنی",
+    "typeEn": "Madani",
+    "v": 18
+  },
+  {
+    "n": 65,
+    "ur": "الطلاق",
+    "en": "At-Talaq",
+    "typeUr": "مدنی",
+    "typeEn": "Madani",
+    "v": 12
+  },
+  {
+    "n": 66,
+    "ur": "التحریم",
+    "en": "At-Tahrim",
+    "typeUr": "مدنی",
+    "typeEn": "Madani",
+    "v": 12
+  },
+  {
+    "n": 67,
+    "ur": "الملک",
+    "en": "Al-Mulk",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 30
+  },
+  {
+    "n": 68,
+    "ur": "القلم",
+    "en": "Al-Qalam",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 52
+  },
+  {
+    "n": 69,
+    "ur": "الحاقہ",
+    "en": "Al-Haqqah",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 52
+  },
+  {
+    "n": 70,
+    "ur": "المعارج",
+    "en": "Al-Ma'arij",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 44
+  },
+  {
+    "n": 71,
+    "ur": "نوح",
+    "en": "Nuh",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 28
+  },
+  {
+    "n": 72,
+    "ur": "الجن",
+    "en": "Al-Jinn",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 28
+  },
+  {
+    "n": 73,
+    "ur": "المزمل",
+    "en": "Al-Muzzammil",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 20
+  },
+  {
+    "n": 74,
+    "ur": "المدثر",
+    "en": "Al-Muddaththir",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 56
+  },
+  {
+    "n": 75,
+    "ur": "القیامہ",
+    "en": "Al-Qiyamah",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 40
+  },
+  {
+    "n": 76,
+    "ur": "الانسان",
+    "en": "Al-Insan",
+    "typeUr": "مدنی",
+    "typeEn": "Madani",
+    "v": 31
+  },
+  {
+    "n": 77,
+    "ur": "المرسلات",
+    "en": "Al-Mursalat",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 50
+  },
+  {
+    "n": 78,
+    "ur": "النبا",
+    "en": "An-Naba",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 40
+  },
+  {
+    "n": 79,
+    "ur": "النازعات",
+    "en": "An-Nazi'at",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 46
+  },
+  {
+    "n": 80,
+    "ur": "عبس",
+    "en": "'Abasa",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 42
+  },
+  {
+    "n": 81,
+    "ur": "التکویر",
+    "en": "At-Takwir",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 29
+  },
+  {
+    "n": 82,
+    "ur": "الانفطار",
+    "en": "Al-Infitar",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 19
+  },
+  {
+    "n": 83,
+    "ur": "المطففین",
+    "en": "Al-Mutaffifin",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 36
+  },
+  {
+    "n": 84,
+    "ur": "الانشقاق",
+    "en": "Al-Inshiqaq",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 25
+  },
+  {
+    "n": 85,
+    "ur": "البروج",
+    "en": "Al-Buruj",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 22
+  },
+  {
+    "n": 86,
+    "ur": "الطارق",
+    "en": "At-Tariq",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 17
+  },
+  {
+    "n": 87,
+    "ur": "الاعلیٰ",
+    "en": "Al-A'la",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 19
+  },
+  {
+    "n": 88,
+    "ur": "الغاشیہ",
+    "en": "Al-Ghashiyah",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 26
+  },
+  {
+    "n": 89,
+    "ur": "الفجر",
+    "en": "Al-Fajr",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 30
+  },
+  {
+    "n": 90,
+    "ur": "البلد",
+    "en": "Al-Balad",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 20
+  },
+  {
+    "n": 91,
+    "ur": "الشمس",
+    "en": "Ash-Shams",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 15
+  },
+  {
+    "n": 92,
+    "ur": "اللیل",
+    "en": "Al-Layl",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 21
+  },
+  {
+    "n": 93,
+    "ur": "الضحیٰ",
+    "en": "Ad-Duhaa",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 11
+  },
+  {
+    "n": 94,
+    "ur": "الشرح",
+    "en": "Ash-Sharh",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 8
+  },
+  {
+    "n": 95,
+    "ur": "التین",
+    "en": "At-Tin",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 8
+  },
+  {
+    "n": 96,
+    "ur": "العلق",
+    "en": "Al-'Alaq",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 19
+  },
+  {
+    "n": 97,
+    "ur": "القدر",
+    "en": "Al-Qadr",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 5
+  },
+  {
+    "n": 98,
+    "ur": "البینہ",
+    "en": "Al-Bayyinah",
+    "typeUr": "مدنی",
+    "typeEn": "Madani",
+    "v": 8
+  },
+  {
+    "n": 99,
+    "ur": "الزلزلہ",
+    "en": "Az-Zalzalah",
+    "typeUr": "مدنی",
+    "typeEn": "Madani",
+    "v": 8
+  },
+  {
+    "n": 100,
+    "ur": "العادیات",
+    "en": "Al-'Adiyat",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 11
+  },
+  {
+    "n": 101,
+    "ur": "القارعہ",
+    "en": "Al-Qari'ah",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 11
+  },
+  {
+    "n": 102,
+    "ur": "التکاثر",
+    "en": "At-Takathur",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 8
+  },
+  {
+    "n": 103,
+    "ur": "العصر",
+    "en": "Al-'Asr",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 3
+  },
+  {
+    "n": 104,
+    "ur": "الہمزہ",
+    "en": "Al-Humazah",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 9
+  },
+  {
+    "n": 105,
+    "ur": "الفیل",
+    "en": "Al-Fil",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 5
+  },
+  {
+    "n": 106,
+    "ur": "قریش",
+    "en": "Quraysh",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 4
+  },
+  {
+    "n": 107,
+    "ur": "الماعون",
+    "en": "Al-Ma'un",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 7
+  },
+  {
+    "n": 108,
+    "ur": "الکوثر",
+    "en": "Al-Kawthar",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 3
+  },
+  {
+    "n": 109,
+    "ur": "الکافرون",
+    "en": "Al-Kafirun",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 6
+  },
+  {
+    "n": 110,
+    "ur": "النصر",
+    "en": "An-Nasr",
+    "typeUr": "مدنی",
+    "typeEn": "Madani",
+    "v": 3
+  },
+  {
+    "n": 111,
+    "ur": "المسد",
+    "en": "Al-Masad",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 5
+  },
+  {
+    "n": 112,
+    "ur": "الاخلاص",
+    "en": "Al-Ikhlas",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 4
+  },
+  {
+    "n": 113,
+    "ur": "الفلق",
+    "en": "Al-Falaq",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 5
+  },
+  {
+    "n": 114,
+    "ur": "الناس",
+    "en": "An-Nas",
+    "typeUr": "مکی",
+    "typeEn": "Makki",
+    "v": 6
+  }
+]
