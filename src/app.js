@@ -6,7 +6,7 @@ import {LocalCards} from './local-cards.js';
 const $ = selector => document.querySelector(selector);
 // Deployments may live in a subdirectory (e.g. GitHub Pages project sites); routes are appended to this root.
 const APP_ROOT = (() => {
-  const routes = ['q', 'dictionary', 'study', 'privacy'];
+  const routes = ['q', 'dictionary', 'study', 'themes', 'privacy'];
   const parts = location.pathname.split('/').filter(Boolean);
   let depth = 0;
   while (depth < parts.length && !routes.includes(parts[depth])) depth++;
@@ -867,13 +867,6 @@ async function renderThemes(surahNum = null) {
           <span class="themes-legend-item"><i class="themes-dot law"></i>${esc(t.legendLaw)}</span>
           <span class="themes-legend-item"><i class="themes-dot belief"></i>${esc(t.legendBelief)}</span>
         </div>
-        <div id="themes-bar" class="themes-bar" role="group" aria-label="Proportional verse distribution">
-          ${data.sections.map(sec => {
-            const pct = (sec.count / data.totalVerses) * 100;
-            const range = isUr ? sec.rangeUr : sec.rangeEn;
-            return `<button type="button" class="themes-bar-seg ${sec.category === 'law' ? 'law' : 'belief'}${themesExpandedId === sec.id ? ' active' : ''}" style="width:${pct}%" data-sec="${sec.id}" title="${esc(`${range} (${sec.count})`)}"></button>`;
-          }).join('')}
-        </div>
       </div>
       <div id="themes-sections" class="themes-sections">
         ${data.sections.map((sec, idx) => {
@@ -920,14 +913,6 @@ async function renderThemes(surahNum = null) {
     storeLocal('qw.themesLang', themesLang);
     void renderThemes(surahNum);
   });
-  for (const seg of area.querySelectorAll('.themes-bar-seg')) {
-    seg.addEventListener('click', () => {
-      themesExpandedId = parseInt(seg.dataset.sec, 10);
-      void renderThemes(surahNum).then(() => {
-        document.getElementById(`themes-card-${themesExpandedId}`)?.scrollIntoView({behavior:'smooth', block:'center'});
-      });
-    });
-  }
   for (const btn of area.querySelectorAll('.themes-sec-toggle')) {
     btn.addEventListener('click', () => {
       const id = parseInt(btn.dataset.sec, 10);

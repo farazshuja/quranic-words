@@ -3,144 +3,195 @@
   "sections": [
     {
       "id": 1,
-      "rangeUr": "آیات 1 تا 11",
-      "rangeEn": "Verses 1–11",
-      "count": 11,
+      "rangeUr": "آیات 1 تا 5",
+      "rangeEn": "Verses 1–5",
+      "count": 5,
       "category": "law",
       "ur": {
-        "heading": "عہد و پیمان، عبادات اور انصاف کی بنیادیں",
-        "topics": "آغاز میں معاہدوں کو پورا کرنے کا حکم (1)، حلال و حرام جانوروں اور خوراک کے احکام (1 تا 5)، حجۃ الوداع کے موقع پر تکمیلِ دین کا اعلان (3)، وضو اور تیمم کا طریقہ (6)، اور دشمنوں کے ساتھ بھی غیر متزلزل انصاف قائم رکھنے کی تاکید (8 تا 11)۔",
-        "linkToNext": "اہلِ ایمان کو عہد اور روزمرہ فرائض کا پابند بنانے کے بعد، سورت پچھلی امتوں کے طرزِ عمل کی طرف متوجہ ہوتی ہے۔"
+        "heading": "عہدِ الٰہی، شعائرِ دین اور تکمیلِ شریعت",
+        "topics": "امتِ مسلمہ کو اللہ کے تمام عہد پورے کرنے کا حکم، شعائرِ الٰہی اور حرمتِ احرام کا تحفظ، نیکی و تقویٰ میں تعاون، حلال و حرام خوراک کی تکمیل، اور تکمیلِ دین و اتمامِ نعمت کا اعلان۔",
+        "linkToNext": "عہد اور خوراک کے احکام کے بعد، سورت طہارت کے احکام کے ذریعے شکرگزاری اور عہد کی تجدید کراتی ہے۔"
       },
       "en": {
-        "heading": "Foundations of Covenant, Sacred Rites & Justice",
-        "topics": "Opening command to honor contracts (1), dietary laws and unlawful animals (1–5), perfection of the religion on the Farewell Pilgrimage (3), ablution (wudu) and dry purification (tayammum) (6), and upholding unwavering justice even toward enemies (8–11).",
-        "linkToNext": "Having bound believers to their covenants and daily duties, the surah turns to how earlier communities responded when given similar pledges."
+        "heading": "Divine Covenant, Sacred Symbols & Perfection of Religion",
+        "topics": "Commanding the Muslim Ummah to fulfill every covenant with Allah, upholding the sanctity of Sacred Months and Ihram, cooperating in righteousness, finalizing dietary laws, and declaring the perfection of Din and completion of favor.",
+        "linkToNext": "After establishing the covenant and dietary laws, the surah turns to purification rites as a reminder of gratitude and obedience."
       }
     },
     {
       "id": 2,
-      "rangeUr": "آیات 12 تا 26",
-      "rangeEn": "Verses 12–26",
-      "count": 15,
-      "category": "belief",
+      "rangeUr": "آیات 6 تا 11",
+      "rangeEn": "Verses 6–11",
+      "count": 6,
+      "category": "law",
       "ur": {
-        "heading": "پچھلی امتوں کی عہد شکنی",
-        "topics": "بنی اسرائیل اور عیسائیوں سے لیے گئے عہد کی یاد دہانی (12 تا 19)، آسمانی کتابوں میں تحریف اور حضرت عیسیٰؑ کے بارے میں الوہیت کے دعووں کا رد، اور حضرت موسیٰؑ کے مقدس سرزمین میں داخل ہونے کے حکم سے انکار اور چالیس سالہ بھٹکن (20 تا 26)۔",
-        "linkToNext": "اجتماعی نافرمانی کے بعد، بیان انسانی تاریخ کے پہلے انفرادی حسد اور قتل کے واقعے کی طرف سمٹ جاتا ہے۔"
+        "heading": "طہارت، شکرگزاری اور غیر متزلزل انصاف",
+        "topics": "وضو اور تیمم کا حکم تاکہ اللہ کی نعمت پر شکرگزاری اور 'سمعنا و اطعنا' کا عہد تازہ رہے (6 تا 7)، اور دشمنوں کی عداوت کے باوجود حق و انصاف پر قائم رہنے کی تاکید (8 تا 11)۔",
+        "linkToNext": "امتِ مسلمہ کو عہد کا پابند بنانے کے بعد، سورت پچھلی امتوں کی عہد شکنی کی تاریخ بیان کرتی ہے۔"
       },
       "en": {
-        "heading": "Broken Covenants of Earlier Communities",
-        "topics": "Reminders of the pledges taken from the Children of Israel and the Christians (12–19), distortion of scripture, claims of divine sonship, and Musa's command to enter the holy land which his people refused, leading to forty years of wandering (20–26).",
-        "linkToNext": "From collective rebellion against divine command, the narrative narrows to the very first individual act of envy and bloodshed in human history."
+        "heading": "Purification, Gratitude & Unwavering Justice",
+        "topics": "The command of wudu and concession of tayammum as purification and gratitude for the pledge of 'We hear and we obey' (6–7), and standing firm on truth and justice despite enemy hostility (8–11).",
+        "linkToNext": "Having bound the Muslim Ummah to its covenant, the surah turns to the history of covenant-breaking by earlier communities."
       }
     },
     {
       "id": 3,
+      "rangeUr": "آیات 12 تا 19",
+      "rangeEn": "Verses 12–19",
+      "count": 8,
+      "category": "belief",
+      "ur": {
+        "heading": "یہود و نصاریٰ کی عہد شکنی اور اتمامِ حجت",
+        "topics": "بنی اسرائیل اور نصاریٰ سے لیے گئے میثاق اور ان کی عہد شکنی کے نتائج (12 تا 14)، اہلِ کتاب کو قرآن و رسولؐ کی روشنی کی طرف دعوت، مسیحؑ کی الوہیت کی تردید اور اتمامِ حجت (15 تا 19)۔",
+        "linkToNext": "عہد شکنی کے عمومی بیان کے بعد، سورت بنی اسرائیل کی تاریخ سے اس کی ایک نمایاں مثال پیش کرتی ہے۔"
+      },
+      "en": {
+        "heading": "Broken Covenants of Jews & Christians and Decisive Proof",
+        "topics": "The covenants taken from the Children of Israel and the Christians and the consequences of their breach (12–14), inviting the People of the Book to the light of the Quran, refuting the deification of Christ, and establishing decisive proof (15–19).",
+        "linkToNext": "Following this general account, the surah cites a glaring historical example of Israel's breach of covenant."
+      }
+    },
+    {
+      "id": 4,
+      "rangeUr": "آیات 20 تا 26",
+      "rangeEn": "Verses 20–26",
+      "count": 7,
+      "category": "belief",
+      "ur": {
+        "heading": "ارضِ مقدس میں داخلے سے انکار اور صحرا نوردی",
+        "topics": "حضرت موسیٰؑ کے ارضِ مقدس میں داخل ہونے کے حکم سے بنی اسرائیل کی بزدلی اور انکار، جس کے نتیجے میں ان پر چالیس سالہ صحرا نوردی مسلط کی گئی۔",
+        "linkToNext": "اجتماعی نافرمانی کے بعد، سورت انسانی تاریخ کے پہلے انفرادی واقعے کے ذریعے حق پر قائم رہنے اور نفس پرستی کا فرق واضح کرتی ہے۔"
+      },
+      "en": {
+        "heading": "Refusal to Enter the Holy Land & Forty Years of Wandering",
+        "topics": "The Children of Israel's cowardice in refusing Prophet Musa's command to enter the Holy Land despite Allah's promise of victory, resulting in forty years of wandering in the wilderness.",
+        "linkToNext": "From collective rebellion, the narrative turns to the first individual conflict in human history."
+      }
+    },
+    {
+      "id": 5,
       "rangeUr": "آیات 27 تا 40",
       "rangeEn": "Verses 27–40",
       "count": 14,
       "category": "law",
       "ur": {
-        "heading": "جان و مال کا تقدس اور معاشرتی نظم",
-        "topics": "حضرت آدمؑ کے دو بیٹوں کا واقعہ جو واضح کرتا ہے کہ ایک بے گناہ جان کا قتل پوری انسانیت کے قتل کے مترادف ہے (27 تا 32)، اس کے بعد ڈکیتی اور چوری کی سزائیں اور سچی توبہ کا کھلا دروازہ (33 تا 40)۔",
-        "linkToNext": "سنگین قانونی سزاؤں کے نفاذ کے لیے ایسے غیر جانبدار منصفین ضروری ہیں جو ذاتی خواہش کے بجائے وحی کے مطابق فیصلہ کریں۔"
+        "heading": "جان و مال کا تقدس، فساد فی الارض اور سزائیں",
+        "topics": "حضرت آدمؑ کے دو بیٹوں کا واقعہ اور ایک بے گناہ جان کے قتل کو پوری انسانیت کا قتل قرار دینا (27 تا 32)، فساد فی الارض کی سزائیں (33 تا 34)، شریعت کے قیام کے لیے وسیلہ و جہاد کی ترغیب (35 تا 37)، اور چوری کی سزا و توبہ (38 تا 40)۔",
+        "linkToNext": "حدود و قوانین کے نفاذ کے بعد، سورت واضح کرتی ہے کہ فیصلہ ہمیشہ وحیِ الٰہی کے مطابق ہونا چاہیے۔"
       },
       "en": {
-        "heading": "Sanctity of Life, Property & Social Order",
-        "topics": "The story of Adam's two sons establishing that taking one innocent life is like killing all of humanity (27–32), followed by penalties for highway robbery and theft alongside the door of sincere repentance (33–40).",
-        "linkToNext": "Enforcing serious legal penalties requires impartial judges who rule strictly by revealed truth rather than personal bias."
+        "heading": "Sanctity of Life, Social Order & Legal Penalties",
+        "topics": "The story of Adam's two sons establishing that killing one innocent soul is like killing all humanity (27–32), penalties for spreading corruption in the land (33–34), striving to uphold Sharia (35–37), and the penalty for theft alongside repentance (38–40).",
+        "linkToNext": "Having established legal boundaries, the surah emphasizes that judgment must always be rendered strictly by divine revelation."
       }
     },
     {
-      "id": 4,
+      "id": 6,
       "rangeUr": "آیات 41 تا 50",
       "rangeEn": "Verses 41–50",
       "count": 10,
       "category": "belief",
       "ur": {
-        "heading": "وحیِ الٰہی کے مطابق فیصلہ",
-        "topics": "قانونی احکام میں تحریف کرنے والوں پر تنبیہ، تورات، انجیل اور قرآن کی مشترکہ ہدایت کا بیان جہاں قرآن پچھلی کتابوں کی تصدیق کرنے والی کسوٹی ہے (44 تا 48)، اور اللہ کے فیصلے کی جگہ جاہلیت کے فیصلے اپنانے سے خبردار کیا جانا (49 تا 50)۔",
-        "linkToNext": "اگر اہلِ ایمان کو اللہ کی وحی کے تحت زندگی گزارنی ہے، تو انہیں واضح ہونا چاہیے کہ کسے اپنا دوست اور ولی بنائیں۔"
+        "heading": "وحیِ الٰہی کے مطابق فیصلہ اور قرآن بطور کسوٹی",
+        "topics": "منافقین اور یہود کی عدالتِ نبویؐ سے بچنے کی چالیں اور تورات سے روگردانی (41 تا 45)، نصاریٰ کو انجیل کے مطابق فیصلہ کرنے کی تلقین (46 تا 47)، اور قرآن کو پچھلی کتابوں پر 'مہیمن' (کسوٹی) قرار دے کر جاہلیت کے فیصلوں سے بچنے کا حکم (48 تا 50)۔",
+        "linkToNext": "قرآن کو حتمی کسوٹی ماننے کے بعد، امتِ مسلمہ کو متنبہ کیا جاتا ہے کہ وہ کن لوگوں کو اپنا ولی بنائے۔"
       },
       "en": {
-        "heading": "Ruling by Divine Revelation",
-        "topics": "Rebuking those who distort legal rulings, tracing the shared guidance of the Torah, Gospel, and Quran as the confirming criterion (44–48), and warning against replacing God's judgment with the rulings of ignorance (49–50).",
-        "linkToNext": "If believers are to govern themselves by God's revelation, they must clearly understand whom to take as allies and guardians."
+        "heading": "Ruling by Revelation & the Quran as Criterion",
+        "topics": "Exposing hypocrites and Jews evading the Prophet's court and the Torah (41–45), reminding Christians to judge by the Gospel (46–47), and declaring the Quran the decisive criterion (muhaymin) over prior scriptures while warning against rulings of ignorance (48–50).",
+        "linkToNext": "With the Quran established as the final criterion, believers are warned about whom they may take as allies."
       }
     },
     {
-      "id": 5,
+      "id": 7,
       "rangeUr": "آیات 51 تا 66",
       "rangeEn": "Verses 51–66",
       "count": 16,
       "category": "law",
       "ur": {
-        "heading": "معاشرتی حدود، وفاداری اور دیانت",
-        "topics": "اللہ، رسولؐ اور اہلِ ایمان کے ساتھ دوستی اور وفاداری کے اصول (51 تا 56)، دین کے تمسخر کا سامنا، نفاق سے بچاؤ کی تلقین، اور اہلِ کتاب کو خود ان کی نازل شدہ کتابوں پر قائم رہنے کی دعوت (57 تا 66)۔",
-        "linkToNext": "معاشرتی حدود واضح کرتے ہوئے، سورت تنبیہ کرتی ہے کہ اللہ سے وفاداری کبھی بھی عقیدے میں غلو یا غلط فہمی کی صورت اختیار نہ کرے۔"
+        "heading": "وفاداری کی حدود اور منافقین کا طرزِ عمل",
+        "topics": "یہود و نصاریٰ کو قریبی دوست و ولی بنانے سے ممانعت اور ارتداد پر نئی وفادار قوم لانے کی وعید (51 تا 56)، دین کا مذاق اڑانے والوں سے دوستی پر منافقین کی سرزنش، یہودی علماء کی اخلاقی بے حسی، اور اہلِ کتاب کو اپنی کتابوں پر عمل کی دعوت (57 تا 66)۔",
+        "linkToNext": "معاشرتی اور سیاسی حدود واضح کرنے کے بعد، سورت رسول اللہ ﷺ کو حق کی بے خوف تبلیغ کا حکم دیتی ہے۔"
       },
       "en": {
-        "heading": "Community Boundaries, Loyalty & Integrity",
-        "topics": "Guidelines on alliances and loyalty toward God, the Messenger, and the faithful (51–56), handling mockery of faith, guarding against hypocrisy, and calling the People of the Book back to their own revealed scriptures (57–66).",
-        "linkToNext": "While clarifying community boundaries, the surah cautions that loyalty to God must never turn into doctrinal exaggeration or misjudgment."
+        "heading": "Boundaries of Loyalty & Hypocrisy Exposed",
+        "topics": "Forbidding taking Jews and Christians as close allies (awliya) and warning of replacement upon apostasy (51–56), rebuking hypocrites for befriending mockers of faith, exposing scholarly numbness, and calling the People of the Book to uphold their scriptures (57–66).",
+        "linkToNext": "After clarifying communal boundaries, the surah commands fearless proclamation of truth."
       }
     },
     {
-      "id": 6,
-      "rangeUr": "آیات 67 تا 86",
-      "rangeEn": "Verses 67–86",
-      "count": 20,
+      "id": 8,
+      "rangeUr": "آیات 67 تا 77",
+      "rangeEn": "Verses 67–77",
+      "count": 11,
       "category": "belief",
       "ur": {
-        "heading": "تکمیلِ تبلیغ اور عقیدے کی وضاحت",
-        "topics": "نبی کریم ﷺ کو اللہ کی حفاظت کی ضمانت کے ساتھ پورا پیغام پہنچانے کا حکم (67)، عقیدۂ تثلیث کی تردید اور حضرت عیسیٰؑ کے بشر و رسول ہونے کی تصدیق (72 تا 75)، اور شدید مخالفت کا موازنہ ان عاجز حق کے متلاشیوں سے جو قرآن سن کر رو پڑتے ہیں (82 تا 86)۔",
-        "linkToNext": "صحیح عقیدہ واضح ہو جانے کے بعد، سورت روزمرہ زندگی میں حلال اور حرام کی عملی حدود کی طرف لوٹتی ہے۔"
+        "heading": "بے خوف تبلیغ اور عقیدۂ تثلیث کا رد",
+        "topics": "نبی کریم ﷺ کو تحفظ کی ضمانت کے ساتھ مکمل پیغام پہنچانے کا حکم اور بنی اسرائیل کی تاریخ میں انبیاء کے قتل و تکذیب کا ذکر (67 تا 71)، اور عقیدۂ حلول و تثلیث کا رد نیز حضرت عیسیٰؑ و مریمؑ کی حقیقی حیثیت (72 تا 77)۔",
+        "linkToNext": "عقیدے کی اصلاح کے بعد، سورت اہلِ کتاب اور مشرکین کے رویوں کا موازنہ کرتی ہے۔"
       },
       "en": {
-        "heading": "Completing the Message & Clarifying Belief",
-        "topics": "Commanding the Prophet ﷺ to convey the full message with assured protection (67), refuting the Trinity and confirming Jesus as a human messenger (72–75), contrasting stubborn hostility with humble, sincere seekers of truth who weep upon hearing the Quran (82–86).",
-        "linkToNext": "With sound belief established, the surah returns to practical boundaries between the permissible and the forbidden in daily life."
+        "heading": "Fearless Proclamation & Refutation of the Trinity",
+        "topics": "Commanding the Prophet ﷺ to convey the full message under Allah's protection and recounting Israel's rejection of messengers (67–71), and refuting incarnation and the Trinity while affirming the true station of Jesus and Mary (72–77).",
+        "linkToNext": "After correcting false doctrines, the surah contrasts the attitudes of the People of the Book and polytheists."
       }
     },
     {
-      "id": 7,
+      "id": 9,
+      "rangeUr": "آیات 78 تا 86",
+      "rangeEn": "Verses 78–86",
+      "count": 9,
+      "category": "belief",
+      "ur": {
+        "heading": "انبیاء کی لعنت اور حق پرست عیسائیوں کی عاجزی",
+        "topics": "حضرت داؤدؑ و عیسیٰؑ کی زبان سے بنی اسرائیل پر لعنت، مشرکینِ مکہ سے ان کے گٹھ جوڑ کا ذکر، اور یہود و مشرکین کی شدید عداوت کے مقابلے میں حق پرست عیسائیوں کی عاجزی و قبولِ حق کا بیان۔",
+        "linkToNext": "اہلِ کتاب کا موقف واضح کرنے کے بعد، سورت حلال و حرام کے عملی احکام کی طرف لوٹتی ہے۔"
+      },
+      "en": {
+        "heading": "Prophetic Curse & Humility of Truth-Seeking Christians",
+        "topics": "The curse pronounced upon the Children of Israel by Prophets David and Jesus, their alliance with Makkan polytheists, and the contrast between their hostility and the humility of truth-loving Christians.",
+        "linkToNext": "With the stance of the People of the Book clarified, the surah returns to practical lawful and unlawful rulings."
+      }
+    },
+    {
+      "id": 10,
       "rangeUr": "آیات 87 تا 108",
       "rangeEn": "Verses 87–108",
       "count": 22,
       "category": "law",
       "ur": {
-        "heading": "روزمرہ اخلاقیات، حرمتیں اور دینی فرائض",
-        "topics": "اللہ کی حلال کردہ پاکیزہ چیزوں کو حرام ٹھہرانے سے ممانعت (87 تا 88)، قسموں کا کفارہ (89)، شراب اور جوئے کی حتمی حرمت (90 تا 93)، احرام میں شکار کے احکام (94 تا 96)، بے جا سوالات سے اجتناب (101 تا 102)، اور وصیت کی منصفانہ گواہی (106 تا 108)۔",
-        "linkToNext": "احکام، عقائد اور اخلاقی حدود بیان کرنے کے بعد، سورت آخری جوابدہی کے دن پر سے پردہ اٹھا کر اختتام پذیر ہوتی ہے۔"
+        "heading": "حلال و حرام کی حدود، آزمائش اور گواہی",
+        "topics": "پاکیزہ حلال چیزوں کو حرام نہ ٹھہرانے اور قسموں کے کفارے کا حکم (87 تا 89)، شراب، جوئے، انصاب اور ازلام کی قطعی حرمت (90 تا 93)، احرام میں شکار کی سخت آزمائش و حرمتِ کعبہ (94 تا 97)، بے جا سوالات سے اجتناب و جاہلی رسوم کا رد (101 تا 105)، اور سفر میں وصیت کی گواہی (106 تا 108)۔",
+        "linkToNext": "شریعت کے تمام احکام کی تکمیل کے بعد، سورت قیامت کے دن رسولوں کی گواہی اور آخری حساب پر اختتام پذیر ہوتی ہے۔"
       },
       "en": {
-        "heading": "Everyday Ethics, Prohibitions & Sacred Duties",
-        "topics": "Warning against forbidding good things God made lawful (87–88), expiation for broken oaths (89), decisive prohibition of intoxicants and gambling (90–93), hunting laws during pilgrimage (94–96), avoiding excessive questioning (101–102), and witnessing wills fairly (106–108).",
-        "linkToNext": "After laying down laws, beliefs, and ethical limits, the surah closes by lifting the curtain on the Day of ultimate accountability."
+        "heading": "Lawful Limits, Trials & Testimony",
+        "topics": "Prohibiting declaring lawful things unlawful and detailing oath expiation (87–89), categorical prohibition of intoxicants, gambling, stone altars, and divining arrows (90–93), the strict test of hunting in Ihram and sanctity of the Ka'bah (94–97), avoiding unnecessary questioning and rejecting pagan taboos (101–105), and witnessing bequests during travel (106–108).",
+        "linkToNext": "Having completed the legal injunctions, the surah closes with the Day of Judgment testimony."
       }
     },
     {
-      "id": 8,
+      "id": 11,
       "rangeUr": "آیات 109 تا 120",
       "rangeEn": "Verses 109–120",
       "count": 12,
       "category": "belief",
       "ur": {
-        "heading": "دسترخوان (مائدہ) اور آخری حساب",
-        "topics": "قیامت کے دن تمام رسولوں کا اجتماع (109)، حضرت عیسیٰؑ کے حواریوں کے لیے آسمانی دسترخوان (مائدہ) کا معجزہ (112 تا 115)، حضرت عیسیٰؑ کی اللہ کے حضور گواہی کہ انہوں نے صرف خالص توحید کی تعلیم دی (116 تا 118)، اور سچوں کے لیے ہمیشہ رہنے والے باغات کا انعام (119 تا 120)۔",
+        "heading": "خاتمہ: انبیاء کی گواہی اور عہد کی جوابدہی",
+        "topics": "قیامت کے دن تمام رسولوں کی اپنی امتوں کے خلاف گواہی کہ انہوں نے عہدِ الٰہی پہنچا دیا (109)، حضرت عیسیٰؑ کی مثال اور حواریوں کے لیے مائدہ کے معجزے کی یاددہانی (110 تا 115)، حضرت عیسیٰؑ کا اقرار کہ انہوں نے صرف توحید کی تعلیم دی (116 تا 118)، اور عہد پورا کرنے والے سچوں کے لیے ابدی کامیابی (119 تا 120)۔",
         "linkToNext": null
       },
       "en": {
-        "heading": "The Table Spread & Final Accountability",
-        "topics": "Gathering of all messengers on Judgment Day (109), the miracle of the Table Spread (al-Ma'idah) granted to the disciples of Jesus (112–115), Jesus affirming before God that he taught only pure monotheism (116–118), and the reward of the truthful in eternal gardens (119–120).",
+        "heading": "Conclusion: Prophetic Witness & Final Accountability",
+        "topics": "The gathering of all messengers on the Day of Resurrection to testify regarding their communities' covenants (109), the example of Jesus and the miracle of the Table Spread (al-Ma'idah) (110–115), Jesus affirming before Allah that he taught only pure monotheism (116–118), and eternal success for the truthful who fulfill their covenant (119–120).",
         "linkToNext": null
       }
     }
   ],
   "ui": {
     "ur": {
-      "pageTitle": "سورۃ المائدہ —  موضوعاتی خاکہ",
+      "pageTitle": "سورۃ المائدہ — موضوعاتی خاکہ",
       "metaLine": "سورۃ المائدہ • مدنی • 120 آیات",
       "legendLaw": "احکام و اخلاق",
       "legendBelief": "عقیدہ، تاریخ اور جواب دہی",
@@ -150,12 +201,12 @@
       "tourResume": "جاری رکھیں",
       "tourReset": "دوبارہ شروع کریں",
       "stepLabel": "حصہ",
-      "closingThemeTitle": "مرکزی مضمون",
-      "closingThemeText": "عقیدہ، عبادت، قانون، انصاف اور معاشرتی طرزِ عمل میں اللہ کے عہد و پیمان کے ساتھ وفاداری—اس یقین کے ساتھ کہ ہر عہد کا حساب قیامت کے دن لیا جائے گا۔",
+      "closingThemeTitle": "مرکزی مضمون (عمود)",
+      "closingThemeText": "تدبرِ قرآن (مولانا امین احسن اصلاحی) کے مطابق اس سورت کا عمود یہ ہے کہ اللہ تعالیٰ امتِ مسلمہ سے آخری اور مکمل شریعت کے قیام و پاسداری کا پختہ عہد (عہد و پیمان) لیتا ہے، تاکہ وہ پچھلی امتوں (اہلِ کتاب) کی طرح عہد شکنی کا ارتکاب نہ کرے بلکہ پوری وفاداری اور استقامت کے ساتھ اس کی امین بنے۔",
       "closingConnTitle": "آغاز اور اختتام کا تعلق",
-      "closingConnText": "سورت کا آغاز اہلِ ایمان کو اپنے عہد پورے کرنے کے حکم سے ہوتا ہے (آیت 1) اور اس کا اختتام جوابدہی کے عظیم منظر پر ہوتا ہے جہاں حضرت عیسیٰؑ اللہ کے حضور گواہی دیتے ہیں کہ انہوں نے اپنا عہد دیانت داری سے پہنچا دیا، اور آخری آیت آسمانوں اور زمین پر اللہ کی مطلق بادشاہت کے اعلان پر مکمل ہوتی ہے (آیت 120)۔",
+      "closingConnText": "سورت کا آغاز امتِ مسلمہ کو عہد و پیمان پورا کرنے کے حکم سے ہوتا ہے (آیت 1) اور اس کا اختتام قیامت کے دن انبیاء کی گواہی—خصوصاً حضرت عیسیٰؑ کے بیان—پر ہوتا ہے کہ رسولوں نے اپنا عہد پہنچا دیا اور اب عہد کی پاسداری کی ذمہ داری امتوں پر ہے، جس کا انجام اللہ کی مطلق بادشاہت کے اعلان پر مکمل ہوتا ہے (آیت 120)۔",
       "closingNoteTitle": "علمی نوٹ",
-      "closingNoteText": "سورۃ المائدہ ایک مدنی سورت ہے اور اس کی کل آیات 120 ہیں۔ موضوعاتی تقسیم اور حصوں کے درمیان ربط کی وضاحتیں مختلف علماء اور تفاسیر میں مختلف ہو سکتی ہیں؛ یہاں پیش کیا گیا خاکہ ایک مربوط مطالعہ ہے۔"
+      "closingNoteText": "سورۃ المائدہ ایک مدنی سورت ہے جس کی کل 120 آیات ہیں اور یہ قرآن کے پہلے گروپ (سورۃ الفاتحہ تا المائدہ) کی آخری سورت ہے۔ یہ موضوعاتی خاکہ مولانا امین احسن اصلاحی کی تفسیر 'تدبرِ قرآن' کی 11 موضوعاتی تقسیم کی روشنی میں مرتب کیا گیا ہے۔"
     },
     "en": {
       "pageTitle": "Surah Al-Ma'idah — Interactive Visual Overview",
@@ -168,12 +219,12 @@
       "tourResume": "Resume",
       "tourReset": "Reset",
       "stepLabel": "Section",
-      "closingThemeTitle": "Central Theme",
-      "closingThemeText": "Faithfulness to divine covenants—in belief, worship, law, justice, and social conduct—knowing every pledge will be reviewed on the Day of Judgment.",
+      "closingThemeTitle": "Central Theme (Amood)",
+      "closingThemeText": "According to Tadabbur-e-Quran (Amin Ahsan Islahi), the central theme of Surah Al-Ma'idah is Allah taking a binding covenant (ahd-o-paiman) from the Muslim Ummah—as the final trustee of His perfected Sharia—to uphold and establish His law with loyalty and steadfastness, unlike the People of the Book who broke their covenants.",
       "closingConnTitle": "Opening-to-Ending Connection",
-      "closingConnText": "The surah opens by commanding believers to honor their covenants (v. 1) and closes with the ultimate scene of accountability where Jesus testifies before God that he faithfully delivered his covenant, concluding with God's absolute sovereignty over the heavens and the earth (v. 120).",
+      "closingConnText": "The surah opens by commanding believers to honor their covenants (v. 1) and closes with the Day of Judgment testimony of the Prophets—exemplified by Jesus—confirming that messengers fulfilled their duty of conveyance and communities are accountable for upholding the covenant, concluding with Allah's absolute sovereignty (v. 120).",
       "closingNoteTitle": "Scholarly Note",
-      "closingNoteText": "Surah Al-Ma'idah is a Madani surah with 120 verses. Section divisions and linking explanations can differ between scholars and tafsirs; the sequence above represents one thoughtful thematic reading rather than the only interpretation."
+      "closingNoteText": "Surah Al-Ma'idah is a Madani surah of 120 verses and the concluding surah of the first Quranic group (Surahs 1–5). This thematic overview follows an 11-section thematic structure in light of Maulana Amin Ahsan Islahi's Tafsir Tadabbur-e-Quran."
     }
   }
 }

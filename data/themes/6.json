@@ -3,177 +3,228 @@
   "sections": [
     {
       "id": 1,
-      "rangeUr": "آیات 1 تا 19",
-      "rangeEn": "Verses 1–19",
-      "count": 19,
+      "rangeUr": "آیات 1 تا 18",
+      "rangeEn": "Verses 1–18",
+      "count": 18,
       "category": "belief",
       "ur": {
-        "heading": "توحیدِ خالق اور منکرین کا انکار",
-        "topics": "آسمانوں اور زمین کی تخلیق اور اندھیروں و روشنی کے خالق اللہ کی حمد (1 تا 3)، منکرین کی ہٹ دھرمی اور معجزات کے باوجود اعراض (4 تا 11)، اور اللہ کی ملکیت و رحمت کے ساتھ اس کی سب سے بڑی گواہی کا اعلان (12 تا 19)۔",
-        "linkToNext": "اللہ کی وحدانیت اور گواہی قائم کرنے کے بعد، سورت اہلِ کتاب کی پہچان اور قیامت کے دن مشرکین کے انجام کی طرف بڑھتی ہے۔"
+        "heading": "توحید و معاد کے دلائل اور شرک سے براءت",
+        "topics": "توحید اور معاد کے واضح دلائل سے اعراض پر تعجب (1 تا 5)، رسولوں کی تکذیب پر پچھلی اقوام کی تباہی و تسلیِ نبویؐ (6 تا 11)، اللہ کی ملکیت و رحمت کی بنا پر قیامت کا وجوب (12 تا 13)، اور شرک سے مکمل براءت کا اعلان (14 تا 18)۔",
+        "linkToNext": "شرک سے براءت کے بعد، سورت توحید کے معاملے میں اللہ کی سب سے بڑی گواہی اور مشرکین کے انجام کا ذکر کرتی ہے۔"
       },
       "en": {
-        "heading": "Oneness of the Creator & Denial of Disbelievers",
-        "topics": "Praise of Allah, Creator of the heavens, earth, darkness, and light (1–3), stubborn rejection of clear signs by disbelievers (4–11), and declaring Allah's absolute ownership, mercy, and supreme testimony (12–19).",
-        "linkToNext": "Having established Allah's oneness and testimony, the surah turns to recognition of the scripture and the Day of Judgment."
+        "heading": "Proofs of Tawhid & Ma'ad and Disassociation from Shirk",
+        "topics": "Astonishment at turning away from clear proofs of Tawhid and the Hereafter (1–5), destruction of past nations and consoling the Prophet ﷺ (6–11), Allah's ownership and mercy necessitating Judgment Day (12–13), and complete disassociation from shirk (14–18).",
+        "linkToNext": "After disassociating from shirk, the surah presents Allah's supreme testimony on Tawhid and the fate of polytheists."
       }
     },
     {
       "id": 2,
-      "rangeUr": "آیات 20 تا 49",
-      "rangeEn": "Verses 20–49",
-      "count": 30,
+      "rangeUr": "آیات 19 تا 32",
+      "rangeEn": "Verses 19–32",
+      "count": 14,
       "category": "belief",
       "ur": {
-        "heading": "حشر کے مناظر اور پچھلی قوموں کی تنبیہ",
-        "topics": "اہلِ کتاب کا نبی کریم ﷺ کو پہچاننا (20)، قیامت کے دن مشرکین کا اپنے جھوٹے معبودوں سے براءت کا اظہار اور دنیا میں واپسی کی حسرت (21 تا 32)، نبی ﷺ کو تسلی (33 تا 36)، اور پچھلی امتوں کی تکذیب پر گرفت (37 تا 49)۔",
-        "linkToNext": "پچھلی قوموں کے انجام کے بعد، بیان نبوت کی حقیقت اور مخلص اہلِ ایمان کی قدر و منزلت کی طرف منتقل ہوتا ہے۔"
+        "heading": "اللہ کی گواہی اور حشر میں مشرکین کی رسوائی",
+        "topics": "توحید پر اللہ کی سب سے بڑی گواہی اور اہلِ کتاب کا نبی ﷺ کو پہچاننا (19 تا 20)، اور قیامت کے دن مشرکین کا اپنے جھوٹے شریکوں سے لاجواب ہونا اور دنیا میں واپسی کی حسرت (21 تا 32)۔",
+        "linkToNext": "قیامت کی رسوائی بیان کرنے کے بعد، سورت نبی کریم ﷺ کو منکرین کے استہزاء پر تسلی دیتی ہے۔"
       },
       "en": {
-        "heading": "Scenes of Resurrection & Warnings from Past Nations",
-        "topics": "People of the Book recognizing the Prophet (20), idolaters disowning their partners on Judgment Day and wishing to return (21–32), comforting the Prophet against rejection (33–36), and lessons from past nations (37–49).",
-        "linkToNext": "After warning through past nations, the discourse clarifies the Prophet's mission and the honor of sincere believers."
+        "heading": "Allah's Testimony & Polytheists Confounded on Judgment Day",
+        "topics": "Allah's decisive testimony to Tawhid and recognition by the People of the Book (19–20), and polytheists being confounded when asked about their alleged partners on Judgment Day, wishing to return (21–32).",
+        "linkToNext": "Having shown the disbelievers' humiliation, the surah consoles the Prophet ﷺ against their mockery."
       }
     },
     {
       "id": 3,
-      "rangeUr": "آیات 50 تا 73",
-      "rangeEn": "Verses 50–73",
-      "count": 24,
+      "rangeUr": "آیات 33 تا 50",
+      "rangeEn": "Verses 33–50",
+      "count": 18,
       "category": "belief",
       "ur": {
-        "heading": "مخلص مومنین کا اکرام اور غیب کی کنجیاں",
-        "topics": "نبی ﷺ کی بشریت اور وحی کی پیروی کا اعلان (50)، غریب مگر مخلص مومنین کو قریب رکھنے کا حکم (51 تا 55)، اللہ کے پاس غیب کی کنجیاں اور علمِ محیط (56 تا 60)، اور کائناتی نشانیوں کے ذریعے توحید کا اثبات (61 تا 73)۔",
-        "linkToNext": "کائناتی نشانیوں کے ذکر کے بعد، سورت حضرت ابراہیمؑ کے عقلی اور فطری استدلال کو بطورِ مثال پیش کرتی ہے۔"
+        "heading": "تسلیِ نبویؐ، پچھلی امتوں کی سخت دلی اور بشریتِ رسولؐ",
+        "topics": "منکرین کے استہزاء پر نبی ﷺ کو تسلی کہ پچھلے انبیاء نے بھی صبر کیا اور صرف زندہ دل لوگ ہی ایمان لاتے ہیں (33 تا 39)، عذاب کا معجزہ مانگنے والوں کو پچھلی امتوں کے انجام کی تنبیہ، اور نبی ﷺ کا اعلان کہ وہ صرف وحی کی پیروی کرتے ہیں (40 تا 50)۔",
+        "linkToNext": "معجزات کے مطالبے کو رد کرنے کے بعد، سورت مخلص غریب اہلِ ایمان کی قدر و منزلت واضح کرتی ہے۔"
       },
       "en": {
-        "heading": "Honoring Sincere Believers & Keys of the Unseen",
-        "topics": "The Prophet's role as a warner following revelation (50), command not to turn away poor sincere believers (51–55), Allah's exclusive knowledge of the unseen (56–60), and cosmic proofs of His sole authority (61–73).",
-        "linkToNext": "Following these cosmic proofs, the surah presents Prophet Ibrahim's (AS) rational argument against idolatry."
+        "heading": "Consoling the Prophet, Hardened Hearts & Prophetic Humility",
+        "topics": "Consoling the Prophet ﷺ that prior Prophets endured mockery and only receptive hearts believe (33–39), warning miracle-seekers through past nations' eradication, and declaring that the Prophet merely follows revelation (40–50).",
+        "linkToNext": "After dismissing demands for punishment-miracles, the surah affirms the honor of sincere poor believers."
       }
     },
     {
       "id": 4,
-      "rangeUr": "آیات 74 تا 94",
-      "rangeEn": "Verses 74–94",
-      "count": 21,
+      "rangeUr": "آیات 51 تا 67",
+      "rangeEn": "Verses 51–67",
+      "count": 17,
       "category": "belief",
       "ur": {
-        "heading": "مناظرۂ ابراہیمؑ اور سلسلہِ نبوت",
-        "topics": "حضرت ابراہیمؑ کا بت پرستی کے خلاف ستارے، چاند اور سورج کے ذریعے استدلال اور یکسوئی کا اعلان (74 تا 83)، انبیاء علیہم السلام کا تسلسل اور ہدایت (84 تا 90)، اور وحیِ الٰہی و بعث بعد الموت کا اثبات (91 تا 94)۔",
-        "linkToNext": "انبیاء کی دعوت اور وحی کے اثبات کے بعد، کائنات میں حیات و ممات کی نشانیوں کو مزید کھول کر بیان کیا جاتا ہے۔"
+        "heading": "مخلص مومنین کا اکرام اور عذاب پر اللہ کا اختیار",
+        "topics": "متکبر سرداروں کی خاطر غریب مخلص مومنین کو دور نہ کرنے کا حکم (51 تا 55)، اور شرک سے براءت کے ساتھ یہ اعلان کہ عذاب لانا نبیؐ کے نہیں بلکہ صرف اللہ کے اختیار میں ہے (56 تا 67)۔",
+        "linkToNext": "اللہ کے اختیار کو واضح کرنے کے بعد، سورت منکرین کی بے جا حجت بازی سے الگ رہنے کی ہدایت دیتی ہے۔"
       },
       "en": {
-        "heading": "Ibrahim's Argument & Lineage of Prophets",
-        "topics": "Prophet Ibrahim's (AS) reasoning against celestial and idol worship, declaring pure monotheism (74–83), the noble lineage of guided prophets (84–90), and defending revelation and resurrection (91–94).",
-        "linkToNext": "Having affirmed revelation and prophethood, the surah unfolds further signs of life and creation in nature."
+        "heading": "Honoring Sincere Believers & Allah's Control Over Punishment",
+        "topics": "Commanding not to turn away poor sincere believers to appease arrogant elites (51–55), and declaring disassociation from shirk while affirming that bringing punishment rests solely with Allah (56–67).",
+        "linkToNext": "Having clarified Allah's authority, the surah instructs the Prophet ﷺ to withdraw from fruitless disputes."
       }
     },
     {
       "id": 5,
-      "rangeUr": "آیات 95 تا 117",
-      "rangeEn": "Verses 95–117",
-      "count": 23,
+      "rangeUr": "آیات 68 تا 73",
+      "rangeEn": "Verses 68–73",
+      "count": 6,
       "category": "belief",
       "ur": {
-        "heading": "فطرت کی نشانیاں اور شرک کا رد",
-        "topics": "دانہ و گٹھلی پھاڑنے اور صبح نکالنے کی قدرت (95 تا 99)، اللہ کی طرف بیٹے یا شریک منسوب کرنے کی تردید (100 تا 103)، بصیرت و ہدایت کا بیان، اور مشرکین کے باطل معبودوں کو برا نہ کہنے کی حکمت (104 تا 117)۔",
-        "linkToNext": "عقیدۂ توحید کو مضبوط کرنے کے بعد، سورت عملی زندگی میں حلال و حرام اور جاہلی توہمات کے خاتمے کی طرف آتی ہے۔"
+        "heading": "بے جا حجت بازی سے اعراض اور حق پر استقامت",
+        "topics": "نبی ﷺ کو ہدایت کہ جب منکرین اعتراضات کی ضد پر اتر آئیں تو ان سے کنارہ کش ہو جائیں، اور یہ اعلان کہ ہدایتِ الٰہی آنے کے بعد ہم بھٹکی ہوئی راہوں پر نہیں چل سکتے۔",
+        "linkToNext": "ہدایتِ الٰہی پر استقامت کے اعلان کے بعد، سورت حضرت ابراہیمؑ کے عقلی استدلال کو پیش کرتی ہے۔"
       },
       "en": {
-        "heading": "Signs in Nature & Refutation of Shirk",
-        "topics": "Allah's power in splitting seeds, bringing forth dawn, and ordering the cosmos (95–99), refuting claims of offspring or partners (100–103), and wisdom in not reviling others' deities (104–117).",
-        "linkToNext": "With monotheism firmly grounded, the surah transitions to practical laws on food and dismantling pagan superstitions."
+        "heading": "Withdrawing from Fruitless Disputes & Standing Firm",
+        "topics": "Instructing the Prophet ﷺ to turn away when deniers are gripped by obstinate opposition, and declaring that after Allah's guidance has come, believers will follow only His straight path.",
+        "linkToNext": "Following this declaration, the surah presents Prophet Ibrahim's rational argument for Tawhid."
       }
     },
     {
       "id": 6,
-      "rangeUr": "آیات 118 تا 140",
-      "rangeEn": "Verses 118–140",
-      "count": 23,
-      "category": "law",
+      "rangeUr": "آیات 74 تا 90",
+      "rangeEn": "Verses 74–90",
+      "count": 17,
+      "category": "belief",
       "ur": {
-        "heading": "ذبیحہ کے احکام اور جاہلی توہمات کا رد",
-        "topics": "اللہ کے نام پر ذبح کیے گئے جانوروں کی حلت (118 تا 121)، ظاہری و باطنی گناہوں سے اجتناب، ہدایت اور گمراہی کی مثالیں (122 تا 135)، اور مشرکین کی طرف سے کھیتیوں اور مویشیوں میں من گھڑت تقسیم و حرام کاری کی مذمت (136 تا 140)۔",
-        "linkToNext": "جاہلی رسومات کی تردید کے بعد، سورت زراعت، مویشیوں کے اصل احکام اور دس بنیادی اخلاقی وصایا بیان کرتی ہے۔"
+        "heading": "حضرت ابراہیمؑ کا استدلال اور انبیاء کا سلسلہ",
+        "topics": "حضرت ابراہیمؑ کا اپنی قوم کے سامنے توحید کے اثبات کے لیے فطری و عقلی استدلال (74 تا 83)، اور ان سے پہلے اور ان کی ذریت میں توحید کے علمبردار انبیاء کا ذکر کہ یہی اصل ملتِ ابراہیمی ہے (84 تا 90)۔",
+        "linkToNext": "ملتِ ابراہیمی کی وضاحت کے بعد، سورت یہود کے اعتراضات اور جھوٹے مدعیانِ وحی کا رد کرتی ہے۔"
       },
       "en": {
-        "heading": "Dietary Laws & Dismantling Pagan Superstitions",
-        "topics": "Eating what has Allah's name pronounced over it (118–121), avoiding outward and inward sin (120), parables of guidance (122–135), and condemning pagan superstitions around crops, livestock, and infanticide (136–140).",
-        "linkToNext": "After exposing pagan superstitions, the surah sets out true agricultural charity and the ten foundational moral commandments."
+        "heading": "Ibrahim's Argument for Tawhid & the Lineage of Prophets",
+        "topics": "Prophet Ibrahim's rational and natural argument establishing Tawhid before his people (74–83), and recounting the Prophets who carried this same religion of Tawhid as the true path of guidance (84–90).",
+        "linkToNext": "After clarifying Millat-e-Ibrahim, the surah refutes Jewish objections and false claimants of revelation."
       }
     },
     {
       "id": 7,
-      "rangeUr": "آیات 141 تا 153",
-      "rangeEn": "Verses 141–153",
-      "count": 13,
-      "category": "law",
+      "rangeUr": "آیات 91 تا 105",
+      "rangeEn": "Verses 91–105",
+      "count": 15,
+      "category": "belief",
       "ur": {
-        "heading": "فصل کا حق اور دس بنیادی اخلاقی احکام",
-        "topics": "باغات اور کھیتیوں کی کٹائی کے وقت حق ادا کرنے کا حکم (141)، مویشیوں کے بارے میں خود ساختہ حرمتوں کا ابطال (142 تا 150)، اور شرک سے بچنے، والدین سے حسنِ سلوک، عدل و انصاف اور صراطِ مستقیم پر مبنی دس جامع احکام (151 تا 153)۔",
-        "linkToNext": "ان جامع احکام کے بعد، سورت قرآن کی برکت، تفرقہ بازی سے بچاؤ اور بندگی کے کامل اعلان پر اختتام پذیر ہوتی ہے۔"
+        "heading": "اعتراضات کا رد اور توحید کے آفاقی دلائل",
+        "topics": "یہود کے اکسانے پر اٹھائے گئے اعتراض اور جھوٹے مدعیانِ وحی کا رد (91 تا 94)، توحید کے آفاقی و کائناتی دلائل (95 تا 99)، اور شرک کی تردید کے ساتھ اتمامِ حجت کی تنبیہ (100 تا 105)۔",
+        "linkToNext": "توحید کے دلائل مکمل کرنے کے بعد، سورت مشرکین کے ساتھ رویے اور وحی پر استقامت کی ہدایت دیتی ہے۔"
       },
       "en": {
-        "heading": "Harvest Charity & The Ten Moral Commandments",
-        "topics": "Giving due charity at harvest time without waste (141), refuting fabricated livestock taboos (142–150), and the ten comprehensive commandments: no shirk, honoring parents, justice, and following the straight path (151–153).",
-        "linkToNext": "Following these universal commandments, the surah concludes with the blessing of the Quran and total devotion to Allah."
+        "heading": "Refuting Objections & Cosmic Proofs of Tawhid",
+        "topics": "Refuting a Jewish-instigated objection and arrogant claimants to revelation (91–94), presenting universal cosmic proofs (afaqi dala'il) of Tawhid (95–99), and refuting shirk with a warning of personal accountability (100–105).",
+        "linkToNext": "Having completed the proofs of Tawhid, the surah guides believers on conduct toward polytheists."
       }
     },
     {
       "id": 8,
-      "rangeUr": "آیات 154 تا 165",
-      "rangeEn": "Verses 154–165",
+      "rangeUr": "آیات 106 تا 117",
+      "rangeEn": "Verses 106–117",
       "count": 12,
+      "category": "law",
+      "ur": {
+        "heading": "وحی پر استقامت، معبودانِ باطل کو گالی نہ دینا اور سنتِ الٰہی",
+        "topics": "مشرکین سے اعراض اور ان کے معبودوں کو گالی نہ دینے کی ہدایت تاکہ وہ اللہ کی شان میں گستاخی نہ کریں (106 تا 108)، اور معجزات کے مطالبے کا رد نیز باطل کی مزاحمت سے متعلق اللہ کی سنت کا بیان (109 تا 117)۔",
+        "linkToNext": "باطل کی مزاحمت سے آگاہ کرنے کے بعد، سورت جاہلی بدعات اور متکبر سرداروں کی خواہشات کا رد کرتی ہے۔"
+      },
+      "en": {
+        "heading": "Steadfastness, Not Reviling Idols & Allah's Sunnah",
+        "topics": "Turning away from polytheists and forbidding reviling their idols lest they revile Allah in retaliation (106–108), refuting sworn demands for miracles, and explaining Allah's sunnah regarding the embellishment of falsehood (109–117).",
+        "linkToNext": "After warning against falsehood's lures, the surah addresses pagan dietary innovations and arrogant elites."
+      }
+    },
+    {
+      "id": 9,
+      "rangeUr": "آیات 118 تا 127",
+      "rangeEn": "Verses 118–127",
+      "count": 10,
+      "category": "law",
+      "ur": {
+        "heading": "جاہلی بدعات سے اجتناب اور نبوت پر تکبر کا رد",
+        "topics": "مشرکانہ توہمات کے تحت حرام کی گئی چیزوں کی پرواہ نہ کرنے کی ہدایت (118 تا 123)، اور متکبر سرداروں کے اس مطالبے کا رد کہ وہ نبوت ملنے پر ہی ایمان لائیں گے (124 تا 127)۔",
+        "linkToNext": "متکبرین کی سرکشی بیان کرنے کے بعد، سورت آخرت میں ان کے اعترافِ جرم اور جاہلی رسوم کی تردید کرتی ہے۔"
+      },
+      "en": {
+        "heading": "Rejecting Pagan Innovations & Arrogance Toward Prophethood",
+        "topics": "Instructing Muslims to disregard pagan dietary innovations (bid'at) not forbidden in Millat-e-Ibrahim or the Quran (118–123), and refuting arrogant leaders who conditioned faith on receiving revelation themselves (124–127).",
+        "linkToNext": "Having exposed their arrogance, the surah depicts their Hereafter confession and condemns pagan superstitions."
+      }
+    },
+    {
+      "id": 10,
+      "rangeUr": "آیات 128 تا 144",
+      "rangeEn": "Verses 128–144",
+      "count": 17,
+      "category": "law",
+      "ur": {
+        "heading": "آخرت میں اعترافِ جرم اور مشرکانہ توہمات کا ابطال",
+        "topics": "آخرت میں گمراہ جن و انس کا اتمامِ حجت کا اعتراف اور قریش کو عذاب کی تنبیہ (128 تا 135)، اور کھیتی، مویشیوں اور اولاد کے قتل سے متعلق قریش کی مشرکانہ رسوم کا ابطال (136 تا 144)۔",
+        "linkToNext": "مشرکانہ رسوم کی تردید کے بعد، سورت قرآن کے ذریعے اتمامِ حجت اور ملتِ ابراہیمی کے اعلان پر اختتام پذیر ہوتی ہے۔"
+      },
+      "en": {
+        "heading": "Hereafter Confession & Refuting Pagan Superstitions",
+        "topics": "Misguided jinn and humans confessing their doom despite decisive proof (128–135), and condemning pagan superstitions regarding crops, cattle, and child sacrifices as baseless illusions (136–144).",
+        "linkToNext": "After dismantling pagan superstitions, the surah concludes with decisive proof and standing firm on Millat-e-Ibrahim."
+      }
+    },
+    {
+      "id": 11,
+      "rangeUr": "آیات 145 تا 165",
+      "rangeEn": "Verses 145–165",
+      "count": 21,
       "category": "belief",
       "ur": {
-        "heading": "قرآن کی برکت اور خالص بندگی کا اعلان",
-        "topics": "قرآنِ مجید کا بابرکت کتاب ہونا (154 تا 158)، دین میں تفرقہ ڈالنے والوں سے براءت (159)، نیکی کا دس گنا اجر (160)، اور اس عظیم اعلان پر اختتام کہ میری نماز، میری قربانی، میرا جینا اور میرا مرنا سب اللہ رب العالمین کے لیے ہے (161 تا 165)۔",
+        "heading": "خاتمہ: اتمامِ حجت، ملتِ ابراہیمی اور انفرادی جوابدہی",
+        "topics": "قرآن کے ذریعے اتمامِ حجت کا بیان، نبی کریم ﷺ کا اعلان کہ اللہ نے انہیں سیدھی راہ یعنی ملتِ ابراہیمی کی ہدایت دی ہے، اور ہر شخص اپنے اعمال کا خود ذمہ دار ہے (145 تا 165)۔",
         "linkToNext": null
       },
       "en": {
-        "heading": "Blessing of the Quran & Total Devotion to Allah",
-        "topics": "The Quran as a blessed, guiding scripture (154–158), disavowing sectarianism (159), tenfold reward for good deeds (160), and the concluding declaration: 'My prayer, my sacrifice, my life, and my death are for Allah' (161–165).",
+        "heading": "Conclusion: Decisive Proof, Millat-e-Ibrahim & Accountability",
+        "topics": "Declaring conclusive proof (itmam-e-hujjat) through the Quran, the Prophet ﷺ affirming his guidance to the straight path of Millat-e-Ibrahim, and reminding all that each soul is accountable for its own deeds (145–165).",
         "linkToNext": null
       }
     }
   ],
   "ui": {
     "ur": {
-      "pageTitle": "سورۃ الانعام —  موضوعاتی خاکہ",
+      "pageTitle": "سورۃ الانعام — موضوعاتی خاکہ",
       "metaLine": "سورۃ الانعام • مکی • 165 آیات",
-      "legendLaw": "احکام و اخلاق",
-      "legendBelief": "عقیدہ، دلائل اور رسالت",
+      "legendLaw": "احکام، آداب اور ابطالِ رسوم",
+      "legendBelief": "توحید، معاد، نبوت اور استدلال",
       "langToggle": "EN",
-      "tourStart": "ترتیب سے دیکھیں",
+      "tourPlay": "ترتیب سے دیکھیں",
       "tourPause": "توقف کریں",
       "tourResume": "جاری رکھیں",
       "tourReset": "دوبارہ شروع کریں",
-      "linkLabel": "ربطِ مضمون:",
-      "closingThemeTitle": "مرکزی مضمون: خالص توحید اور ربوبیتِ الٰہی",
-      "closingThemeText": "سورۃ الانعام مکی دور کی وہ عظیم سورت ہے جو کائنات کی نشانیوں، حضرت ابراہیمؑ کے دلائل اور عملی زندگی کے احکام کے ذریعے خالص توحید کو دلوں میں راسخ کرتی اور شرک و توہمات کی جڑ کاٹتی ہے۔",
-      "closingConnTitle": "آغاز سے اختتام کا ربط",
-      "closingConnText": "سورت کا آغاز اس اللہ کی حمد سے ہوتا ہے جس نے آسمان اور زمین بنائے (آیت 1)، اور اختتام اسی خالق کے لیے نماز، قربانی، زندگی اور موت کی خالص بندگی کے اعلان اور زمین میں خلافت کی ذمہ داری پر ہوتا ہے (آیات 162 تا 165)۔",
+      "stepLabel": "حصہ",
+      "closingThemeTitle": "مرکزی مضمون (عمود)",
+      "closingThemeText": "تدبرِ قرآن (مولانا امین احسن اصلاحی) کے مطابق سورۃ الانعام قرآن کے دوسرے گروپ (الانعام تا التوبہ) کی پہلی سورت ہے، جس کے مخاطب قریش ہیں۔ اس کا عمود عقل و فطرت اور آفاق و انفس کے دلائل سے توحید، معاد اور نبوتِ محمدی ﷺ کو ثابت کر کے اتمامِ حجت کرنا اور حضرت ابراہیمؑ کے استدلال کے ذریعے واضح کرنا ہے کہ اصل ملتِ ابراہیمی اسلام ہے۔",
+      "closingConnTitle": "آغاز اور اختتام کا تعلق",
+      "closingConnText": "سورت کا آغاز توحید و معاد کے واضح دلائل اور شرک سے براءت کے اعلان سے ہوتا ہے (آیات 1 تا 18) اور اس کا اختتام قرآن کے ذریعے اتمامِ حجت، ملتِ ابراہیمی پر استقامت کے اعلان اور ہر نفس کی انفرادی جوابدہی پر ہوتا ہے (آیات 145 تا 165)۔",
       "closingNoteTitle": "علمی نوٹ",
-      "closingNoteText": "یہ 8 حصے سورۃ الانعام کی تمام 165 آیات کا تسلسل کے ساتھ احاطہ کرتے ہیں۔ بعض مفسرین آیات 151 تا 153 کو 'وصایایِ عشر' (دس بنیادی احکام) کے طور پر نمایاں کرتے ہیں۔"
+      "closingNoteText": "سورۃ الانعام ایک مکی سورت ہے جس کی کل 165 آیات ہیں اور یہ سورۃ الاعراف کی جوڑی (مثنیٰ) سورت ہے۔ یہ موضوعاتی خاکہ مولانا امین احسن اصلاحی کی تفسیر 'تدبرِ قرآن' کی 11 موضوعاتی تقسیم کی روشنی میں مرتب کیا گیا ہے۔"
     },
     "en": {
       "pageTitle": "Surah Al-An'am — Interactive Visual Overview",
-      "metaLine": "Surah Al-An'am • Makki • 165 Verses",
-      "legendLaw": "Law & Ethics",
-      "legendBelief": "Belief, Proofs & Prophethood",
-      "langToggle": "UR",
-      "tourStart": "Guided Tour",
-      "tourPause": "Pause Tour",
-      "tourResume": "Resume Tour",
+      "metaLine": "Surah Al-An'am · Makki · 165 verses",
+      "legendLaw": "Conduct & Refuting Superstitions",
+      "legendBelief": "Tawhid, Hereafter & Prophethood",
+      "langToggle": "اردو",
+      "tourPlay": "Play tour",
+      "tourPause": "Pause",
+      "tourResume": "Resume",
       "tourReset": "Reset",
-      "linkLabel": "Connection:",
-      "closingThemeTitle": "Central Theme: Pure Monotheism & Divine Lordship",
-      "closingThemeText": "Surah Al-An'am is a foundational Makki surah that anchors pure monotheism through cosmic signs, Prophet Ibrahim's rational arguments, and practical ethics, dismantling idolatry and superstition.",
+      "stepLabel": "Section",
+      "closingThemeTitle": "Central Theme (Amood)",
+      "closingThemeText": "According to Tadabbur-e-Quran (Amin Ahsan Islahi), Surah Al-An'am opens the second Quranic group (Surahs 6–9) addressing the Quraysh. Its central theme is establishing decisive proof (itmam-e-hujjat) for Tawhid, the Hereafter, and Prophethood through reason, nature, and cosmic signs, and demonstrating through Prophet Ibrahim's argument that Islam is the true Millat-e-Ibrahim.",
       "closingConnTitle": "Opening-to-Ending Connection",
-      "closingConnText": "The surah opens with praise of Allah, Creator of the heavens and earth (v. 1), and closes with the ultimate pledge of devotion—prayer, sacrifice, life, and death—solely for Him, alongside human stewardship on earth (vv. 162–165).",
+      "closingConnText": "The surah opens with clear proofs of Tawhid and the Hereafter alongside disassociation from shirk (vv. 1–18), and closes with decisive proof through the Quran, the Prophet's affirmation of Millat-e-Ibrahim, and individual accountability (vv. 145–165).",
       "closingNoteTitle": "Scholarly Note",
-      "closingNoteText": "These 8 sections cover all 165 verses of Surah Al-An'am sequentially without gaps. Verses 151–153 are widely noted by scholars as the Quran's 'Ten Commandments' of universal ethics."
+      "closingNoteText": "Surah Al-An'am is a Makki surah of 165 verses and the twin (mathna) counterpart to Surah Al-A'raf. This thematic overview follows an 11-section thematic structure in light of Maulana Amin Ahsan Islahi's Tafsir Tadabbur-e-Quran."
     }
   }
 }
