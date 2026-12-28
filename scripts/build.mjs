@@ -3,6 +3,7 @@ import {createHash} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import path from 'node:path';
 import {alphabet} from '../src/core.js';
+import {renderThemesListHtml, renderThemePlaceholderHtml, renderThemeSurahHtml} from '../src/themes-render.js';
 import {syncData} from './sync-data.mjs';
 
 await syncData({optional: true});
@@ -16,7 +17,7 @@ const [entries, qwords] = await Promise.all([read('entries'), read('qwords')]);
 // The site version is major.minor.patch; major/minor change only when asked
 // for, while the patch auto-increments whenever the built site content changes.
 const VERSION_FILE = path.join(app, 'version.json');
-const VERSION_INPUTS = ['index.html', 'config.json', 'src/app.js', 'src/core.js', 'src/markup.js',
+const VERSION_INPUTS = ['index.html', 'config.json', 'src/app.js', 'src/core.js', 'src/markup.js', 'src/themes-render.js',
   'src/firebase-cards.js', 'src/local-cards.js', 'src/sw.js', 'src/style.css',
   'data/entries.json', 'data/qwords.json', 'public/manifest.webmanifest', 'public/quranic-words-logo.svg'];
 const siteVersion = async () => {
@@ -100,4 +101,28 @@ await writeFile(path.join(out, 'data/manifest.json'), JSON.stringify({entryCount
 await writeFile(path.join(out, 'data/study-index.json'), JSON.stringify(qwords.map(s => ({surah_no:s.surah_no,
   ayahs:s.ayahs.map(a => ({no:a.no, entries:[...new Set((a.words || []).map(w => w.entryId).filter(id => explainedIds.has(id)))]}))}))));
 for (const surah of qwords) await writeFile(path.join(out, `data/verses/${surah.surah_no}.json`), JSON.stringify(surah.ayahs));
+
+// Pre-render static HTML for /themes and /themes/<surah> so web readers and LLMs
+// receive full content without executing client-side JavaScript.
+const indexHtml = await readFile(path.join(app, 'index.html'), 'utf8');
+const themesSurahs = JSON.parse(await readFile(path.join(master, 'themes/surahs.json'), 'utf8'));
+const renderStaticThemePage = (title, contentHtml) => indexHtml
+  .replace(/<title>[^<]*<\/title>/, `<title>${title} · Quranic Words</title>`)
+  .replace('<div id="startup" class="empty" role="status">', '<div id="startup" class="empty" role="status" hidden>')
+  .replace('<section id="themes" class="page" hidden><div id="themes-area"></div></section>', `<section id="themes" class="page"><div id="themes-area">${contentHtml}</div></section>`);
+
+await mkdir(path.join(out, 'themes'), {recursive: true});
+await writeFile(path.join(out, 'themes/index.html'), renderStaticThemePage('Thematic Quran', renderThemesListHtml(themesSurahs, 'ur')));
+for (const meta of themesSurahs) {
+  const dir = path.join(out, 'themes', String(meta.n));
+  await mkdir(dir, {recursive: true});
+  if (meta.ready) {
+    const data = JSON.parse(await readFile(path.join(master, `themes/${meta.n}.json`), 'utf8'));
+    const title = data.ui?.ur?.pageTitle || `Surah ${meta.en}`;
+    await writeFile(path.join(dir, 'index.html'), renderStaticThemePage(title, renderThemeSurahHtml(meta.n, data, {lang: 'ur', expandAll: true})));
+  } else {
+    await writeFile(path.join(dir, 'index.html'), renderStaticThemePage(`Surah ${meta.en}`, renderThemePlaceholderHtml(meta, 'ur')));
+  }
+}
+
 console.log(`Built ${publicEntries.length} explained Urdu entries and ${qwords.length} Surahs in dist from sanitized public data (v${appVersion}).`);
