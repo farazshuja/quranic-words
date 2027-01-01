@@ -1,247 +1,249 @@
-{
-  "totalVerses": 206,
-  "sections": [
-    {
-      "id": 1,
-      "rangeUr": "آیات 1 تا 9",
-      "rangeEn": "Verses 1–9",
-      "count": 9,
-      "category": "belief",
-      "ur": {
-        "heading": "انذار، اتمامِ حجت اور میزانِ عدل",
-        "topics": "نبی کریم ﷺ کو تسلی کہ آپ کی ذمہ داری کتابِ الٰہی کے ذریعے صرف ہوشیار کرنا اور اتمامِ حجت ہے (1 تا 3)، قریش کو تنبیہ کہ رسولوں کی تکذیب پر پچھلی قومیں ہلاک ہوئیں اور عذاب کے وقت اپنے جرم کا اعتراف کیا (4 تا 5)، اور قیامت کے دن میزانِ عدل پر اعمال کے تولے جانے کی یاددہانی (6 تا 9)۔",
-        "linkToNext": "اتمامِ حجت اور آخری حساب کی تنبیہ کے بعد، سورت قریش کو ان کی ناشکری اور شیطان کے فریب کی طرف متوجہ کرتی ہے۔"
-      },
-      "en": {
-        "heading": "Warning, Decisive Proof & the Scale of Justice",
-        "topics": "Consoling the Prophet ﷺ that his duty is solely to warn and complete Allah's proof (itmam-e-hujjat) (1–3), warning the Quraysh of past nations destroyed for denying Messengers (4–5), and reminding them of the Day of Judgment when deeds are weighed on the Scale of Justice (Mizan-e-Adl) (6–9).",
-        "linkToNext": "Having established decisive proof and final accountability, the surah turns to the Quraysh's ingratitude and Satan's deception."
-      }
-    },
-    {
-      "id": 2,
-      "rangeUr": "آیات 10 تا 25",
-      "rangeEn": "Verses 10–25",
-      "count": 16,
-      "category": "belief",
-      "ur": {
-        "heading": "اقتدار پر ناشکری اور آدمؑ و ابلیس کا ماجرا",
-        "topics": "قریش کو تنبیہ کہ اس ملک میں ان کا اقتدار اور معاش اللہ کا بخشا ہوا ہے مگر شیطان نے ان پر حاوی ہو کر انہیں ناشکری پر ڈال دیا، اور آدمؑ و ابلیس کے ماجرے کا حوالہ کہ شیطان نے ذریتِ آدم کو گمراہ کرنے کی جو دھمکی دی تھی وہ قریش پر سچ کر دکھائی۔",
-        "linkToNext": "شیطان کی اس پرانی عداوت کو یاد دلانے کے بعد، سورت واضح کرتی ہے کہ اس کی اطاعت میں قریش نے کیسے ظاہر و باطن کے لباس اتار پھینکے۔"
-      },
-      "en": {
-        "heading": "Ingratitude in Power & the Story of Adam and Iblis",
-        "topics": "Warning the Quraysh that their authority and livelihood were granted by Allah, yet Satan led them into ingratitude—citing Adam and Iblis to show how Satan fulfilled his threat to mislead Adam's progeny just as he deceived Adam and Eve.",
-        "linkToNext": "Having reminded them of Satan's ancient enmity, the surah shows how obeying him led the Quraysh to shed both inner and outer garments."
-      }
-    },
-    {
-      "id": 3,
-      "rangeUr": "آیات 26 تا 30",
-      "rangeEn": "Verses 26–30",
-      "count": 5,
-      "category": "law",
-      "ur": {
-        "heading": "لباسِ تقویٰ اور عریاں طواف کی مذمت",
-        "topics": "تذکیر کہ شیطان کی پیروی میں قریش نے لباسِ تقویٰ (باطن کی زینت) اور ظاہری لباس دونوں اتار دیے اور حرمِ الٰہی میں عریاں طواف کو باپ دادا کی وراثت و حکمِ خدا قرار دیا، حالانکہ اللہ بے حیائی کا نہیں بلکہ حق، عدل اور توحید کا حکم دیتا ہے۔",
-        "linkToNext": "بے حیائی کو دین قرار دینے کی تردید کے بعد، سورت قریش کے خود ساختہ حلال و حرام کا رد کرتی ہے۔"
-      },
-      "en": {
-        "heading": "Garment of Taqwa & Condemnation of Naked Tawaf",
-        "topics": "Reminding them that in obeying Satan they cast off both the inner garment of taqwa and outer clothing—even performing naked tawaf in the Sacred House as alleged divine command—whereas Allah commands only truth, justice, and pure monotheism.",
-        "linkToNext": "After refuting their claim that indecency is from Allah, the surah dismantles their self-invented lawful and unlawful taboos."
-      }
-    },
-    {
-      "id": 4,
-      "rangeUr": "آیات 31 تا 34",
-      "rangeEn": "Verses 31–34",
-      "count": 4,
-      "category": "law",
-      "ur": {
-        "heading": "خود ساختہ حلال و حرام بمقابلہ حقیقی حرمتیں",
-        "topics": "قریش کے خود ساختہ حلال و حرام کا رد کہ اللہ نے زینت اور پاکیزہ رزق حرام نہیں کیا، بلکہ اصل حرام فواحش (ظاہری و باطنی)، حق تلفی و سرکشی، شرک اور اللہ پر افترا ہے—اور مہلت ملنے کی وجہ صرف ہر امت کی مقررہ مدت ہے۔",
-        "linkToNext": "شریعت کی حقیقی حدود واضح کرنے کے بعد، سورت واضح کرتی ہے کہ انسانیت کی رہنمائی کے لیے رسولوں کی پیروی ہی نجات کا راستہ ہے۔"
-      },
-      "en": {
-        "heading": "Invented Taboos vs. True Divine Prohibitions",
-        "topics": "Refuting the Quraysh's self-invented prohibitions by affirming that adornment and pure sustenance are lawful, while Allah truly forbade indecency, unjust rebellion, shirk, and fabricating lies against Him—and any respite is only until each nation's appointed term.",
-        "linkToNext": "Having clarified true divine limits, the surah turns to the primordial decree that salvation lies in following the Messengers."
-      }
-    },
-    {
-      "id": 5,
-      "rangeUr": "آیات 35 تا 43",
-      "rangeEn": "Verses 35–43",
-      "count": 9,
-      "category": "belief",
-      "ur": {
-        "heading": "رسولوں کی پیروی: جنت اور دوزخ کا فیصلہ",
-        "topics": "یاددہانی کہ ذریتِ آدم کو ابتدا ہی سے ہدایت کر دی گئی تھی کہ اللہ کے رسول آئیں گے: ان کی پیروی کرنے والے جنت میں باہم مسرور و شکرگزار ہوں گے اور جھٹلانے والے دوزخ میں ایک دوسرے پر لعنت بھیجیں گے۔",
-        "linkToNext": "جنت اور دوزخ کے انجام کے بعد، سورت دونوں گروہوں کے درمیان مکالمے اور مقامِ اعراف کا منظر پیش کرتی ہے۔"
-      },
-      "en": {
-        "heading": "Following Messengers: Paradise & Hellfire",
-        "topics": "Reminding Adam's progeny that from the beginning Allah decreed Messengers would come: those who follow them will rejoice in Paradise in gratitude, while those who deny them will curse one another in Hellfire with no escape.",
-        "linkToNext": "Following the fate of both groups, the surah depicts their dialogue and the station of Al-A'raf."
-      }
-    },
-    {
-      "id": 6,
-      "rangeUr": "آیات 44 تا 53",
-      "rangeEn": "Verses 44–53",
-      "count": 10,
-      "category": "belief",
-      "ur": {
-        "heading": "مقامِ اعراف اور اہلِ جنت و دوزخ کا مکالمہ",
-        "topics": "اہلِ جنت کا اہلِ دوزخ سے خطاب کہ رب کے وعدے سچے نکلے، اور مقامِ اعراف سے اہلِ ایمان کے ایک گروہ کا دونوں مناظر کا مشاہدہ کر کے اہلِ جنت کو مبارکباد اور اہلِ دوزخ کو ملامت کرنا، جبکہ کفار اپنی محرومی پر حسرت کریں گے۔",
-        "linkToNext": "آخرت کے انجام کا نقشہ کھینچنے کے بعد، سورت کائنات میں خدا کی حاکمیت اور بعث بعد الموت کے دلائل پیش کرتی ہے۔"
-      },
-      "en": {
-        "heading": "The Station of Al-A'raf & Dialogue of the Hereafter",
-        "topics": "The people of Paradise confirming their Lord's promises came true, and the people of Al-A'raf observing both abodes—congratulating Paradise's dwellers and rebuking Hell's, while disbelievers lament their deprivation.",
-        "linkToNext": "Having depicted the Hereafter, the surah presents Allah's sovereignty in creation and the signs of Resurrection."
-      }
-    },
-    {
-      "id": 7,
-      "rangeUr": "آیات 54 تا 58",
-      "rangeEn": "Verses 54–58",
-      "count": 5,
-      "category": "belief",
-      "ur": {
-        "heading": "خلق و امر کی حاکمیت اور بعث بعد الموت",
-        "topics": "کفارِ قریش کو تنبیہ کہ خلق و امر سب اللہ ہی کے اختیار میں ہے، زمین میں اصلاح کے بعد فساد نہ پھیلائیں، اور کائنات میں موت کے بعد زندگی کا مشاہدہ اس بات کی دلیل ہے کہ قیامت یقینی ہے۔",
-        "linkToNext": "کائناتی دلائل کے بعد، سورت پچھلی اقوام کی تباہی کے تاریخی شواہد پیش کرتی ہے۔"
-      },
-      "en": {
-        "heading": "Sovereignty of Creation & Proofs of Resurrection",
-        "topics": "Warning the Quraysh that creation (khalq) and command (amr) belong solely to Allah, forbidding corruption after rectification, and pointing to the cycle of life after death in nature as proof of the Resurrection.",
-        "linkToNext": "Following cosmic proofs, the surah presents historical evidence from past nations destroyed for corruption."
-      }
-    },
-    {
-      "id": 8,
-      "rangeUr": "آیات 59 تا 93",
-      "rangeEn": "Verses 59–93",
-      "count": 35,
-      "category": "belief",
-      "ur": {
-        "heading": "پچھلی اقوام کی سرگزشتیں اور تباہی",
-        "topics": "قومِ نوح، قومِ ہود، قومِ صالح، قومِ لوط اور قومِ شعیب کی سرگزشتیں—جو اس بات کا تاریخی ثبوت ہیں کہ فساد فی الارض اور رسولوں کی دعوتِ اصلاح کی تکذیب کرنے والی قومیں صفحۂ ارض سے مٹا دی جاتی ہیں۔",
-        "linkToNext": "ان تاریخی سرگزشتوں کے بعد، سورت قوموں کے ساتھ اللہ کے قانونِ مکافاتِ عمل کے بنیادی اصول بیان کرتی ہے۔"
-      },
-      "en": {
-        "heading": "Accounts of Past Nations & Their Destruction",
-        "topics": "The histories of the peoples of Nuh, Hud, Salih, Lut, and Shu'ayb—serving as historical proof that nations spreading corruption on earth (fasad fi'l-ard) and rejecting their Messengers' call to reform are wiped out by Allah.",
-        "linkToNext": "After these historical accounts, the surah summarizes the divine principles governing how Allah deals with nations."
-      }
-    },
-    {
-      "id": 9,
-      "rangeUr": "آیات 94 تا 102",
-      "rangeEn": "Verses 94–102",
-      "count": 9,
-      "category": "belief",
-      "ur": {
-        "heading": "اقوام کے عروج و زوال کے اصول",
-        "topics": "مذکورہ سرگزشتوں پر اجمالی تبصرہ اور اللہ کے قانونِ آزمائش کی حکمتوں کا بیان، اور قریش کو تنبیہ کہ وہ انہی قوموں کے جانشین ہیں مگر عبرت نہ لینے کے باعث ان کے دلوں پر مہر لگ چکی ہے۔",
-        "linkToNext": "اقوام کی تاریخ کے اصول بیان کرنے کے بعد، سورت حضرت موسیٰؑ اور فرعون کی مفصل سرگزشت پیش کرتی ہے۔"
-      },
-      "en": {
-        "heading": "Principles of the Rise & Fall of Nations",
-        "topics": "Summary commentary on the preceding histories, outlining Allah's wisdom in testing nations, and warning the Quraysh that they are heirs to those peoples yet their hearts have been sealed for failing to take heed.",
-        "linkToNext": "After outlining these principles, the surah presents the detailed account of Musa and Pharaoh."
-      }
-    },
-    {
-      "id": 10,
-      "rangeUr": "آیات 103 تا 136",
-      "rangeEn": "Verses 103–136",
-      "count": 34,
-      "category": "belief",
-      "ur": {
-        "heading": "حضرت موسیٰؑ اور فرعون کی کشمکش",
-        "topics": "حضرت موسیٰؑ اور فرعون کا مقابلہ جس میں فرعون نے ہر ممکن ہتھکنڈا استعمال کیا مگر اللہ نے موسیٰؑ کو کامیاب کیا، مفسدین کو غرق کیا اور مظلوم جماعت کو اس کی استقامت کے بدلے زمین میں اقتدار بخشا۔",
-        "linkToNext": "فرعون سے نجات اور اقتدار ملنے کے بعد، سورت بنی اسرائیل کی پوری تاریخ کا جائزہ لیتی ہے۔"
-      },
-      "en": {
-        "heading": "The Struggle of Musa & Pharaoh",
-        "topics": "The confrontation between Musa and Pharaoh: despite Pharaoh's every stratagem and vast resources, Allah granted Musa victory, drowned the corrupters, and established the oppressed community in the land due to their steadfastness (istiqamah).",
-        "linkToNext": "Following their deliverance from Pharaoh, the surah reviews the entire history of Banu Isra'il."
-      }
-    },
-    {
-      "id": 11,
-      "rangeUr": "آیات 137 تا 171",
-      "rangeEn": "Verses 137–171",
-      "count": 35,
-      "category": "belief",
-      "ur": {
-        "heading": "بنی اسرائیل کی تاریخ اور آخری موقع",
-        "topics": "بنی اسرائیل کے تمام ادوار پر جامع تبصرہ کہ اللہ نے ان پر ہمیشہ انعامات فرمائے مگر انہوں نے شروع سے ناشکری کی، تذکیر و تنبیہ سے فائدہ نہ اٹھایا، اور اب حق کی مخالفت میں پیش پیش ہیں حالانکہ یہ ان کے لیے آخری موقع ہے۔",
-        "linkToNext": "بنی اسرائیل کی تاریخ سے عبرت دلانے کے بعد، سورت عہدِ فطرت اور آخری نصیحت پر اختتام پذیر ہوتی ہے۔"
-      },
-      "en": {
-        "heading": "History of Banu Isra'il & Their Final Opportunity",
-        "topics": "A comprehensive review of Banu Isra'il's eras: despite continuous divine favors, they showed ingratitude from the start, failed to heed warnings, and now lead opposition to the truth—even though this is their final opportunity before perpetual humiliation.",
-        "linkToNext": "After drawing lessons from Banu Isra'il's history, the surah concludes with the Primordial Covenant and final counsel."
-      }
-    },
-    {
-      "id": 12,
-      "rangeUr": "آیات 172 تا 206",
-      "rangeEn": "Verses 172–206",
-      "count": 35,
-      "category": "law",
-      "ur": {
-        "heading": "خاتمہ: عہدِ فطرت اور صبر و اعراض کی ہدایت",
-        "topics": "تمام ذریتِ آدم سے لیے گئے عہدِ فطرت کی یاددہانی، بنی اسرائیل کے حالات سے عبرت اور قریش کو عذابِ الٰہی کی دھمکی کہ ان کے گھڑے ہوئے اولیاء و اصنام کوئی کام نہ آئیں گے، اور آخر میں نبی کریم ﷺ کو صبر، اعراض اور ہر آن یادِ الٰہی کی ہدایت۔",
-        "linkToNext": null
-      },
-      "en": {
-        "heading": "Conclusion: Covenant of Nature & Call to Patience",
-        "topics": "Reminder of the Primordial Covenant of Nature (Ahd-e-Fitrat) taken from all descendants of Adam, warning the Quraysh that their fabricated idols and patrons will avail them nothing against Allah's grip, and instructing the Prophet ﷺ to observe patience (sabr), turn away from the ignorant (i'rad), and remain constant in Allah's remembrance.",
-        "linkToNext": null
-      }
-    }
-  ],
-  "ui": {
+[
+  {
+    "id": 1,
+    "rangeUr": "آیات 1 تا 9",
+    "rangeEn": "Verses 1–9",
+    "count": 9,
+    "category": "guidance",
     "ur": {
-      "pageTitle": "سورۃ الاعراف — موضوعاتی خاکہ",
-      "metaLine": "سورۃ الاعراف • مکی • 206 آیات",
-      "legendLaw": "احکام و اخلاق",
-      "legendBelief": "عقیدہ، تاریخ اور انذار",
-      "langToggle": "EN",
-      "tourPlay": "ترتیب سے دیکھیں",
-      "tourPause": "توقف کریں",
-      "tourResume": "جاری رکھیں",
-      "tourReset": "دوبارہ شروع کریں",
-      "stepLabel": "حصہ",
-      "closingThemeTitle": "مرکزی مضمون (عمود)",
-      "closingThemeText": "تدبرِ قرآن (مولانا امین احسن اصلاحی) کے مطابق سورۃ الاعراف، سورۃ الانعام کی مثنیٰ (جوڑی) ہے اور اس میں دعوت کے بجائے انذار کا پہلو غالب ہے۔ اس کا عمود قریش کو واضح تنبیہ ہے کہ اتمامِ حجت کے بعد اگر انہوں نے اپنی روش نہ بدلی تو وہ اسی سرزمین کی پچھلی قوموں کی طرح اللہ کے عذاب کی زد میں آ جائیں گے۔",
-      "closingConnTitle": "آغاز اور اختتام کا تعلق",
-      "closingConnText": "سورت کا آغاز رسول ﷺ کو اتمامِ حجت اور انذار کی ذمہ داری سونپنے سے ہوتا ہے (آیات 1 تا 3) اور اس کا اختتام تمام ذریتِ آدم سے لیے گئے عہدِ فطرت کی بنیاد پر انذار کو اس کے آخری نتائج تک پہنچا کر نبی کریم ﷺ کو صبر، اعراض اور یادِ الٰہی کی ہدایت پر ہوتا ہے (آیات 172 تا 206)۔",
-      "closingNoteTitle": "علمی نوٹ",
-      "closingNoteText": "سورۃ الاعراف ایک مکی سورت ہے جس کی کل 206 آیات ہیں اور یہ سورۃ الانعام کی مثنیٰ (جوڑی) سورت ہے۔ یہ موضوعاتی خاکہ مولانا امین احسن اصلاحی کی تفسیر 'تدبرِ قرآن' کی 12 موضوعاتی تقسیم کی روشنی میں مرتب کیا گیا ہے۔"
+      "groupHeading": "مقدمہ: وحی کی اہمیت، اتباع اور یومِ حساب",
+      "heading": "نبی ﷺ کو نصیحت، انسانیت کو نصیحت، رسولوں کا جواب / بازپرس، قیامت کے دن اعمال کا وزن (میزانِ عدل)",
+      "topics": "نبی ﷺ کو تبلیغِ کتاب پر تسلی اور انسانیت کو وحی کی پیروی و گزشتہ بستیوں سے عبرت کی نصیحت (1–5)؛ قیامت کے دن رسولوں اور امتوں سے مکمل علم کی بنیاد پر سوال (6–7)؛ اور میزانِ عدل کا قیام جہاں بھاری پلڑے والے کامیاب اور ہلکے پلڑے والے ناکام ہوں گے (8–9)۔",
+      "linkToNext": "انسانوں کی جواب دہی اور میزانِ عدل کے ذکر کے بعد اب انسانی آزمائش کی ابتدا—یعنی تخلیقِ آدمؑ، شیطان کے تکبر اور اس کی ازلی دشمنی—کا پسِ منظر بیان کیا جاتا ہے۔"
     },
     "en": {
-      "pageTitle": "Surah Al-A'raf — Interactive Visual Overview",
-      "metaLine": "Surah Al-A'raf · Makki · 206 verses",
-      "legendLaw": "Law & Conduct",
-      "legendBelief": "Belief, History & Warning",
-      "langToggle": "اردو",
-      "tourPlay": "Play tour",
-      "tourPause": "Pause",
-      "tourResume": "Resume",
-      "tourReset": "Reset",
-      "stepLabel": "Section",
-      "closingThemeTitle": "Central Theme (Amood)",
-      "closingThemeText": "According to Tadabbur-e-Quran (Amin Ahsan Islahi), Surah Al-A'raf is the twin (mathna) of Surah Al-An'am, with warning (indhar) as its dominant tone. Its central theme warns the Quraysh that after decisive proof (itmam-e-hujjat), persisting in denial will bring the same divine punishment that destroyed earlier nations in their own land.",
-      "closingConnTitle": "Opening-to-Ending Connection",
-      "closingConnText": "The surah opens by defining the Prophet's duty of warning and completing Allah's proof (vv. 1–3) and closes by anchoring this warning in the Primordial Covenant of Nature (Ahd-e-Fitrat) before instructing the Prophet ﷺ to observe patience, turn away from the ignorant, and remain constant in Allah's remembrance (vv. 172–206).",
-      "closingNoteTitle": "Scholarly Note",
-      "closingNoteText": "Surah Al-A'raf is a Makki surah of 206 verses and the twin (mathna) counterpart to Surah Al-An'am. This thematic overview follows the 12-section structural analysis in Maulana Amin Ahsan Islahi's Tafsir Tadabbur-e-Quran."
+      "groupHeading": "Introduction: Revelation, Obedience & the Day of Reckoning",
+      "heading": "Advice to the Prophet, Advice to Humanity, Response to Messengers, Weighing Deeds on Judgment Day",
+      "topics": "Reassurance to the Prophet (ﷺ) in conveying the Book and advice to humanity to follow revelation and heed destroyed societies (1–5); questioning both messengers and their peoples on Judgment Day with complete knowledge (6–7); and the just weighing of deeds determining success or ruin (8–9).",
+      "linkToNext": "After establishing accountability and the scale of justice, the surah turns to the origin of humanity’s test: Adam’s creation and Satan’s arrogance and enmity."
+    }
+  },
+  {
+    "id": 2,
+    "rangeUr": "آیات 10 تا 30",
+    "rangeEn": "Verses 10–30",
+    "count": 21,
+    "category": "story",
+    "ur": {
+      "groupHeading": "تخلیقِ آدمؑ، شیطان کا تکبر اور بنی آدم کو تنبیہ",
+      "heading": "شیطان کا تکبر، آدم اور حواؑ کا پھسلنا اور نزول، بہترین لباس، شیطان سے خبردار رہنے کی تلقین",
+      "topics": "اللہ کی نعمتوں پر ناشکری، ابلیس کے سجدے سے انکار، تکبر اور انسانوں کو گمراہ کرنے کے عزم کا بیان (10–18)؛ جنت میں آدم و حواؑ کا شیطان کے فریب میں آنا، توبہ اور زمین پر نزول (19–25)؛ لباس کی نعمت اور تقویٰ کو بہترین لباس قرار دینا (26)؛ اور شیطان کے وسوسوں، بے حیائی و آباؤ اجداد کی اندھی تقلید سے بچنے کی تاکید (27–30)۔",
+      "linkToNext": "شیطان کے مکر اور لباسِ تقویٰ کی یاد دہانی کے بعد اب عبادت و زندگی میں حلال و حرام کے واضح حدود اور حق کے قبول یا رد کے نتائج بیان کیے جاتے ہیں۔"
+    },
+    "en": {
+      "groupHeading": "Creation of Adam, Satan’s Arrogance & Warning to Humanity",
+      "heading": "Satan’s Arrogance, Adam and Eve: Temptation and Fall, Best Clothing, Warning Against Satan",
+      "topics": "Human ingratitude, Iblis’s arrogant refusal to prostrate to Adam and vow to mislead mankind (10–18); the temptation, fall, repentance, and descent of Adam and Eve to earth (19–25); physical clothing and the superiority of righteousness (26); and warning humanity against Satan’s deception, indecency, and blind imitation of forefathers (27–30).",
+      "linkToNext": "Following the warning against Satan and the call to the garment of righteousness, the surah outlines divine limits of lawful and forbidden and how people respond to the truth."
+    }
+  },
+  {
+    "id": 3,
+    "rangeUr": "آیات 31 تا 39",
+    "rangeEn": "Verses 31–39",
+    "count": 9,
+    "category": "law",
+    "ur": {
+      "groupHeading": "حلال و حرام کے اصول، قبولِ حق اور گمراہ رہنما",
+      "heading": "حلال اور حرام، سچائی کی قبولیت، برے رہنما اور ان کے پیروکار",
+      "topics": "عبادت میں مناسب لباس، کھانے پینے میں اعتدال، حرام امور (فحاشی، گناہ، ظلم، شرک، اللہ پر افترا) کی وضاحت اور قوموں کی مقررہ مدت (31–34)؛ رسولوں کی دعوت پر ایمان و اصلاح کرنے والوں کی کامیابی اور متکبر منکرین کا ابدی عذاب (35–36)؛ اور موت کے وقت منکرین کی بے بسی و جہنم میں گمراہ رہنماؤں اور پیروکاروں کا باہمی لعن طعن (37–39)۔",
+      "linkToNext": "حق کے انکار اور گمراہی کے عمومی اصول بیان کرنے کے بعد اب آخرت میں جنتیوں، جہنمیوں اور ان کے درمیان کھڑے اصحابِ اعراف کا مفصل منظرنامہ پیش کیا جاتا ہے۔"
+    },
+    "en": {
+      "groupHeading": "Lawful & Forbidden, Accepting Truth & Misguided Leaders",
+      "heading": "The Lawful and the Forbidden, Receiving the Truth, Evil Leaders and Their Followers",
+      "topics": "Proper attire for worship, moderation in provision, clear prohibitions (indecency, sin, aggression, shirk, inventing lies about Allah), and fixed terms for communities (31–34); security for those who accept messengers and reform versus eternal Fire for arrogant deniers (35–36); and the despair of fabricators at death along with mutual curses between corrupt leaders and their followers in Hell (37–39).",
+      "linkToNext": "Having set out the criteria for accepting or rejecting truth, the surah now portrays vivid scenes of Paradise, Hell, and the people on the Heights."
+    }
+  },
+  {
+    "id": 4,
+    "rangeUr": "آیات 40 تا 53",
+    "rangeEn": "Verses 40–53",
+    "count": 14,
+    "category": "hereafter",
+    "ur": {
+      "groupHeading": "آخرت کے احوال: جنت، جہنم اور اصحابِ اعراف",
+      "heading": "منکرین کا عذاب، مومنین کا اجر، اللہ کا سچا وعدہ، اصحابِ اعراف، جہنمیوں کی مومنین سے بھیک، بہت دیر ہو جانا",
+      "topics": "متکبر منکرین کے لیے آسمان کے دروازے بند ہونے اور آگ کے عذاب کا ذکر (40–41)؛ اہلِ ایمان کی ابدی جنت اور ہدایت پر شکر گزاری (42–43)؛ جنتیوں و جہنمیوں کا رب کے وعدے کو سچا پانے کا اعتراف (44–45)؛ جنت و دوزخ کے درمیان اصحابِ اعراف کا دونوں گروہوں سے مکالمہ اور بالآخر جنت میں داخلہ (46–49)؛ جہنمیوں کی پانی اور رزق کی التجا مسترد ہونا (50–51)؛ اور آخرت میں شفاعت یا دنیا میں واپسی کی بے سود تمنا (52–53)۔",
+      "linkToNext": "آخرت کے قطعی وعدے بیان کرنے کے بعد اب اس خالقِ کائنات کی قدرت کے دلائل اور مرنے کے بعد دوبارہ زندہ ہونے کی فطری مثالیں پیش کی جاتی ہیں۔"
+    },
+    "en": {
+      "groupHeading": "Scenes of the Hereafter: Paradise, Hell & People on the Heights",
+      "heading": "Punishment of the Disbelievers, Reward of the Believers, The Lord’s Promise, People on the Heights, Disbelievers Begging Believers, Too Late",
+      "topics": "Closed gates of heaven and fiery punishment for arrogant deniers (40–41); eternal Paradise, purified hearts, and gratitude of the believers (42–43); mutual confirmation that Allah’s promise was true and condemnation of wrongdoers (44–45); the People on the Heights recognizing both groups before entering Paradise (46–49); the doomed begging for water and being refused (50–51); and the futility of longing for intercession or a second chance once the warning arrives (52–53).",
+      "linkToNext": "After these stark scenes of the Hereafter, the surah turns to Allah’s supreme sovereignty in creation and natural parables of resurrection."
+    }
+  },
+  {
+    "id": 5,
+    "rangeUr": "آیات 54 تا 58",
+    "rangeEn": "Verses 54–58",
+    "count": 5,
+    "category": "belief",
+    "ur": {
+      "groupHeading": "توحید، قدرتِ الٰہی اور تمثیلات",
+      "heading": "قادرِ مطلق خالق، بعث بعد الموت کی تمثیل، مومن اور کافر کی مثال",
+      "topics": "چھ دنوں میں کائنات کی تخلیق، نظامِ لیل و نہار، عاجزی سے دعا مانگنے اور زمین میں فساد نہ پھیلانے کی ہدایت (54–56)؛ مردہ زمین کو بارش سے زندہ کرنے کی مثال کے ذریعے بعث بعد الموت کا ثبوت (57)؛ اور زرخیز و بنجر زمین کی تمثیل سے مومن اور کافر کے مختلف ردعمل کی وضاحت (58)۔",
+      "linkToNext": "عقلی اور فطری دلائل مکمل ہونے کے بعد اب انبیاء علیہم السلام اور ان کی قوموں کے تاریخی واقعات کے ذریعے یہی سچائی عملاً دکھائی جاتی ہے۔"
+    },
+    "en": {
+      "groupHeading": "Tawhid, Divine Power & Parables",
+      "heading": "The Almighty Creator, Parable of Resurrection, Parable of Believers and Disbelievers",
+      "topics": "Creation of the heavens and earth in six days, command over cosmic order, humble supplication, and forbidding corruption on earth (54–56); the parable of rain reviving dead land as proof of resurrection (57); and fertile versus barren soil illustrating believers and disbelievers (58).",
+      "linkToNext": "With natural and rational proofs established, the surah presents historical accounts of earlier prophets and their peoples."
+    }
+  },
+  {
+    "id": 6,
+    "rangeUr": "آیات 59 تا 93",
+    "rangeEn": "Verses 59–93",
+    "count": 35,
+    "category": "history",
+    "ur": {
+      "groupHeading": "گزشتہ انبیاء کی دعوت اور منکر اقوام کی ہلاکت",
+      "heading": "حضرت نوحؑ (دعوت، ردعمل، انجام)، حضرت ہودؑ (دعوت، ردعمل، انجام)، حضرت صالحؑ (دعوت، ردعمل، انجام)، حضرت لوطؑ (دعوت، ردعمل، انجام)، حضرت شعیبؑ (دعوت، ردعمل، انجام)",
+      "topics": "حضرت نوحؑ کی دعوت، قوم کا انہیں گمراہ کہنا اور غرق ہو جانا (59–64)؛ حضرت ہودؑ اور قومِ عاد کا انکار، عذاب کا مطالبہ اور ہلاکت (65–72)؛ حضرت صالحؑ، اونٹنی کی نشانی، قومِ ثمود کی نافرمانی اور زلزلہ (73–79)؛ حضرت لوطؑ کی تنبیہ، قوم کی بے حیائی و سرکشی اور پتھروں کی بارش (80–84)؛ اور حضرت شعیبؑ کی ناپ تول میں انصاف کی دعوت، اہلِ مدین کی دھمکیاں اور زلزلے سے تباہی (85–93)۔",
+      "linkToNext": "پانچ مختلف اقوام کے یکساں انجام کو بیان کرنے کے بعد اب اللہ کی طرف سے اقوام کی آزمائش اور ہلاکت کا عمومی تاریخی قانون بیان کیا جاتا ہے۔"
+    },
+    "en": {
+      "groupHeading": "Calls of Earlier Prophets & Destruction of Denying Nations",
+      "heading": "Prophet Noah (His People’s Response, The Fate of His People), Prophet Hud (His People’s Response, The Fate of His People), Prophet Salih (His People’s Response, The Fate of His People), Prophet Lot (His People’s Response, The Fate of His People), Prophet Shu’aib (His People’s Response, The Fate of His People)",
+      "topics": "Prophet Noah’s call to tawhid, rejection by his chiefs, and drowning of his people (59–64); Prophet Hud and ‘Ad’s arrogance leading to their ruin (65–72); Prophet Salih, the she-camel sign, Thamud’s defiance, and the earthquake (73–79); Prophet Lot rebuking transgression, threatened expulsion, and the rain of brimstone (80–84); and Prophet Shu’aib’s call for honest measure and peace, Midian’s threats, and destruction by earthquake (85–93).",
+      "linkToNext": "After five parallel historical accounts, the surah summarizes the universal divine law governing the rise, testing, and fall of nations."
+    }
+  },
+  {
+    "id": 7,
+    "rangeUr": "آیات 94 تا 102",
+    "rangeEn": "Verses 94–102",
+    "count": 9,
+    "category": "history",
+    "ur": {
+      "groupHeading": "سنتِ الٰہی: آزمائش، عبرت اور دلوں پر مہر",
+      "heading": "تباہ شدہ اقوام، تاریخ سے سبق، مہر زدہ دل",
+      "topics": "قوموں کو پہلے تنگی و تکلیف اور پھر خوشحالی سے آزمانے کے بعد غفلت کی حالت میں گرفت (94–95)؛ ایمان و تقویٰ پر آسمان و زمین کی برکتوں کا وعدہ اور بعد والی قوموں کو اللہ کی تدبیر سے ڈرنے کی تنبیہ (96–100)؛ اور واضح نشانیاں دیکھ کر بھی مسلسل انکار پر دلوں کے مہر زدہ ہونے اور عہد شکنی کا بیان (101–102)۔",
+      "linkToNext": "اس تاریخی اصول کے بعد اب قرآن کا ایک مفصل ترین واقعہ—حضرت موسیٰؑ، فرعون اور بنی اسرائیل کی تاریخ—پیش کیا جاتا ہے۔"
+    },
+    "en": {
+      "groupHeading": "Divine Law: Testing Nations, Historical Lessons & Sealed Hearts",
+      "heading": "Destroyed Peoples, Learn from History, Sealed Hearts",
+      "topics": "Communities tested first with hardship then prosperity before being seized in heedlessness (94–95); promise of blessings from heaven and earth for faith and mindfulness, and warning successor nations not to feel secure from Allah’s plan (96–100); and persistent denial resulting in sealed hearts and broken covenants (101–102).",
+      "linkToNext": "From this overarching pattern of history, the surah moves to its most detailed prophetic narrative: Moses, Pharaoh, and the Children of Israel."
+    }
+  },
+  {
+    "id": 8,
+    "rangeUr": "آیات 103 تا 137",
+    "rangeEn": "Verses 103–137",
+    "count": 35,
+    "category": "story",
+    "ur": {
+      "groupHeading": "حضرت موسیٰؑ اور فرعون: حق کا غلبہ اور سرکشی کا انجام",
+      "heading": "حضرت موسیٰؑ، موسیٰؑ اور جادوگروں کا مقابلہ، جادوگروں کا ایمان، فرعون کا ظلم، موسیٰؑ کی قوم کو تسلی، مصر پر عذاب، فرعونیوں کا انکار",
+      "topics": "موسیٰؑ کی فرعون کو دعوت اور عصا و یدِ بیضا کے معجزات (103–108)؛ جادوگروں سے مقابلہ اور حق کا غلبہ (109–118)؛ جادوگروں کا ایمان لانا اور فرعون کی دھمکیوں پر استقامت (119–126)؛ فرعون کا ظلم اور موسیٰؑ کی اپنی قوم کو تسلی (127–129)؛ اور مصر پر قحط و آفات، فرعونیوں کی وعدہ خلافی، سمندر میں غرقاب ہونا اور بنی اسرائیل کا وارثِ ارض بننا (130–137)۔",
+      "linkToNext": "فرعون سے نجات پانے کے بعد اب خود بنی اسرائیل کی ناشکری، ان کی آزمائشوں اور اللہ سے ان کے معاملات کا ذکر شروع ہوتا ہے۔"
+    },
+    "en": {
+      "groupHeading": "Moses & Pharaoh: Triumph of Truth & Fall of Tyranny",
+      "heading": "Prophet Moses, Moses vs. Pharaoh’s Magicians, Magicians Become Believers, Pharaoh’s Persecution of the Israelites, Moses Reassures His People, Egypt Plagued, Pharaoh’s People in Denial",
+      "topics": "Moses’ message to Pharaoh with the signs of the staff and shining hand (103–108); the contest against Pharaoh’s magicians and victory of truth (109–118); the magicians embracing faith and remaining steadfast under Pharaoh’s threats (119–126); renewed persecution of the Israelites and Moses’ counsel of patience (127–129); and the plagues upon Egypt, repeated broken promises, drowning of Pharaoh’s host, and inheritance of the blessed land by the oppressed (130–137).",
+      "linkToNext": "Once delivered from Pharaoh, the narrative shifts to the Israelites’ own tests, failures, and encounters with revelation."
+    }
+  },
+  {
+    "id": 9,
+    "rangeUr": "آیات 138 تا 158",
+    "rangeEn": "Verses 138–158",
+    "count": 21,
+    "category": "story",
+    "ur": {
+      "groupHeading": "بنی اسرائیل کی آزمائشیں، توبہ اور آخری نبی ﷺ کی بشارت",
+      "heading": "بنی اسرائیل کا بت کا مطالبہ، موسیٰؑ کی اللہ سے ملاقات، الواح (تختیاں)، سونے کا بچھڑا، موسیٰؑ کی مغفرت کی دعا، رحمتِ الٰہی کی التجا، تورات و انجیل میں نبی محمد ﷺ کا ذکر، اسلام کی آفاقیت",
+      "topics": "سمندر پار کر کے بت کا مطالبہ اور موسیٰؑ کی سرزنش (138–141)؛ کوہِ طور پر چالیس راتوں کی میعاد، دیدار کی تمنا اور تورات کی تختیوں کا عطا ہونا (142–147)؛ موسیٰؑ کی غیر حاضری میں سونے کے بچھڑے کی پوجا، شرمندگی اور مغفرت کی دعا (148–154)؛ زلزلے کے بعد رحمتِ الٰہی کی التجا اور متقیوں کے لیے رحمت کا وعدہ (155–156)؛ اور تورات و انجیل میں نبیِ امی ﷺ کا ذکر اور اسلام کی عالمگیریت کا اعلان (157–158)۔",
+      "linkToNext": "آخری نبی ﷺ کی عالمگیر رسالت کے بیان کے بعد دوبارہ بنی اسرائیل کے مختلف امتحانات، نافرمانیوں اور کوہِ طور پر لیے گئے عہد کا ذکر ہوتا ہے تاکہ سب عبرت پکڑیں۔"
+    },
+    "en": {
+      "groupHeading": "Trials of the Israelites, Repentance & Glad Tidings of the Final Prophet",
+      "heading": "The Israelites Demanding an Idol, Moses’ Appointment with Allah, The Tablets, The Golden Calf, Moses Prays for Forgiveness, Begging for Allah’s Mercy, Prophet Muhammad in the Bible, Universality of Islam",
+      "topics": "The Israelites demanding an idol after crossing the sea (138–141); Moses’ forty-night appointment, the crumbling mountain, and receiving the Tablets (142–147); worship of the Golden Calf, remorse, and Moses praying for forgiveness (148–154); the seventy men struck by an earthquake and Allah declaring His all-encompassing mercy (155–156); and mention of the unlettered Prophet Muhammad (ﷺ) in the Torah and Gospel and the universality of his mission (157–158).",
+      "linkToNext": "Following the universal proclamation of Prophet Muhammad (ﷺ), the surah revisits further tests and covenants of the Children of Israel as enduring lessons."
+    }
+  },
+  {
+    "id": 10,
+    "rangeUr": "آیات 159 تا 171",
+    "rangeEn": "Verses 159–171",
+    "count": 13,
+    "category": "history",
+    "ur": {
+      "groupHeading": "بنی اسرائیل کے احوال اور خصوصی عہد",
+      "heading": "بنی اسرائیل کی آزمائش، سبت (ہفتے) کی خلاف ورزی کرنے والے، دوبارہ آزمائش، ان کے جانشین، بنی اسرائیل سے عہد",
+      "topics": "بارہ قبائل، چشمے، بادلوں کا سایہ، من و سلویٰ اور شہر میں داخلے کے حکم میں تبدیلی پر عذاب (159–162)؛ ہفتے کے دن (سبت) کی خلاف ورزی، نافرمانوں کی سزا اور منع کرنے والوں کی نجات (163–166)؛ بنی اسرائیل پر مختلف آزمائشیں، ان کا منتشر ہونا اور ناخلف جانشینوں کا دنیا پرستی میں پڑ جانا (167–170)؛ اور کوہِ طور کو ان کے اوپر اٹھا کر کتاب پر عمل پیرا ہونے کا عہد لیا جانا (171)۔",
+      "linkToNext": "بنی اسرائیل کے مخصوص عہد کے بعد بات کا دائرہ پھیلا کر پوری انسانیت سے لیے گئے ازلی عہد (عہدِ الست) اور ہدایت و گمراہی کے کلی اصول کی طرف لایا جاتا ہے۔"
+    },
+    "en": {
+      "groupHeading": "Further Trials & Covenant of the Children of Israel",
+      "heading": "The Israelites Tested, The Sabbath-Breakers, The Israelites Tested Again, Their Successors, Covenant with the Israelites",
+      "topics": "The twelve tribes, twelve springs, shade of clouds, manna and quails, and punishment for altering the command when entering Jerusalem (159–162); the Sabbath-breakers tested with fish, those who warned saved, and defiant violators disgraced (163–166); dispersion and trials through hardship and ease, and corrupt successors chasing unlawful gains (167–170); and raising the mountain over them to uphold the Scripture (171).",
+      "linkToNext": "From the specific covenant with the Israelites, the surah expands to the primordial covenant taken from all of humanity and the universal reality of guidance."
+    }
+  },
+  {
+    "id": 11,
+    "rangeUr": "آیات 172 تا 188",
+    "rangeEn": "Verses 172–188",
+    "count": 17,
+    "category": "belief",
+    "ur": {
+      "groupHeading": "عہدِ الست، ہدایت و گمراہی اور منکرین کو تنبیہ",
+      "heading": "انسانیت سے عہد، منحرف عالم کی مثال، ہدایت صرف اللہ سے، اللہ کے اسمائے حسنیٰ، ہدایت یافتہ اور گمراہ، نبی ﷺ کا انکار، قیامت کا وقت",
+      "topics": "تمام نسلِ آدم سے ربوبیت کا ازلی اقرار تاکہ بے خبری یا آباؤ اجداد کی تقلید کا عذر نہ رہے (172–174)؛ آیات پا کر دنیا کی خواہش میں منحرف شخص کی مثال اور غافلوں کی مذمت (175–179)؛ اسمائے حسنیٰ سے دعا اور ہدایت یافتہ و گمراہ گروہوں کا فرق (180–183)؛ اور نبی ﷺ پر جنون کے الزام کی تردید، کائنات پر غور کی دعوت اور قیامت کا علم صرف اللہ کے پاس ہونے کا اعلان (184–188)۔",
+      "linkToNext": "انکارِ رسالت اور قیامت کی حقیقت بیان کرنے کے بعد اب شرک کی ابتدا، جھوٹے معبودوں کی بے بسی اور اللہ کی حقیقی حفاظت کو نمایاں کیا جاتا ہے۔"
+    },
+    "en": {
+      "groupHeading": "The Primordial Covenant, Guidance & Warning to Deniers",
+      "heading": "Covenant with Humanity, The Deviant Scholar, Guidance from Allah Only, Allah’s Beautiful Names, The Guided and the Misguided, Rejecting the Prophet, Time of the Final Hour",
+      "topics": "Humanity’s primordial testimony to Allah’s Lordship leaving no excuse of ignorance or ancestral idolatry (172–174); the parable of the deviant who abandoned Allah’s signs and the heedless likened to cattle (175–179); calling upon Allah by His Most Beautiful Names and distinguishing the guided from those gradually drawn to ruin (180–183); and refuting claims of madness against the Prophet (ﷺ), urging reflection on creation, and affirming that knowledge of the Final Hour belongs to Allah alone (184–188).",
+      "linkToNext": "Having addressed rejection of the Prophet and the mystery of the Hour, the surah exposes the root of shirk and the helplessness of false gods."
+    }
+  },
+  {
+    "id": 12,
+    "rangeUr": "آیات 189 تا 198",
+    "rangeEn": "Verses 189–198",
+    "count": 10,
+    "category": "belief",
+    "ur": {
+      "groupHeading": "شرک کی تردید اور جھوٹے معبودوں کی بے بسی",
+      "heading": "گمراہی کی ابتدا، بے بس معبود، اللہ ہی محافظ ہے",
+      "topics": "ایک جان سے جوڑا بنانے اور اولاد ملنے پر اللہ کے شکر کے بجائے شرک کرنے کی ناشکری (189–190)؛ بتوں اور جھوٹے معبودوں کی تخلیق، نصرت اور حواس سے مکمل محرومی کا بیان (191–195)؛ اور نبی اکرم ﷺ کا اعلان کہ ان کا حقیقی محافظ صرف اللہ ہے جو اس کتاب کا نازل کرنے والا ہے (196–198)۔",
+      "linkToNext": "جھوٹے معبودوں کی نفی اور اللہ کے تحفظ پر بھروسے کے بعد اب سورت کے اختتام پر نبی کریم ﷺ اور اہلِ ایمان کو اخلاقی، روحانی اور قرآنی آداب سکھائے جاتے ہیں۔"
+    },
+    "en": {
+      "groupHeading": "Refutation of Shirk & Helplessness of False Gods",
+      "heading": "Going Astray, Helpless Gods, Allah Is the Protector",
+      "topics": "Creation from a single soul and ingratitude in associating partners with Allah after receiving good offspring (189–190); demonstrating that idols are created beings unable to create, help, respond, walk, hold, see, or hear (191–195); and the Prophet’s declaration that Allah alone is his Protector who revealed the Book (196–198).",
+      "linkToNext": "With false deities refuted and reliance placed solely in Allah, the surah closes with timeless ethical, spiritual, and Quranic guidance."
+    }
+  },
+  {
+    "id": 13,
+    "rangeUr": "آیات 199 تا 206",
+    "rangeEn": "Verses 199–206",
+    "count": 8,
+    "category": "ethics",
+    "ur": {
+      "groupHeading": "خاتمہ: اخلاقی ہدایات، تعظیمِ قرآن اور ذکرِ الٰہی",
+      "heading": "درگزر اور رواداری، برے وسوسے، صرف ایک رسول، قرآن کا ادب، اللہ کا خوف و خشیت",
+      "topics": "درگزر کرنے، بھلائی کا حکم دینے اور جاہلوں سے اعراض کرنے کا اصول (199)؛ شیطان کے وسوسے پر اللہ کی پناہ لینے اور تقویٰ اختیار کرنے کی ہدایت (200–202)؛ نبی ﷺ کا صرف وحی کی پیروی کا اعلان اور تلاوتِ قرآن کو خاموشی و توجہ سے سننے کا حکم (203–204)؛ اور صبح و شام عاجزی سے ذکرِ الٰہی اور مقرب فرشتوں کی طرح تکبر سے پاک سجدہ کرنے کی تلقین (205–206)۔",
+      "linkToNext": "یہ خاتمہ سورت کے آغاز (آیات 1–9) اور تخلیقِ آدم کے واقعے (آیات 10–30) سے گہرا حلقۂ نظم قائم کرتا ہے؛ ابتدا میں وحی کی پیروی، شیطان کی دشمنی اور فرشتوں کے سجدے کا ذکر تھا، اور اختتام بھی تعظیمِ قرآن، شیطان سے پناہ اور عاجزانہ سجدے پر ہوتا ہے۔"
+    },
+    "en": {
+      "groupHeading": "Conclusion: Ethics, Reverence for the Quran & Remembrance of Allah",
+      "heading": "Grace and Tolerance, Evil Impulses, Only a Messenger, Honouring the Quran, Being in Awe of Allah",
+      "topics": "Practicing grace, enjoining good, and turning away from the ignorant (199); seeking refuge in Allah from Satan’s impulses and maintaining spiritual vigilance (200–202); affirming that the Prophet (ﷺ) only follows revelation and commanding attentive silence when the Quran is recited (203–204); and humble remembrance of Allah morning and evening, concluding with the angels’ ceaseless glorification and prostration (205–206).",
+      "linkToNext": "This ending forms a cohesive ring with the opening (1–9) and the story of Adam (10–30), returning from revelation, Satan’s enmity, and prostration to attentive reverence for the Quran, refuge from Satan, and humble prostration."
     }
   }
-}
+]
