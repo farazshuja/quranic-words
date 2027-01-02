@@ -49,21 +49,37 @@ export function renderThemePlaceholderHtml(meta) {
       </div>`;
 }
 
+const THEME_CATEGORIES = [
+  { label: 'ہدایت', key: 'guidance' },
+  { label: 'عقیدہ', key: 'belief' },
+  { label: 'احکام', key: 'law' },
+  { label: 'قصص', key: 'story' },
+  { label: 'تاریخ', key: 'history' },
+  { label: 'آخرت', key: 'hereafter' },
+  { label: 'اخلاقیات', key: 'ethics' },
+];
+const CATEGORY_KEY_BY_LABEL = Object.fromEntries(THEME_CATEGORIES.map(c => [c.label, c.key]));
+
 export function renderThemeSurahHtml(surahNum, data, {selectedId = null} = {}) {
   const backBtn = `<button type="button" id="themes-back" class="button secondary">← فہرست</button>`;
   const t = data.ui?.ur || {};
   const linkLabel = t.linkLabel || 'ربطِ مضمون:';
+  const presentKeys = new Set(data.sections.map(sec => CATEGORY_KEY_BY_LABEL[sec.category] || sec.category || 'guidance'));
+  const legendCategories = THEME_CATEGORIES.filter(c => presentKeys.has(c.key));
   return `
     <div class="themes-overview" dir="rtl" lang="ur">
       <div class="themes-header">
         <h1 class="themes-page-title">${esc(t.pageTitle)}${t.metaLine ? ` <span class="themes-meta-inline muted">${esc(t.metaLine)}</span>` : ''}</h1>
         ${backBtn}
       </div>
+      ${legendCategories.length ? `<div class="themes-legend" aria-label="زمرے">
+        ${legendCategories.map(c => `<span class="themes-legend-item cat-${c.key}"><span class="themes-legend-dot" aria-hidden="true"></span>${esc(c.label)}</span>`).join('')}
+      </div>` : ''}
       <div id="themes-sections" class="themes-sections">
         ${data.sections.map((sec, idx) => {
           const secData = sec.ur;
           const isSelected = sec.id === selectedId;
-          const cat = esc(sec.category || 'guidance');
+          const cat = esc(CATEGORY_KEY_BY_LABEL[sec.category] || sec.category || 'guidance');
           const range = sec.rangeUr;
           const nums = (sec.rangeEn || '').match(/\d+/g) || [];
           const quranRange = nums.length >= 2 ? `${nums[0]}-${nums[1]}` : (nums[0] || '');
