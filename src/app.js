@@ -747,7 +747,6 @@ if (!('closedBy' in HTMLDialogElement.prototype)) {
 }
 let themesSurahs = null;
 const themesCache = new Map();
-let themesLang = readLocal('qw.themesLang', 'ur');
 // Last visited themes location, e.g. {theme: 7, group: 5}.
 const THEMES_LAST_KEY = 'qw.themesLastLocation';
 function readThemesLastLocation() { return readLocal(THEMES_LAST_KEY, null); }
@@ -784,21 +783,14 @@ async function renderThemes(surahNum = null) {
       return;
     }
   }
-  const isUr = themesLang === 'ur';
-
   if (!surahNum) {
-    area.innerHTML = renderThemesListHtml(themesSurahs, themesLang);
+    area.innerHTML = renderThemesListHtml(themesSurahs);
     // Highlight the Surah box for the last location, if one is saved.
     const lastLocation = readThemesLastLocation();
     if (lastLocation?.theme) {
       const lastCard = area.querySelector(`.themes-surah-card[data-surah="${lastLocation.theme}"]`);
       lastCard?.classList.add('is-last');
     }
-    $('#themes-lang-toggle')?.addEventListener('click', () => {
-      themesLang = isUr ? 'en' : 'ur';
-      storeLocal('qw.themesLang', themesLang);
-      void renderThemes(null);
-    });
     for (const card of area.querySelectorAll('.themes-surah-card')) {
       card.addEventListener('click', event => {
         event.preventDefault();
@@ -821,13 +813,8 @@ async function renderThemes(surahNum = null) {
     return;
   }
   if (!meta.ready) {
-    area.innerHTML = renderThemePlaceholderHtml(meta, themesLang);
+    area.innerHTML = renderThemePlaceholderHtml(meta);
     $('#themes-back')?.addEventListener('click', () => { writeLocation('/themes'); route(); });
-    $('#themes-lang-toggle')?.addEventListener('click', () => {
-      themesLang = isUr ? 'en' : 'ur';
-      storeLocal('qw.themesLang', themesLang);
-      void renderThemes(surahNum);
-    });
     return;
   }
 
@@ -848,14 +835,14 @@ async function renderThemes(surahNum = null) {
   const selectedId = currentThemeSelection(surahNum);
   // Keep the URL hash in sync with the remembered selection (e.g. themes/7#5).
   if (parseThemesHashGroup() !== selectedId) writeThemesHashGroup(selectedId);
-  area.innerHTML = renderThemeSurahHtml(surahNum, data, {lang: themesLang, selectedId});
+  area.innerHTML = renderThemeSurahHtml(surahNum, data, {selectedId});
+  // Scroll the selected group box into view (e.g. when themes/7#7 is remembered).
+  if (selectedId !== null) {
+    const selectedBox = area.querySelector(`#themes-card-${selectedId}`);
+    if (selectedBox) selectedBox.scrollIntoView({block:'nearest'});
+  }
 
   $('#themes-back')?.addEventListener('click', () => { writeLocation('/themes'); route(); });
-  $('#themes-lang-toggle')?.addEventListener('click', () => {
-    themesLang = isUr ? 'en' : 'ur';
-    storeLocal('qw.themesLang', themesLang);
-    void renderThemes(surahNum);
-  });
   // Clicking a group box selects it (clicking the selected box again clears
   // the selection); the choice is remembered and shown in the URL hash.
   for (const box of area.querySelectorAll('.themes-sec-card')) {
