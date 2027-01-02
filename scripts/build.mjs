@@ -119,7 +119,7 @@ for (const meta of themesSurahs) {
   if (meta.ready) {
     const data = JSON.parse(await readFile(path.join(master, `themes/${meta.n}.json`), 'utf8'));
     const title = data.ui?.ur?.pageTitle || `Surah ${meta.en}`;
-    await writeFile(path.join(dir, 'index.html'), renderStaticThemePage(title, renderThemeSurahHtml(meta.n, data, {lang: 'ur', expandAll: true})));
+    await writeFile(path.join(dir, 'index.html'), renderStaticThemePage(title, renderThemeSurahHtml(meta.n, data, {lang: 'ur'})));
   } else {
     await writeFile(path.join(dir, 'index.html'), renderStaticThemePage(`Surah ${meta.en}`, renderThemePlaceholderHtml(meta, 'ur')));
   }

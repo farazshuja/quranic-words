@@ -229,5 +229,43 @@
         "linkToNext": "This closing section ties directly back to the Surah's opening: the Surah began with Allah and His Messenger discharging violated obligations while urging repentance, and concludes with the same compassionate Messenger delivering the final invitation and declaring sole reliance upon Allah."
       }
     }
-  ]
+  ],
+  "ui": {
+    "ur": {
+      "pageTitle": "سورۃ التوبہ — موضوعاتی خاکہ",
+      "metaLine": "سورۃ التوبہ • مدنی • 129 آیات",
+      "legendLaw": "احکام و اخلاق",
+      "legendBelief": "عقیدہ، تاریخ اور جواب دہی",
+      "langToggle": "EN",
+      "tourPlay": "ترتیب سے دیکھیں",
+      "tourPause": "توقف کریں",
+      "tourResume": "جاری رکھیں",
+      "tourReset": "دوبارہ شروع کریں",
+      "stepLabel": "حصہ",
+      "closingThemeTitle": "مرکزی مضمون (عمود)",
+      "closingThemeText": "تدبرِ قرآن (مولانا امین احسن اصلاحی) کے مطابق اس سورت کا عمود یہ ہے کہ اللہ تعالیٰ نے عہدِ التوبہ کے بعد بنی اسرائیل کی آزمائشوں اور اللہ کی رحمت کے ساتھ توبہ کی روایت ترتیب دیا ہے، اور سکھنے والوں کی وفاداری و استقامت کے ساتھ یہ کی گزارش پوری ہے۔",
+      "closingConnTitle": "آغاز اور اختتام کا تعلق",
+      "closingConnText": "سورت کا آغاز مشرکین کے نام اعلان سے ہوتا ہے (آیتات 1–16) اور اختتام کافروں کے انجام کے ساتھ اخلاقی رہنماؤں کے تک ہوتا ہے (آیتات 120–129)۔",
+      "closingNoteTitle": "علمی نوٹ",
+      "closingNoteText": "سورۃ التوبہ ایک مدنی سورت ہے جس کی کل 129 آیات ہیں اور یہ قرآن کے دوسرے گروپ (الاعراف تا التوبہ) کی تیسری سورت ہے. یہ موضوعاتی خاکہ مولانا امین احسن اصلاحی کی تفسیر 'تدبرِ قرآن' کی 12 موضوعاتی تقسیم کی روشنی میں مرتب کیا گیا ہے۔"
+    },
+    "en": {
+      "pageTitle": "Surah At-Tawbah — Interactive Visual Overview",
+      "metaLine": "Surah At-Tawbah · Madani · 129 verses",
+      "legendLaw": "Law, Ethics & Guidance",
+      "legendBelief": "Belief, History & the Hereafter",
+      "langToggle": "اردو",
+      "tourPlay": "Play tour",
+      "tourPause": "Pause",
+      "tourResume": "Resume",
+      "tourReset": "Reset",
+      "stepLabel": "Section",
+      "closingThemeTitle": "Central Theme (Amood)",
+      "closingThemeText": "According to Tadabbur-e-Quran (Amin Ahsan Islahi), the central theme of Surah At-Tawbah is that after the covenant of repentance, Allah arranged the tests of the Children of Israel together with mercy, completing the report with the faithfulness and steadfastness of the learners.",
+      "closingConnTitle": "Opening-to-Ending Connection",
+      "closingConnText": "The surah opens with the declaration to the polytheists (vv. 1–16) and closes with the fate of the disbelievers alongside the ethical role models (vv. 120–129).",
+      "closingNoteTitle": "Scholarly Note",
+      "closingNoteText": "Surah At-Tawbah is a Madani surah of 129 verses and the third surah of the second Quranic group (Surahs 7–9). This thematic overview follows a 12-section thematic structure in light of Maulana Amin Ahsan Islahi's Tafsir Tadabbur-e-Quran."
+    }
+  }
 }

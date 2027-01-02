@@ -748,7 +748,27 @@ if (!('closedBy' in HTMLDialogElement.prototype)) {
 let themesSurahs = null;
 const themesCache = new Map();
 let themesLang = readLocal('qw.themesLang', 'ur');
-let themesExpandedId = 1;
+// Last visited themes location, e.g. {theme: 7, group: 5}.
+const THEMES_LAST_KEY = 'qw.themesLastLocation';
+function readThemesLastLocation() { return readLocal(THEMES_LAST_KEY, null); }
+function writeThemesLastLocation(location) { storeLocal(THEMES_LAST_KEY, location); }
+function parseThemesHashGroup() {
+  const match = /^#(\d+)$/.exec(location.hash || '');
+  return match ? parseInt(match[1], 10) : null;
+}
+function writeThemesHashGroup(group) {
+  const url = `${location.pathname}${location.search}${group ? '#' + group : ''}`;
+  history.replaceState(history.state, '', url);
+}
+// The selected group on a theme page: the URL hash (e.g. themes/7#5) wins,
+// otherwise the group remembered for this theme.
+function currentThemeSelection(surahNum) {
+  const hashGroup = parseThemesHashGroup();
+  if (hashGroup !== null) return hashGroup;
+  const last = readThemesLastLocation();
+  if (last && last.theme === surahNum) return last.group ?? null;
+  return null;
+}
 
 async function renderThemes(surahNum = null) {
   const area = $('#themes-area');
@@ -768,6 +788,12 @@ async function renderThemes(surahNum = null) {
 
   if (!surahNum) {
     area.innerHTML = renderThemesListHtml(themesSurahs, themesLang);
+    // Highlight the Surah box for the last location, if one is saved.
+    const lastLocation = readThemesLastLocation();
+    if (lastLocation?.theme) {
+      const lastCard = area.querySelector(`.themes-surah-card[data-surah="${lastLocation.theme}"]`);
+      lastCard?.classList.add('is-last');
+    }
     $('#themes-lang-toggle')?.addEventListener('click', () => {
       themesLang = isUr ? 'en' : 'ur';
       storeLocal('qw.themesLang', themesLang);
@@ -776,7 +802,11 @@ async function renderThemes(surahNum = null) {
     for (const card of area.querySelectorAll('.themes-surah-card')) {
       card.addEventListener('click', event => {
         event.preventDefault();
-        themesExpandedId = 1;
+        const themeNum = parseInt(card.dataset.surah, 10);
+        // Keep the remembered group when the same theme is reopened.
+        const last = readThemesLastLocation();
+        const group = last && last.theme === themeNum ? (last.group ?? null) : null;
+        writeThemesLastLocation({theme: themeNum, group});
         writeLocation(`/themes/${card.dataset.surah}`);
         route();
       });
@@ -815,7 +845,10 @@ async function renderThemes(surahNum = null) {
     }
   }
 
-  area.innerHTML = renderThemeSurahHtml(surahNum, data, {lang: themesLang, expandedId: themesExpandedId});
+  const selectedId = currentThemeSelection(surahNum);
+  // Keep the URL hash in sync with the remembered selection (e.g. themes/7#5).
+  if (parseThemesHashGroup() !== selectedId) writeThemesHashGroup(selectedId);
+  area.innerHTML = renderThemeSurahHtml(surahNum, data, {lang: themesLang, selectedId});
 
   $('#themes-back')?.addEventListener('click', () => { writeLocation('/themes'); route(); });
   $('#themes-lang-toggle')?.addEventListener('click', () => {
@@ -823,16 +856,23 @@ async function renderThemes(surahNum = null) {
     storeLocal('qw.themesLang', themesLang);
     void renderThemes(surahNum);
   });
-  for (const btn of area.querySelectorAll('.themes-sec-toggle')) {
-    btn.addEventListener('click', () => {
-      const id = parseInt(btn.dataset.sec, 10);
-      themesExpandedId = themesExpandedId === id ? null : id;
+  // Clicking a group box selects it (clicking the selected box again clears
+  // the selection); the choice is remembered and shown in the URL hash.
+  for (const box of area.querySelectorAll('.themes-sec-card')) {
+    box.addEventListener('click', event => {
+      if (event.target.closest('a.themes-sec-range')) return;
+      const id = parseInt(box.id.replace('themes-card-', ''), 10);
+      const current = currentThemeSelection(surahNum);
+      const next = (current === id) ? null : id;
+      writeThemesLastLocation({theme: surahNum, group: next});
+      writeThemesHashGroup(next);
       void renderThemes(surahNum);
     });
   }
 }
 
 window.addEventListener('popstate', () => {if (manifest) route();});
+window.addEventListener('hashchange', () => {if (manifest) route();});
 window.addEventListener('online', () => {if (cloud?.authorized) void cloud.sync();});
 // Signed-in devices pull the latest remote cards and studies whenever the app
 // becomes active again (tab refocus, PWA resumed from background) and once a

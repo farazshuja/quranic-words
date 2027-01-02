@@ -64,7 +64,8 @@
     "en": "Al-Anfal",
     "typeUr": "مدنی",
     "typeEn": "Madani",
-    "v": 75
+    "v": 75,
+    "ready": true
   },
   {
     "n": 9,
@@ -72,7 +73,8 @@
     "en": "At-Tawbah",
     "typeUr": "مدنی",
     "typeEn": "Madani",
-    "v": 129
+    "v": 129,
+    "ready": true
   },
   {
     "n": 10,

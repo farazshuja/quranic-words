@@ -56,12 +56,12 @@ export function renderThemePlaceholderHtml(meta, lang = 'ur') {
       </div>`;
 }
 
-export function renderThemeSurahHtml(surahNum, data, {lang = 'ur', expandedId = 1, expandAll = false} = {}) {
+export function renderThemeSurahHtml(surahNum, data, {lang = 'ur', selectedId = null} = {}) {
   const isUr = lang === 'ur';
   const dir = isUr ? 'rtl' : 'ltr';
   const langToggleBtn = `<button type="button" id="themes-lang-toggle" class="button secondary themes-lang-btn">${isUr ? 'English' : 'اردو'}</button>`;
   const backBtn = `<button type="button" id="themes-back" class="button secondary">${isUr ? '← فہرست' : '← All Surahs'}</button>`;
-  const t = data.ui[lang];
+  const t = data.ui?.[lang] || {};
   const linkLabel = t.linkLabel || (isUr ? 'ربطِ مضمون:' : 'Connection:');
   return `
     <div class="themes-overview" dir="${dir}" lang="${lang}">
@@ -78,22 +78,21 @@ export function renderThemeSurahHtml(surahNum, data, {lang = 'ur', expandedId = 
       </div>
       <div id="themes-sections" class="themes-sections">
         ${data.sections.map((sec, idx) => {
-          const isOpen = expandAll || expandedId === sec.id;
           const secData = sec[lang];
+          const isSelected = sec.id === selectedId;
           const range = isUr ? sec.rangeUr : sec.rangeEn;
           const versesLabel = isUr ? 'آیات' : 'verses';
           const nums = (sec.rangeEn || '').match(/\d+/g) || [];
           const quranRange = nums.length >= 2 ? `${nums[0]}-${nums[1]}` : (nums[0] || '');
           const quranUrl = quranRange ? `https://quran.com/${surahNum}/${quranRange}` : `https://quran.com/${surahNum}`;
-          return `<article id="themes-card-${sec.id}" class="themes-sec-card ${sec.category === 'law' ? 'law' : 'belief'}${isOpen ? ' open' : ''}">
+          return `<article id="themes-card-${sec.id}" class="themes-sec-card ${sec.category === 'law' ? 'law' : 'belief'}${isSelected ? ' is-selected' : ''}">
             <div class="themes-sec-header">
               <div>
                 <a class="themes-sec-range" href="${quranUrl}" target="_blank" rel="noopener">${esc(range)} • ${sec.count} ${versesLabel} ↗</a>
                 <h2>${esc(secData.heading)}</h2>
               </div>
-              <button type="button" class="themes-sec-toggle themes-chevron" data-sec="${sec.id}" aria-expanded="${isOpen ? 'true' : 'false'}" aria-label="${isUr ? 'تفصیل دیکھیں یا چھپائیں' : 'Toggle section'}">▾</button>
             </div>
-            <div class="themes-sec-body"${isOpen ? '' : ' hidden'}>
+            <div class="themes-sec-body">
               <p>${esc(secData.topics)}</p>
               ${secData.linkToNext ? `<div class="themes-sec-link"><strong>${esc(linkLabel)}</strong> <span>${esc(secData.linkToNext)}</span></div>` : ''}
             </div>
