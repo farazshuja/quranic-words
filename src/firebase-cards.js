@@ -195,6 +195,16 @@ export class FirebaseCards {
       throw error;
     } finally { this.busy = false; this.startRealtime(); this.emit(); }
   }
+  // REST API (see scripts/api.mjs): ids of this user's Firebase cards that
+  // have no markdown_ur_cl value, compared with entries.json.
+  async cardsWithoutMarkdownUrCl() {
+    const user = this.auth?.currentUser;
+    if (!user) throw new Error('Sign in with Google to read the Firebase cards.');
+    const token = await user.getIdToken();
+    const response = await fetch('/api/cards-without-markdown-ur-cl', {headers: {Authorization: `Bearer ${token}`}});
+    if (!response.ok) throw new Error(`The cards API failed (HTTP ${response.status}).`);
+    return response.json();
+  }
   async write(path, id, data) {
     if (!this.authorized) throw new Error('Sign in with the allowed Google account to save data.');
     this.busy = true; this.status = 'Saving to Firebase…'; this.emit();

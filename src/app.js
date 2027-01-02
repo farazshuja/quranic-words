@@ -854,3 +854,11 @@ document.addEventListener('visibilitychange', () => {if (!document.hidden) refre
 setInterval(() => {if (!document.hidden) refreshFromCloud();}, 60000);
 void start();
 
+// REST API helper for the local preview server (see scripts/api.mjs): after
+// sign-in, call qwApi.cardsWithoutMarkdownUrCl() in the browser console to
+// get the ids of the signed-in user's Firebase cards that have no markdown_ur_cl.
+window.qwApi = window.qwApi || {};
+window.qwApi.cardsWithoutMarkdownUrCl = async () => {
+  if (!cloud || !cloud.cardsWithoutMarkdownUrCl) throw new Error('Sign in with Google to read the Firebase cards.');
+  return cloud.cardsWithoutMarkdownUrCl();
+};

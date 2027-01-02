@@ -51,6 +51,19 @@ Firebase web config is public by design; Firestore security depends on the deplo
 
 Only verified `farazshuja@gmail.com` is allowed by both the app and Firestore rules. Sign-in and Firestore errors are shown in the UI. Google sign-in must be enabled in Firebase Console.
 
+## Cards API (local preview)
+
+The local preview server (`npm run dev` or `npm run preview`) also exposes a small REST API at `/api/cards-without-markdown-ur-cl`. It reads all cards from the signed-in user's Firestore `users/{uid}/cards` collection (through the Firestore REST API, so the deployed security rules still apply), compares them with `data/entries.json`, and returns a JSON array of the ids of the cards that have no `markdown_ur_cl` value: a card counts as missing only when neither the card document nor the entries.json entry provides one. Deleted cards are skipped.
+
+The endpoint needs the signed-in user's Firebase ID token in the `Authorization: Bearer <token>` header. On the app page, after sign-in, call it from the browser console:
+
+```js
+const ids = await qwApi.cardsWithoutMarkdownUrCl();
+console.log(ids);
+```
+
+`qwApi` is exposed by the app and sends the token internally; it does not store the token. The endpoint URL is `http://127.0.0.1:4173/api/cards-without-markdown-ur-cl` (the preview server port). A direct call needs the token: `fetch('/api/cards-without-markdown-ur-cl', {headers: {Authorization: 'Bearer ' + token}})`.
+
 ## Flashcards and synchronization
 
 Study and saved words are available without signing in. Anonymous visitors get the same UI; their cards, studies and review progress are saved only in that browser (`qw.local` in localStorage) and never sent anywhere. A note on the Study page says cards are kept on the device and offers **Sign in to sync**.
