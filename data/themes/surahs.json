@@ -82,7 +82,8 @@
     "en": "Yunus",
     "typeUr": "مکی",
     "typeEn": "Makki",
-    "v": 109
+    "v": 109,
+    "ready": true
   },
   {
     "n": 11,
@@ -90,7 +91,8 @@
     "en": "Hud",
     "typeUr": "مکی",
     "typeEn": "Makki",
-    "v": 123
+    "v": 123,
+    "ready": true
   },
   {
     "n": 12,
